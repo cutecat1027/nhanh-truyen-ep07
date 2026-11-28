@@ -746,6 +746,7 @@ window.STORIES.push({
       "logo": "assets/abyssalrecall-02.png",
       "subtitle": "[Trong vai trò Quản trị viên Z mới, tôi tìm được Sylus tại Sảnh số Một. Thế nhưng, cuộc hội ngộ ngắn ngủi của chúng tôi lại diễn ra dưới sự giám sát vô cùng nghiêm ngặt từ đầu đến cuối…]",
       "blocks": [
+        {"type": "banner", "src": "assets/Sea_Rough_Night_Light_1.jpg", "alt": "Bien_dong_dem", "position": "center"},
         {
           "type": "narration",
           "text": "Chiếc trực thăng lướt thấp trên mặt biển.",
@@ -925,6 +926,7 @@ window.STORIES.push({
           "text": "*“Sắp đến nơi rồi.”* Giọng Luke vang lên qua tai nghe.",
           indent: 30,
         },
+        {"type": "banner", "src": "assets/Cliff.png", "alt": "vach_dao", "position": "top"},
         {
           "type": "narration",
           "text": "Một hòn đảo đen kịt dần hiện ra sau màn sương.",
@@ -1138,6 +1140,7 @@ window.STORIES.push({
           "type": "narration",
           "text": "Chiếc trực thăng dần khuất sau màn sương biển. Sự tĩnh lặng một lần nữa bao trùm lấy bãi đáp.",
         },
+        {"type": "banner", "src": "assets/N109_Pier_Night_Light_1.jpg", "alt": "cang-n109-dem", "position": "center"},
         {
           "type": "narration",
           "text": "Trước mắt tôi là một khoảng sân rộng nhuốm màu xanh xám. Những kết cấu thép đồ sộ cùng hệ thống cần cẩu vươn cao giữa nền trời u ám. Ánh đèn nhân tạo rải rác trong màn sương, hắt xuống mặt đất những quầng sáng nhợt nhạt.",
@@ -1276,6 +1279,7 @@ window.STORIES.push({
           "type": "narration",
           "text": "Tôi bước qua ngưỡng cửa. Sau lưng, cánh cửa chống nổ nặng nề khép lại, ngăn cách hoàn toàn những cơn gió biển bên ngoài.",
         },
+        {"type": "banner", "src": "assets/Intercom_Center_Night_Sun_1.jpg", "alt": "trung-tam-intercom-dem", "position": "center"},
         {
           "type": "narration",
           "text": "Một không gian khác hiện ra trước mắt.",
@@ -1367,6 +1371,7 @@ window.STORIES.push({
           "type": "narration",
           "text": "Câu trả lời lạnh lùng vừa dứt, cửa thang máy cũng mở ra.",
         },
+        {"type": "banner", "src": "assets/lymbo_hall_one.png", "alt": "Sanh-mot-Lymbo", "position": "center"},
         {
           "type": "narration",
           "text": "Trước mắt tôi là một đại sảnh rộng lớn, chìm trong những gam màu xám lạnh. Ánh sáng từ trần nhà phản chiếu trên mặt sàn, làm nổi bật những đường nét hình học sắc cạnh của công trình.",
@@ -1458,6 +1463,7 @@ window.STORIES.push({
           "text": "“Em là quản trị viên thứ năm muốn tìm chết mà bước vào đây. Chào mừng.”",
           indent: 30,
         },
+        {"type": "banner", "src": "assets/lymbo_hall_one_sylus.png", "alt": "Sanh-mot-Lymbo-Sylus", "position": "top"},
         {
           "type": "narration",
           "text": "Vẫn là cách nói chuyện quen thuộc ấy.",

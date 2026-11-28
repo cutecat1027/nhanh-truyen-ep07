@@ -5,10 +5,10 @@
     --gap: 12px;
     --hover-scale: 1.025;
     --title-color: #fff1e6;
-    --paper: transparent;
+    --paper: rgba(15, 0, 0, 0.877);
     --ink: #fff6e9;
     --wine: #9d342f;
-    --chapter-bg: #440000;
+    --chapter-bg: #200000;
     --chapter-logo-size: 40px;
     --reading-size: 16px;
 }
@@ -282,7 +282,7 @@ details[open]>.chapters,details[open]>.reader {
 
 :root {
     --story-banner-width: 100%;
-    --story-banner-ratio: 4.7 / 2;
+    --story-banner-ratio: 4.7 / 2.5;
     --story-banner-radius: 18px;
 }
 
