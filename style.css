@@ -281,8 +281,8 @@ details[open]>.chapters,details[open]>.reader {
 /* Banner minh họa trong nội dung truyện */
 
 :root {
-    --story-banner-width: 97%;
-    --story-banner-ratio: 4.7 / 1;
+    --story-banner-width: 100%;
+    --story-banner-ratio: 4.7 / 2;
     --story-banner-radius: 18px;
 }
 
