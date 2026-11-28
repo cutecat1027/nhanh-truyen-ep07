@@ -803,8 +803,8 @@ window.STORIES.push({
           indent: 30,
         },
         {
-          "type": "italic",
-          "text": "“Tụi em cũng muốn biết lắm chứ.” Luke đáp. “Nhưng người tiền nhiệm còn chẳng sống nổi đến ngày nhận khoản lương đầu tiên, nên hiện tại không có thông tin đáng tin cậy để tham khảo.”",
+          "type": "narration",
+          "text": "*“Tụi em cũng muốn biết lắm chứ.”* Luke đáp. *“Nhưng người tiền nhiệm còn chẳng sống nổi đến ngày nhận khoản lương đầu tiên, nên hiện tại không có thông tin đáng tin cậy để tham khảo.”*",
           indent: 30,
         },
         {
