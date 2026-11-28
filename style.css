@@ -258,7 +258,7 @@ details[open]>.chapters,details[open]>.reader {
     }
 
     .chapter-title {
-        padding: 8px 10px;
+        padding: 8px 8px;
         gap: 8px;
     }
 
@@ -600,7 +600,7 @@ details[open]>.chapters,details[open]>.reader {
 
 /* Căn giữa danh sách chương truyện */
 .branch > .chapters {
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -608,7 +608,7 @@ details[open]>.chapters,details[open]>.reader {
 
 @media (max-width: 480px) {
     :root {
-        --branch-banner-width: 90%;
-        --branch-banner-gap: 8px;
+        --branch-banner-width: 100%;
+        --branch-banner-gap: 10px;
     }
 }
