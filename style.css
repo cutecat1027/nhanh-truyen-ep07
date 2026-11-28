@@ -612,3 +612,83 @@ details[open]>.chapters,details[open]>.reader {
         --branch-banner-gap: 10px;
     }
 }
+
+/* =================================
+   TIÊU ĐỀ VÀ PHỤ ĐỀ CHƯƠNG TRUYỆN
+   ================================= */
+
+:root {
+
+    /* Tiêu đề chính */
+    --chapter-name-size: 16px;
+    --chapter-name-weight: 500;
+    --chapter-name-color: #f5f0e9;
+
+    /* Phụ đề */
+    --chapter-subtitle-size: 12px;
+    --chapter-subtitle-color: #dfb5ae;
+    --chapter-subtitle-weight: 400;
+    --chapter-subtitle-style: italic;
+    --chapter-subtitle-opacity: 0.9;
+    --chapter-subtitle-spacing: 0.5px;
+    --chapter-subtitle-line-height: 1.5;
+
+    /* Vị trí và khoảng cách */
+    --chapter-heading-align: center;
+    --chapter-subtitle-gap: 5px;
+    --chapter-heading-padding: 5px;
+}
+
+/* Khung chứa tiêu đề và phụ đề */
+.chapter-title > .chapter-heading {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    gap: var(--chapter-subtitle-gap);
+    text-align: var(--chapter-heading-align);
+    padding: var(--chapter-heading-padding);
+}
+
+/* Tiêu đề chính */
+.chapter-heading .chapter-name {
+    display: block;
+    flex: none;
+    color: var(--chapter-name-color);
+    font-size: var(--chapter-name-size);
+    font-weight: var(--chapter-name-weight);
+}
+
+/* Phụ đề */
+.chapter-heading .chapter-subtitle {
+    display: block;
+    flex: none;
+    color: var(--chapter-subtitle-color);
+    font-size: var(--chapter-subtitle-size);
+    font-weight: var(--chapter-subtitle-weight);
+    font-style: var(--chapter-subtitle-style);
+    opacity: var(--chapter-subtitle-opacity);
+    letter-spacing: var(--chapter-subtitle-spacing);
+    line-height: var(--chapter-subtitle-line-height);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Phụ đề riêng của Sylus */
+.branch[data-character="sylus"] {
+    --chapter-subtitle-color: #dfb5ae;
+}
+
+/* Phụ đề riêng của Caleb */
+.branch[data-character="caleb"] {
+    --chapter-subtitle-color: #c9d8e6;
+}
+
+/* Giao diện điện thoại */
+@media (max-width: 480px) {
+    :root {
+        --chapter-name-size: 14px;
+        --chapter-subtitle-size: 11px;
+        --chapter-subtitle-gap: 3px;
+    }
+}

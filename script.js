@@ -296,11 +296,31 @@ for (const story of window.STORIES || []) {
             logo.hidden = true;
         });
 
-        // Tiêu đề chương
-        title.append(
-            logo,
-            el('span', '', ch.title)
-        );
+        
+// =================================
+// TIÊU ĐỀ VÀ PHỤ ĐỀ CHƯƠNG TRUYỆN
+// =================================
+
+const chapterHeading = el('span', 'chapter-heading');
+
+// Tiêu đề chính
+chapterHeading.append(
+    el('span', 'chapter-name', ch.title)
+);
+
+// Phụ đề chương truyện
+if (ch.subtitle) {
+    chapterHeading.append(
+        el('span', 'chapter-subtitle', ch.subtitle)
+    );
+}
+
+// Ghép logo, tiêu đề và phụ đề
+title.append(
+    logo,
+    chapterHeading
+);
+
 
         // Nội dung đọc truyện
         const reader = el('article', 'reader');

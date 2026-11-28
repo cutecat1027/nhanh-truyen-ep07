@@ -9,11 +9,9 @@ window.STORIES.push({
   "chapters": [
     {
       "title": "Câu truyện 01: LYMBO",
+      "subtitle": "[Vũ khí vật chất tối bị tịch thu, tình hình tại khu N109 ngày càng hỗn loạn, trong khi Sylus vẫn bặt vô âm tín... Sau cuộc trò chuyện với Luke và Kieran, tôi quyết định đến Lymbo giải cứu anh.]",
       "blocks": [
-        {
-          "type": "italic",
-          "text": "[Vũ khí vật chất tối bị tịch thu, tình hình tại khu N109 ngày càng hỗn loạn, trong khi Sylus vẫn bặt vô âm tín... Sau cuộc trò chuyện với Luke và Kieran, tôi quyết định đến Lymbo giải cứu anh.]"
-        },
+        
         {
           "type": "bold",
           "text": "Khu vực Ngoại ô Khu N109"
