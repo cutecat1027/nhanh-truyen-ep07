@@ -5,10 +5,10 @@ window.STORIES.push({
   subtitle: "Nhánh truyện của Sylus",
   character: "Sylus",
   "image": "assets/abyssal.png",
-  "logo": "assets/abyssalrecall-01.png",
   "chapters": [
     {
       "title": "Câu truyện 01: LYMBO",
+      "logo": "assets/abyssalrecall-01.png",
       "subtitle": "[Vũ khí vật chất tối bị tịch thu, tình hình tại khu N109 ngày càng hỗn loạn, trong khi Sylus vẫn bặt vô âm tín... Sau cuộc trò chuyện với Luke và Kieran, tôi quyết định đến Lymbo giải cứu anh.]",
       "blocks": [
         
@@ -736,30 +736,799 @@ window.STORIES.push({
           "type": "narration",
           "text": "*“...Cho nên, Sylus ở Sảnh số Một của Lymbo đang cần một quản trị viên.”*",
           indent: 30,
-        },
-
-
-
-
-
-
-
-
-
-
-
-
-      
-        
+        },  
       ]
     },
+
+
     {
-      "title": "02 — Tên chương truyện",
+      "title": "Câu truyện 02: Ngày Đầu Nhậm Chức",
+      "logo": "assets/abyssalrecall-02.png",
+      "subtitle": "[Trong vai trò Quản trị viên Z mới, tôi tìm được Sylus tại Sảnh số Một. Thế nhưng, cuộc hội ngộ ngắn ngủi của chúng tôi lại diễn ra dưới sự giám sát vô cùng nghiêm ngặt từ đầu đến cuối…]",
       "blocks": [
         {
           "type": "narration",
-          "text": "Đang cập nhật..."
-        }
+          "text": "Chiếc trực thăng lướt thấp trên mặt biển.",
+        },
+        {
+          "type": "narration",
+          "text": "Bầu trời âm u phủ một màu xám chì. Bên dưới, từng đợt sóng bạc đầu nối nhau cuộn trào, xô vào những mỏm đá đen nhô lên giữa biển khơi. Cánh quạt trực thăng xé toạc màn sương dày đặc, để rồi chẳng bao lâu sau, hơi sương lại khép kín khoảng không mà chúng tôi vừa đi qua.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cúi đầu, kiểm tra lại một lần nữa hồ sơ thân phận đã được phê duyệt trên màn hình điện tử.",
+        },
+        {
+          "type": "narration",
+          "text": "**Quản trị viên Z – Lymbo.**",
+        },
+        {
+          "type": "narration",
+          "text": "Ngoài mật danh ấy ra, thậm chí chẳng có lấy một cái tên.",
+        },
+        {
+          "type": "narration",
+          "text": "Theo những gì Luke và Kieran từng nói, Lymbo được chia thành nhiều khu vực riêng biệt. Mỗi khu vực đều có một quản trị viên được chỉ định, chịu trách nhiệm tuần tra và duy trì các hoạt động thường ngày.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở nơi đó, tên thật dường như là thứ không cần thiết. Các quản trị viên chỉ được phân biệt bằng mật danh. Khi một người rời khỏi vị trí, kẻ kế nhiệm sẽ tiếp nhận mật danh của người tiền nhiệm, như thể giữa hai con người ấy chưa từng tồn tại bất kỳ sự khác biệt nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Và kể từ hôm nay, mật danh Z thuộc về tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chúc mừng chị nhận công việc mới! Kể từ hôm nay, Quản trị viên Z đương nhiệm chính thức bắt đầu nhiệm kỳ huy hoàng của mình tại Lymbo!”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng Luke vang lên qua tai nghe chống ồn. Chẳng đợi tôi lên tiếng, Kieran đã hào hứng tiếp lời.",
+        },
+        {
+          "type": "italic",
+          "text": "“Em cá là chị đã nghĩ ra tám trăm kế hoạch tuyệt diệu để phá tan Lymbo từ bên trong rồi, đúng không?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn là cái giọng điệu háo hức bất chấp hậu quả quen thuộc ấy. Nghe hai cậu ấy nói, người ta có lẽ sẽ tưởng nơi tôi sắp đến là một công viên giải trí, chứ không phải một hòn đảo giam giữ những kẻ nguy hiểm bậc nhất.",
+        },
+        {
+          "type": "italic",
+          "text": "“Xin lỗi vì phải làm các cậu thất vọng. Nhưng điều tôi thực sự nghĩ đến lúc này là công việc này có thể khiến tôi mất mạng bất cứ lúc nào, vậy mà đến mức lương cũng chẳng được ghi rõ.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Tụi em cũng muốn biết lắm chứ.” Luke đáp. “Nhưng người tiền nhiệm còn chẳng sống nổi đến ngày nhận khoản lương đầu tiên, nên hiện tại không có thông tin đáng tin cậy để tham khảo.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ngón tay tôi lướt nhẹ trên màn hình.",
+        },
+        {
+          "type": "narration",
+          "text": "Tập hồ sơ ngay trước đó thuộc về Quản trị viên Z tiền nhiệm, người mà tôi sắp sửa tiếp nhận thân phận. Hồ sơ công tác của hắn đã ngừng cập nhật từ hai mươi tám ngày trước.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong mục trạng thái, một dòng chữ màu đỏ hiện lên.",
+        },
+        {
+          "type": "bold",
+          "text": "Đã tử vong.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ vỏn vẹn hai chữ, khép lại toàn bộ hồ sơ của một con người.",
+        },
+        {
+          "type": "narration",
+          "text": "*“Tên này cũng không gia nhập Lymbo qua con đường tuyển dụng thông thường. Hắn là gián điệp được một trong những đối tượng cấp 2 của Lymbo cài vào.”* Luke giải thích.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Chẳng ai biết trong chưa đầy một tháng, hắn đã gặp phải chuyện gì, cũng chẳng biết vì sao hắn lại chết.”* Kieran nói thêm.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn dòng chữ đỏ trên màn hình thêm một lúc.",
+        },
+        {
+          "type": "italic",
+          "text": "“Các cậu đúng là tìm cho tôi một thân phận may mắn để kế thừa đấy.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Chị chỉ mượn lai lịch của hắn thôi mà. Khi thực sự làm nhiệm vụ, chị muốn trở thành ai thì sẽ là người đó.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thầm sắp xếp lại những thông tin về thân phận mới của mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Đó là lớp ngụy trang ngoài cùng. Nếu bóc đi lớp vỏ ấy, người ta sẽ phát hiện tôi thực chất là một gián điệp được Zavra, một đối tượng cấp 2 đang âm mưu đào thoát, cài vào nội bộ Lymbo.",
+        },
+        {
+          "type": "narration",
+          "text": "Một thân phận giả được che giấu bên dưới một thân phận giả khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Và chỉ khi bóc bỏ cả hai lớp vỏ ấy, người ta mới có thể chạm đến sự thật. Tôi là một Thợ Săn Deepspace. Tôi đến đây vì Sylus.",
+        },
+        {
+          "type": "italic",
+          "text": "“Thân phận của tôi có đến ba lớp. Chỉ cần một lớp ngụy trang bị phá vỡ, có lẽ tôi sẽ được đích thân trải nghiệm lý do vì sao người tiền nhiệm của mình phải rời khỏi cõi đời này.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Chị không cần bi quan đến thế đâu.”* Luke lên tiếng.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Kieran tiếp lời, giọng đầy tin tưởng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chỉ cần gặp được sếp, anh ấy sẽ có vô số cách để bảo toàn thân phận giả của chị.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ cần gặp được Sylus...",
+        },
+        {
+          "type": "narration",
+          "text": "Một điều nghe qua tưởng chừng đơn giản, vậy mà giờ đây, tôi lại phải vượt qua cả một vùng biển xa lạ, khoác lên mình thân phận của một người đã chết, để có thể thực hiện được.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngoài ô cửa kính, biển khơi vẫn cuộn mình dưới bầu trời xám xịt. Tôi không biết điều gì đang chờ đợi mình ở Lymbo, cũng không biết Sylus đã trải qua những gì trong suốt khoảng thời gian bặt vô âm tín ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "“...Hy vọng các cậu nói đúng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi khẽ thở ra, chợt nhận thấy màn sương biển bên ngoài ô cửa kính đang dần thưa bớt.",
+        },
+        {
+          "type": "narration",
+          "text": "Từng đợt sóng nối nhau cuộn trào dưới bầu trời xám xịt. Giữa biển khơi mênh mông, chiếc trực thăng vẫn tiếp tục tiến về phía trước, mang theo cả những bất an mà tôi chưa thể gạt bỏ khỏi lòng mình.",
+        },
+        {
+          "type": "italic",
+          "text": "Sylus...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Em chỉ cần tận mắt xác nhận rằng anh vẫn bình an.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Sắp đến nơi rồi.”* Giọng Luke vang lên qua tai nghe.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một hòn đảo đen kịt dần hiện ra sau màn sương.",
+        },
+        {
+          "type": "narration",
+          "text": "Những vách đá dựng đứng đâm thẳng xuống biển, sừng sững trước từng đợt sóng trắng xóa. Dọc theo đường bờ biển gồ ghề ấy, gần như không có lấy một triền dốc đủ thoải để bất cứ thứ gì có thể cập bờ.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên đảo là một công trình kiến trúc đồ sộ mang sắc đen lạnh lẽo. Những tầng kết cấu hình vành khuyên được xây sâu vào vách đá, khiến ranh giới giữa kiến trúc nhân tạo và địa hình tự nhiên trở nên khó phân biệt.",
+        },
+        {
+          "type": "narration",
+          "text": "Dưới ánh sáng ảm đạm của bầu trời, cả công trình và hòn đảo dường như đã hòa làm một, chẳng khác nào một khối đá đen khổng lồ nhô lên giữa biển khơi.",
+        },
+        {
+          "type": "italic",
+          "text": "Lymbo...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Nơi giam giữ Sylus.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chị có thấy vòng tròn bao quanh bên ngoài không?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Theo lời Luke, tôi hướng mắt về khu vực xung quanh công trình.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa những rạn đá ngầm, hàng chục thiết bị giống hệt nhau nằm rải rác, hợp thành một hệ thống trận liệt hình vòng tròn bao quanh hòn đảo. So với vẻ cũ kỹ của công trình, bề mặt những thiết bị ấy trông mới hơn hẳn.",
+        },
+        {
+          "type": "italic",
+          "text": "“Trong thông tin tình báo các cậu đưa cho tôi không có đề cập đến những thứ này.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Trên bản thiết kế mà tụi em có được cũng không thấy.”* Kieran đáp. *“Chắc chúng mới được lắp đặt gần đây.”*",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Khó mà nói được chúng được dùng để ngăn người bên ngoài xâm nhập…”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Hay để ngăn người bên trong thoát ra.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tiếp tục quan sát những thiết bị bao quanh hòn đảo. Sự xuất hiện của chúng khiến những thông tin mà chúng tôi đã chuẩn bị từ trước trở nên thiếu chắc chắn.",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu mục đích thực sự của hệ thống ấy là ngăn một người nào đó rời khỏi Lymbo, tôi có thể nghĩ ngay đến một cái tên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Dù là thế nào thì xem ra Sylus cũng đang được hưởng đãi ngộ cấp VIP nhỉ.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Sếp của tụi em lúc nào cũng xứng đáng được hưởng đãi ngộ cao nhất.”* Luke đáp.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Nhất là khoản khiến người khác ngứa mắt.”* Kieran bổ sung.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Chiếc trực thăng tiếp tục tiến đến gần pháo đài.",
+        },
+        {
+          "type": "narration",
+          "text": "Những ngọn đèn dẫn đường trên bãi đáp lần lượt sáng lên, vạch ra quỹ đạo hạ cánh ngay phía trước chúng tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, thay vì hạ độ cao theo chỉ dẫn, chiếc trực thăng lại dần giảm tốc. Rồi nó dừng lại, lơ lửng giữa không trung.",
+        },
+        {
+          "type": "italic",
+          "text": "“Sao còn chưa hạ cánh?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Tụi em đã thống nhất rằng bây giờ chưa phải lúc để tất cả những người có năng lực của Onychinus bị tóm gọn một mẻ.”* Luke giải thích.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Mấy thiết bị chưa rõ chức năng kia vừa mới xuất hiện quanh đảo. Nhỡ chúng được bố trí để đối phó với sếp, rồi cả hai đứa em cũng sa lưới thì sao?”*",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bắt đầu hiểu được ý đồ của hai tên nhóc này.",
+        },
+        {
+          "type": "italic",
+          "text": "“Các cậu định thả một mình tôi xuống đó à?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "““Thả” nghe thô lỗ quá. Nếu sếp mà biết, chắc tụi em sẽ bị anh ấy cằn nhằn mãi mất.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Tụi em đang tạo cơ hội cho vị quản trị viên mới có một màn ra mắt thật hoành tráng đấy chứ!”* Kieran hào hứng nói.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Luke lập tức hưởng ứng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Để ngay từ ngày đầu tiên, tất cả những người bên trong đều biết rằng kẻ mới đến này không dễ bị giết đâu.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng trong giây lát.",
+        },
+        {
+          "type": "narration",
+          "text": "Một màn ra mắt hoành tráng.",
+        },
+        {
+          "type": "narration",
+          "text": "Theo tiêu chuẩn của hai anh em nhà này, cụm từ ấy chưa bao giờ khiến người ta cảm thấy an tâm.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi thấy các cậu chỉ muốn xem tôi nhảy khỏi trực thăng thôi.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Đó là phần thưởng kèm theo.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Mục đích chính vẫn là để thị uy.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lời hai cậu nói thật giả đan xen, nhưng sự háo hức muốn gây chuyện thì chắc chắn chẳng có chút giả dối nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Dù sao đi nữa, thị uy vốn cũng là một phần trong kế hoạch của tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở một nơi như Lymbo, sự tin tưởng không phải thứ có thể dễ dàng giành được. Huống hồ, tôi chỉ là một kẻ mới đến, mang theo một thân phận đột ngột xuất hiện từ hư không.",
+        },
+        {
+          "type": "narration",
+          "text": "Những người bên trong sẽ không dễ dàng tin tưởng tôi. Nhưng tôi cũng không nhất thiết phải khiến họ tin tưởng mình ngay từ đầu. Chỉ cần khiến họ phải cân nhắc kỹ trước khi quyết định gây sự với tôi là đủ. Và một kẻ không hành xử theo những quy tắc thông thường luôn khó đối phó hơn một kẻ dễ dàng bị nhìn thấu.",
+        },
+        {
+          "type": "italic",
+          "text": "“Mở cửa khoang đi.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hai giọng nói đồng thời vang lên qua tai nghe, mang theo sự phấn khích không hề che giấu.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chúc ca trực đầu tiên của chị thuận lợi, Quản trị viên Z! Chúc chị may mắn!”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cửa khoang trực thăng trượt mở sang hai bên. Gió biển mang theo hơi sương ẩm ướt lập tức ùa vào, cuốn theo màn sương trắng đục tràn qua khoang máy.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố định thiết bị đẩy phản lực cỡ nhỏ quanh thắt lưng rồi nhảy ra ngoài.",
+        },
+        {
+          "type": "narration",
+          "text": "Cơ thể nhanh chóng lao xuống dưới tác động của trọng lực. Hai luồng phản lực tốc độ cao bất ngờ phóng ra từ phía sau, hãm lại đà rơi của tôi giữa không trung.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay khi hai chân chạm xuống bãi đáp, tôi thuận theo quán tính lao về phía trước để giảm bớt lực va chạm, rồi vững vàng dừng lại ngay giữa một điểm đèn dẫn đường.",
+        },
+        {
+          "type": "narration",
+          "text": "Chiếc trực thăng dần khuất sau màn sương biển. Sự tĩnh lặng một lần nữa bao trùm lấy bãi đáp.",
+        },
+        {
+          "type": "narration",
+          "text": "Trước mắt tôi là một khoảng sân rộng nhuốm màu xanh xám. Những kết cấu thép đồ sộ cùng hệ thống cần cẩu vươn cao giữa nền trời u ám. Ánh đèn nhân tạo rải rác trong màn sương, hắt xuống mặt đất những quầng sáng nhợt nhạt.",
+        },
+        {
+          "type": "narration",
+          "text": "Không có nhân viên đón tiếp. Cũng chẳng có bất kỳ thiết bị kiểm tra tiêu chuẩn nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau một màn ra mắt chẳng mấy tuân thủ quy tắc, thứ duy nhất chờ đợi tôi tại lối ra lại là một chiếc khay bạc. Trên khay, một bộ đồng phục tối màu, một chiếc vòng đeo tay và một tai nghe liên lạc đã được bày biện ngay ngắn.",
+        },
+        {
+          "type": "italic",
+          "text": "Có vẻ Lymbo chỉ quan tâm đến việc biến con người thành một mã số trong hệ thống của mình càng nhanh càng tốt.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thay đồng phục rồi cài chiếc vòng vào cổ tay. Gần như ngay lập tức, một tia sáng mảnh quét dọc mặt trong của chiếc vòng.",
+        },
+        {
+          "type": "narration",
+          "text": "Nó đang tiến hành quét.",
+        },
+        {
+          "type": "narration",
+          "text": "Một thông báo từ hệ thống Lymbo vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Xác minh danh tính hoàn tất. Chào mừng đến với hệ thống Lymbo.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“[Quản trị viên Z, quyền truy cập của bạn đã được kích hoạt. Vui lòng đọc Sổ tay nghiệp vụ quản trị viên và hoàn thành bài đánh giá trực tuyến trong vòng tám giờ.]”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thoáng ngẩn người.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau tất cả những gì đã chuẩn bị để thâm nhập vào Lymbo, tôi không ngờ thử thách đầu tiên đang chờ đợi mình lại là một bài kiểm tra.",
+        },
+        {
+          "type": "italic",
+          "text": "“...Còn phải làm bài kiểm tra nữa à? Có thể bỏ qua không?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống lập tức đưa ra câu trả lời.",
+        },
+        {
+          "type": "italic",
+          "text": "“Nội dung đánh giá bao gồm quyền hạn và trách nhiệm của quản trị viên, nhằm giúp quản trị viên làm quen với nhiệm vụ và đảm bảo an toàn cá nhân.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Nếu không vượt qua thì sao? Tôi sẽ bị sa thải à?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Hệ thống yêu cầu quản trị viên đọc sổ tay nghiệp vụ. Bài đánh giá sẽ được mở lại sau mỗi tám giờ cho đến khi bạn đạt yêu cầu.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Kết quả đánh giá không ảnh hưởng đến việc phân công nhiệm vụ hay tính lương. Tuy nhiên, vì sự an toàn của quản trị viên, chúng tôi khuyến nghị bạn nên nắm rõ nội dung sổ tay càng sớm càng tốt.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“...”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhất thời chẳng biết phải nói gì.",
+        },
+        {
+          "type": "narration",
+          "text": "Xem ra tiêu chuẩn tuyển dụng ở Lymbo không nằm ở bằng cấp hay chứng chỉ. Điều quan trọng hơn cả là liệu người đảm nhiệm công việc này có chịu đựng nổi môi trường ở đây hay không.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chợt nhớ đến dòng chữ màu đỏ trong hồ sơ của người tiền nhiệm.",
+        },
+        {
+          "type": "italic",
+          "text": "**Đã tử vong.**",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Có lẽ lời khuyến nghị về an toàn cá nhân của hệ thống cũng không hoàn toàn là một lời nhắc nhở mang tính thủ tục.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi vừa lướt qua tài liệu trên màn hình nhỏ, vừa đeo tai nghe liên lạc. Gần như ngay lập tức, một giọng nói trẻ tuổi nhưng lạnh lùng truyền đến từ đầu bên kia.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi là Phó giám ngục của Lymbo. Quản trị viên Z, hãy di chuyển theo lộ trình do hệ thống chỉ định đến khu vực được phân công để trình diện.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Chiếc vòng trên cổ tay khẽ rung lên. Một đường chỉ dẫn mảnh phát sáng dọc theo sàn, vạch ra lộ trình mà tôi phải tuân theo. Cùng lúc đó, giọng nói lạnh lùng của Phó giám ngục lại truyền đến qua tai nghe.",
+        },
+        {
+          "type": "italic",
+          "text": "“Không được đi chệch khỏi lộ trình, cũng không được chạm vào bất kỳ thiết bị hay cơ sở vật chất nào chưa được cấp phép trên đường đi.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Lymbo sẽ không chịu trách nhiệm về hậu quả phát sinh từ bất kỳ hành động tự ý nào.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Đã hiểu.”* Tôi đáp vô cảm.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa kín dẫn vào hành lang từ từ mở ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bước qua ngưỡng cửa. Sau lưng, cánh cửa chống nổ nặng nề khép lại, ngăn cách hoàn toàn những cơn gió biển bên ngoài.",
+        },
+        {
+          "type": "narration",
+          "text": "Một không gian khác hiện ra trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Hành lang dài hun hút, không có lấy một ô cửa sổ. Những dải đèn hình chữ nhật được bố trí đều đặn trên trần, tỏa xuống thứ ánh sáng xanh lạnh lẽo. Hai bên là những bức tường tối màu cùng hàng loạt cánh cửa đóng kín, nối tiếp nhau kéo dài đến tận cuối tầm mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi men theo đường chỉ dẫn của hệ thống. Mỗi khi tôi đến gần, những cánh cửa phía trước lại tự động mở ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Suốt dọc đường, tôi không nhìn thấy lấy một bóng người. Chỉ có tiếng bước chân của chính mình vang vọng trong không gian khép kín.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đây chẳng phải là buổi trình diện của nhân viên mới sao? Đến một bóng người cũng không định cho tôi gặp à?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Kể từ khi đặt chân xuống Lymbo, người duy nhất từng trò chuyện với tôi cũng chỉ là một giọng nói truyền đến qua tai nghe.",
+        },
+        {
+          "type": "narration",
+          "text": "Mọi thứ ở đây đều được vận hành theo một quy trình định sẵn. Từ việc xác minh danh tính, cấp quyền truy cập cho đến từng bước chân của tôi, tất cả đều nằm trong sự kiểm soát của hệ thống.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bước vào thang máy ở cuối hành lang. Những con số trên màn hình điện tử liên tục giảm xuống. Thang máy đưa tôi xuống sâu hơn bên dưới công trình, cho đến khi những con số ấy đột ngột biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Màn hình không còn hiển thị bất cứ thông tin nào về vị trí hiện tại.",
+        },
+        {
+          "type": "narration",
+          "text": "Thông báo của hệ thống Lymbo vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Bạn đang tiến vào Sảnh số Một. Cấp độ quyền truy cập của khu vực hiện tại: Cao nhất.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Sảnh số Một...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức nhớ đến bức ảnh đã xem trước đó.",
+        },
+        {
+          "type": "narration",
+          "text": "Đây chính là khu vực được ghi bên cạnh tên Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Cuối cùng, tôi cũng đã đến được nơi cần đến.",
+        },
+        {
+          "type": "italic",
+          "text": "“Sau khi đến khu vực được phân công, hãy hoàn tất quy trình xác nhận đối tượng lần đầu.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng Phó giám ngục kéo tôi trở về với thực tại.",
+        },
+        {
+          "type": "italic",
+          "text": "“Không được vượt qua vạch giới hạn an toàn, cũng không được thực hiện bất kỳ cuộc trao đổi không cần thiết nào với đối tượng.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Thế nào được xem là “không cần thiết”?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Điều đó do tôi quyết định.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Câu trả lời lạnh lùng vừa dứt, cửa thang máy cũng mở ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Trước mắt tôi là một đại sảnh rộng lớn, chìm trong những gam màu xám lạnh. Ánh sáng từ trần nhà phản chiếu trên mặt sàn, làm nổi bật những đường nét hình học sắc cạnh của công trình.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, nơi này hoàn toàn khác với căn phòng giam mà tôi từng hình dung.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay giữa đại sảnh sừng sững một khối lăng trụ tam giác khổng lồ, đen tuyền. Bề mặt liền mạch của nó không có cửa, cũng chẳng để lộ bất kỳ đường nối nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Một vạch giới hạn an toàn màu đỏ bao quanh chân khối kiến trúc, phân định ranh giới mà tôi không được phép vượt qua.",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu không biết trước Sylus đang bị giam giữ tại đây, có lẽ tôi sẽ chẳng bao giờ nghĩ rằng bên trong khối kiến trúc đen đặc ấy lại có một con người.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tiến đến gần khối lăng trụ, đưa cổ tay lên trước cổng truy cập.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên Z, nhiệm vụ của bạn tại Sảnh số Một đã được xác nhận.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ngay sau lời thông báo của hệ thống, lớp phủ màu đen trên bề mặt khối lăng trụ nhanh chóng rút lên từ phía dưới, để lộ bốn vách tường trong suốt.",
+        },
+        {
+          "type": "narration",
+          "text": "Không gian bên trong dần hiện ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Chẳng có gì ngoài một chiếc giường lơ lửng.",
+        },
+        {
+          "type": "narration",
+          "text": "Và người đàn ông đã bặt vô âm tín suốt thời gian qua đang nằm trên đó, với vẻ thản nhiên như thể mọi chuyện xảy ra bên ngoài đều chẳng liên quan gì đến mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh uể oải gác một cánh tay ngang trán.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi những vách tường trong suốt sáng lên, một bên mắt đỏ hờ hững liếc nhìn thế giới bên ngoài.",
+        },
+        {
+          "type": "italic",
+          "text": "Sylus...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Là anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Tảng đá đè nặng trong lòng tôi suốt những ngày qua cuối cùng cũng được trút bỏ.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau tất cả những gì đã xảy ra, sau những ngày không nhận được bất kỳ tin tức nào về anh, cuối cùng tôi cũng có thể tận mắt nhìn thấy người mà mình đã vượt biển đến đây để tìm kiếm.",
+        },
+        {
+          "type": "narration",
+          "text": "Cẩn thận giấu đi những cảm xúc vừa dấy lên trong lòng, tôi bước đến sát vạch giới hạn an toàn.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh mắt Sylus lướt qua bộ đồng phục trên người tôi, dừng lại nơi chiếc vòng đeo tay, rồi chậm rãi trở về trên gương mặt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh mất vài giây để xác nhận người đang đứng trước mặt mình là ai. Biểu cảm trên gương mặt anh không hề thay đổi.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ có điều, người đàn ông vừa rồi còn chẳng mảy may bận tâm đến thế giới bên ngoài giờ đã chậm rãi ngồi dậy. Mái tóc bạc, đôi mắt đỏ quen thuộc, và dáng vẻ bình thản đến mức khiến người khác khó lòng đoán được anh đang nghĩ gì.",
+        },
+        {
+          "type": "italic",
+          "text": "“Em là quản trị viên thứ năm muốn tìm chết mà bước vào đây. Chào mừng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn là cách nói chuyện quen thuộc ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh mắt tôi và anh giao nhau qua vách tường trong suốt chỉ trong một thoáng. Rồi chẳng cần bất kỳ lời nhắc nhở nào, bằng sự ăn ý không cần lời giữa hai chúng tôi, cả hai cùng đưa mắt nhìn về phía thiết bị giám sát đang lơ lửng giữa không trung.",
+        },
+        {
+          "type": "narration",
+          "text": "Ống kính đen ngòm lặng lẽ hướng về phía chúng tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Từng ánh mắt, từng lời nói, từng giây trong cuộc hội ngộ ngắn ngủi này đều bị nó nuốt chửng.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa tôi và Sylus không chỉ có một vách tường trong suốt. Còn có cả những ánh mắt vô hình đang dõi theo từng cử động của hai người.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thu ánh mắt lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi lên tiếng lần nữa, tôi đã trở về với thân phận mà mình phải đảm nhiệm.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đã xác nhận Đối tượng số Một.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng Phó giám ngục lập tức truyền đến.",
+        },
+        {
+          "type": "italic",
+          "text": "“Hoàn tất xác nhận ban đầu. Lập tức rời khỏi Sảnh số Một.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vậy là hết.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi. Trước khi tôi kịp rời đi, anh cất lời.",
+        },
+        {
+          "type": "italic",
+          "text": "“Cho phép anh chúc em có một nhiệm kỳ thật dễ chịu... Thưa cô quản trị viên.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một lời chúc từ kẻ bị giam giữ dành cho vị quản trị viên mới.",
+        },
+        {
+          "type": "narration",
+          "text": "Lớp phủ màu đen một lần nữa dâng lên trên bề mặt khối lăng trụ. Những vách tường trong suốt dần biến mất, mang theo cả bóng dáng quen thuộc của người đàn ông phía bên kia.",
+        },
+        {
+          "type": "narration",
+          "text": "Chẳng bao lâu sau, trước mắt tôi lại chỉ còn một khối kiến trúc đen tuyền, im lìm giữa đại sảnh lạnh lẽo.",
+        },
+        {
+          "type": "narration",
+          "text": "Cuộc gặp gỡ đầu tiên của tôi với Sylus tại Lymbo cứ thế khép lại dưới sự giám sát nghiêm ngặt.",
+        },
       ]
     }
   ]
