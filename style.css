@@ -600,7 +600,7 @@ details[open]>.chapters,details[open]>.reader {
 
 /* Căn giữa danh sách chương truyện */
 .branch > .chapters {
-    width: 70%;
+    width: 90%;
     margin: 0 auto;
 }
 
