@@ -1,0 +1,252 @@
+/* Thông số chỉnh sửa giao diện */
+:root{
+  --width:760px;
+  --gap:12px;
+  --hover-scale:1.025;
+  --title-color:#fff1e6;
+  --paper:#fcfaf9;
+  --ink:#343943;
+  --wine:#9d342f;
+  --chapter-bg:#440000;
+  --chapter-logo-size:40px;
+  --reading-size:16px}
+*{box-sizing:border-box}
+html,
+body{margin:0;padding:0;background:transparent}
+body{font-family:'Noto Sans',Arial,sans-serif}
+#archive
+{max-width:var(--width);margin:auto;padding:12px;display:grid;gap:var(--gap)}
+button,
+summary{font:inherit;cursor:pointer}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible,
+button:focus-visible{outline:2px solid #80c9ff;outline-offset:3px}.banner{position:relative;display:block;transition:transform .22s ease;container-type:inline-size}.banner 
+img{display:block;width:100%;height:auto}.banner-title{position:absolute;left:8%;top:49%;transform:translateY(-50%);max-width:84%;font-size:clamp(13px,6.2cqw,42px);font-weight:500;color:var(--title-color);text-shadow:0 2px 6px #000;line-height:1.15}.banner-arrow{position:absolute;right:5%;top:50%;color:white;transform:translateY(-50%);font-size:clamp(12px,3cqw,24px);text-shadow:0 1px 5px #000}.branch[open]>.banner .banner-arrow{transform:translateY(-50%) rotate(180deg)}@media(hover:hover){.banner:hover{transform:scale(var(--hover-scale))}}.chapters{display:grid;gap:8px;padding:10px 4px 4px}.chapter-title{display:flex;align-items:center;gap:12px;background:linear-gradient(110deg,var(--chapter-bg),#000000);color:#f5f0e9;border:1px solid #91a9be;border-radius:5px;padding:10px 14px}.chapter-title img{width:var(--chapter-logo-size);height:var(--chapter-logo-size);object-fit:contain;flex:none}.chapter-title span{flex:1}.chapter-title::after{content:'⌄';font-size:20px}.chapter[open]>.chapter-title::after{transform:rotate(180deg)}.reader{margin-top:8px;padding:clamp(12px,4vw,28px);background:var(--paper);color:var(--ink);border-radius:5px;font-size:var(--reading-size);line-height:1.85;overflow-wrap:anywhere}.reader p{margin:0;white-space:pre-wrap}.blocks{display:grid;gap:18px}.speaker{display:inline-block;min-width:125px;padding:3px 12px;color:white;font-weight:bold;background:linear-gradient(90deg,#303b48,#54606b 75%,transparent);border-radius:4px 0 0 4px}.sylus .speaker{background:linear-gradient(90deg,#a02821,#b54139 75%,transparent)}.mc{text-align:right}.mc .speaker{background:linear-gradient(270deg,#a56b55,#c08b78 75%,transparent);border-radius:0 4px 4px 0}.dialogue{margin-top:6px;padding:10px 14px;border:1px solid #c5c9d4;border-radius:5px;background:#eff0f6}.mc .dialogue{margin-left:15%}.choices{display:grid;gap:10px}.choice{padding:10px 14px;border:1px solid #c5c9d4;border-radius:24px;background:white;color:var(--ink)}.choice:hover,.choice[aria-pressed=true]{background:var(--ink);color:white}.choice-result:not(:empty){border-left:3px solid var(--wine);background:#fff6f4;padding:14px;border-radius:4px}.story-image{display:block;width:100%;height:auto;border-radius:4px}.story-audio{width:100%}.divider{border:0;height:1px;width:60%;background:linear-gradient(90deg,transparent,#b99570,transparent)}details[open]>.chapters,details[open]>.reader{animation:reveal .25s ease-out}@keyframes reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}@media(max-width:480px){#archive{padding:8px;gap:8px}.chapter-title{padding:8px 10px;gap:8px}.reader{font-size:15px}.mc .dialogue{margin-left:8%}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Banner minh họa trong nội dung truyện */
+:root { --story-banner-width: 92%; --story-banner-ratio: 4.7 / 1; --story-banner-radius: 18px; }
+.story-image.story-banner {
+  width: var(--story-banner-width);
+  aspect-ratio: var(--story-banner-ratio);
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--story-banner-radius);
+  margin: 8px auto 24px;
+}
+@media (max-width: 480px) {
+  .story-image.story-banner { border-radius: 10px; margin-bottom: 12px; }
+}
+
+/* Tùy chỉnh màu và cỡ chữ */
+:root {
+  --reading-mobile-size: var(--reading-size);
+  --narration-color: var(--ink);
+  --dialogue-color: var(--ink);
+  --dialogue-size: var(--reading-size);
+  --chapter-title-color: #f5f0e9;
+  --chapter-title-size: 16px;
+  --speaker-color: #fff;
+  --speaker-size: 16px;
+  --choice-color: var(--ink);
+  --choice-size: var(--reading-size);
+  --banner-title-size: clamp(13px,6.2cqw,42px);
+}
+.banner-title {font-size:var(--banner-title-size)}
+.chapter-title {color:var(--chapter-title-color);font-size:var(--chapter-title-size)}
+.narration {color:var(--narration-color)}
+.dialogue {color:var(--dialogue-color);font-size:var(--dialogue-size)}
+.speaker {color:var(--speaker-color);font-size:var(--speaker-size)}
+.choice {color:var(--choice-color);font-size:var(--choice-size)}
+.choice:hover,.choice[aria-pressed=true]{color:white}
+@media(max-width:480px){.reader{font-size:var(--reading-mobile-size)}}
+
+/* =================================
+   BẢNG MÀU RIÊNG THEO NHÂN VẬT
+   ================================= */
+
+/* SYLUS */
+.branch[data-character="sylus"] {
+    --chapter-bg: #440000;
+    --chapter-bg-end: #000000;
+    --chapter-border: #95615b;
+    --chapter-title-color: #f5f0e9;
+}
+
+/* CALEB */
+.branch[data-character="caleb"] {
+    --chapter-bg: #243e60;
+    --chapter-bg-end: #6b3000;
+    --chapter-border: #b58b60;
+    --chapter-title-color: #f5f0e9;
+}
+
+/* Áp dụng bảng màu cho thanh tiêu đề chương */
+.chapter-title {
+    background: linear-gradient(
+        110deg,
+        var(--chapter-bg),
+        var(--chapter-bg-end, #000000)
+    );
+
+    border-color: var(--chapter-border, #91a9be);
+    color: var(--chapter-title-color);
+}
+
+
+/* =================================
+   SECRET VENTURE - MỤC TRUYỆN CHÍNH
+   ================================= */
+
+:root {
+    --main-width: 760px;
+    --main-banner-width: 60%;
+    --main-banner-radius: 6px;
+    --main-hover-scale: 1.025;
+    --main-content-gap: 12px;
+    --main-arrow-color: #ffffff;
+    --main-arrow-size: 24px;
+
+    /* Điều chỉnh vị trí */
+    --main-position-x: 50%;
+    --main-position-y: 0px;
+}
+
+/* Khung mục chính */
+.main-section {
+    width: 100%;
+    max-width: var(--main-width);
+    margin: 0 auto;
+}
+
+/* Nút mở mục chính */
+.main-banner {
+    position: relative;
+    display: block;
+    width: var(--main-banner-width);
+
+    left: var(--main-position-x);
+    margin: 0;
+    margin-top: var(--main-position-y);
+
+    transform: translateX(-50%);
+
+    cursor: pointer;
+    transition: transform .25s ease;
+}
+
+/* Ảnh GIF */
+.main-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--main-banner-radius);
+}
+
+/* Mũi tên dropdown */
+.main-arrow {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: var(--main-arrow-size);
+    color: var(--main-arrow-color);
+    transition: transform .25s ease;
+}
+
+/* Xoay mũi tên khi mở */
+.main-section[open] > .main-banner .main-arrow {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Hiệu ứng hover */
+@media (hover: hover) {
+    .main-banner:hover {
+        transform: translateX(-50%)
+                   scale(var(--main-hover-scale));
+    }
+}
+
+/* Khoảng cách giữa mục chính và các nhánh */
+.main-section > #archive {
+    padding-top: var(--main-content-gap);
+}
+
+/* Hiệu ứng xuất hiện các nhánh truyện */
+.main-section[open] > #archive {
+    animation: reveal .3s ease-out;
+}
+
+/* Giao diện điện thoại */
+@media (max-width: 480px) {
+    .main-arrow {
+        font-size: 18px;
+    }
+
+    .main-section > #archive {
+        padding-top: 8px;
+    }
+}
+
+/* =================================
+   TITLE VÀ SUBTITLE
+   ================================= */
+
+:root {
+    /* Vị trí cụm tiêu đề */
+    --heading-x: 8%;
+    --heading-y: 50%;
+    --heading-width: 80%;
+    --heading-align: left;
+
+    /* Định dạng subtitle */
+    --subtitle-color: #e4d5cb;
+    --subtitle-size: clamp(10px, 2.5cqw, 18px);
+    --subtitle-weight: 400;
+    --subtitle-gap: 5px;
+    --subtitle-spacing: 1px;
+    --subtitle-opacity: 0.9;
+}
+
+.banner-heading {
+    position: absolute;
+    left: var(--heading-x);
+    top: var(--heading-y);
+    width: var(--heading-width);
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--subtitle-gap);
+
+    text-align: var(--heading-align);
+}
+
+.banner-heading .banner-title {
+    position: static;
+    transform: none;
+    max-width: 100%;
+    display: block;
+}
+
+.banner-subtitle {
+    display: block;
+    color: var(--subtitle-color);
+    font-size: var(--subtitle-size);
+    font-weight: var(--subtitle-weight);
+    letter-spacing: var(--subtitle-spacing);
+    opacity: var(--subtitle-opacity);
+    line-height: 1.4;
+    text-shadow: 0 2px 5px #000000;
+}
+
+/* Subtitle riêng của Sylus */
+.branch[data-character="sylus"] {
+    --subtitle-color: #dfb5ae;
+}
+
+/* Subtitle riêng của Caleb */
+.branch[data-character="caleb"] {
+    --subtitle-color: #c9d8e6;
+}

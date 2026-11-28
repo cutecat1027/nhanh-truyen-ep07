@@ -1,0 +1,37 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Interactive Story Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Mục chính Secret Venture -->
+    <details class="main-section">
+
+        <!-- Nút GIF mở mục chính -->
+        <summary class="main-banner">
+            <img src="assets/secret.gif" alt="Secret Venture">
+            <span class="main-arrow">⌄</span>
+        </summary>
+
+        <!-- Kho truyện -->
+        <main id="archive" aria-label="Kho truyện"></main>
+
+    </details>
+
+    <!-- Dữ liệu các nhánh truyện -->
+    <script src="stories/trajectory.js"></script>
+    <script src="stories/silence.js"></script>
+    <script src="stories/abyssal.js"></script>
+    <script src="stories/beyond.js"></script>
+
+    <!-- Script điều khiển -->
+    <script src="script.js"></script>
+
+</body>
+</html>
