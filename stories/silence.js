@@ -1,7 +1,7 @@
 // Chỉnh tiêu đề, logo và nội dung truyện tại đây.
 window.STORIES = window.STORIES || [];
 window.STORIES.push({
-  "title": "Our Trajectory Astray",
+  "title": "Silence of the Cosmo",
   character: "Caleb",
   "image": "assets/trajectory.png",
   "logo": "assets/chapter-logo.svg",
