@@ -997,3 +997,32 @@ details[open]>.chapters,details[open]>.reader {
     }
 
 }
+
+
+/* CONTINUOUS DIZZY VISION — thay thế CSS dizzy cũ */
+:root {
+    --dizzy-width: 100%;
+    --dizzy-height: 500px;
+    --dizzy-radius: 8px;
+    --dizzy-duration: 4s;
+    --dizzy-blur: 3px;
+    --dizzy-zoom: 1;
+    --dizzy-position: center;
+    --dizzy-fit: contain;
+}
+.dizzy-block { width: var(--dizzy-width); max-width: 100%; margin: 12px auto; display: grid; gap: 10px; }
+.dizzy-scene { position: relative; width: 100%; height: var(--dizzy-height); overflow: hidden; border-radius: var(--dizzy-radius); background: transparent; }
+.dizzy-main { display: block; width: 100%; height: 100%; object-fit: var(--dizzy-fit); object-position: var(--dizzy-position); }
+.dizzy-scene.is-playing .dizzy-main { animation: continuous-dizzy var(--dizzy-duration) ease-in-out infinite; }
+@keyframes continuous-dizzy {
+    0%, 100% { filter: blur(0); transform: scale(1); }
+    50% { filter: blur(var(--dizzy-blur)); transform: scale(var(--dizzy-zoom)); }
+}
+.dizzy-scene.is-paused .dizzy-main { animation: none; filter: none; transform: none; }
+.dizzy-caption { text-align: center; font-style: italic; line-height: 1.85; }
+.dizzy-control { justify-self: center; padding: 4px 12px; background: transparent; border: 1px solid #819dab66; border-radius: 20px; color: inherit; font-size: 11px; cursor: pointer; }
+@media (max-width: 480px) { .dizzy-scene { max-height: 75vh; } }
+@media (prefers-reduced-motion: reduce) {
+    .dizzy-main { animation: none !important; filter: none !important; transform: none !important; }
+    .dizzy-control { display: none; }
+}

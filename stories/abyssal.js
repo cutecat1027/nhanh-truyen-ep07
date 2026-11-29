@@ -1642,7 +1642,7 @@ window.STORIES.push({
           "type": "narration",
           "text": "Xem ra, trong cái logic vận hành lạnh lùng của nơi này, ngay cả tình đồng nghiệp cũng chẳng phải là một kẽ hở mà tôi có thể tận dụng.",
         },
-                {
+        {
           "type": "narration",
           "text": "Trước mắt tôi lại là khối lăng trụ tam giác quen thuộc. Lớp kính đen bao phủ bên ngoài che khuất hoàn toàn không gian bên trong. Ánh sáng từ trần sảnh hắt xuống những đường viền sắc nét của buồng giam, càng làm nổi bật sự tĩnh lặng của nó.",
         },
@@ -2295,7 +2295,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "NỞ đâu đó, phía sau những ống kính giám sát lạnh lẽo kia, có kẻ đang âm thầm quan sát từng hành động của tôi. Chúng đang chờ xem liệu Quản trị viên Z có đủ năng lực để đảm nhiệm công việc tại Sảnh số Một hay không.",
+          "text": "Ở đâu đó, phía sau những ống kính giám sát lạnh lẽo kia, có kẻ đang âm thầm quan sát từng hành động của tôi. Chúng đang chờ xem liệu Quản trị viên Z có đủ năng lực để đảm nhiệm công việc tại Sảnh số Một hay không.",
         },
         {
           "type": "italic",
@@ -2353,6 +2353,18 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "type": "italic",
           "text": "“Bài kiểm tra sức chịu đựng đã được khởi động. Bắt đầu chuỗi áp chế số Một.”",
           indent: 30,
+        },
+        {
+          "type": "dizzy",
+          "src": "assets/sylus-dizzy.png",
+          "width": "100%",
+          "height": "600px",
+          "duration": "4s",
+          "blur": "3px",
+          "zoom": 1,
+          "radius": "0px",
+          "position": "center",
+          "fit": "contain"
         },
         {
           "type": "italic",
