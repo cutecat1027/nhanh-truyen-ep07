@@ -183,9 +183,9 @@ summary:focus-visible, button:focus-visible {
 .dialogue {
     margin-top: 6px;
     padding: 10px 14px;
-    border: 1px solid #c5c9d4;
+    border: 1px solid #5b6185;
     border-radius: 5px;
-    background: #eff0f6;
+    background: #5b6185;
 }
 
 .mc .dialogue {
@@ -691,4 +691,309 @@ details[open]>.chapters,details[open]>.reader {
         --chapter-subtitle-size: 11px;
         --chapter-subtitle-gap: 3px;
     }
+}
+
+/* =================================
+   ĐOẠN VĂN CÓ ẢNH NỀN
+   ================================= */
+
+:root {
+
+    --image-text-width: 100%;
+    --image-text-height: 220px;
+    --image-text-radius: 10px;
+
+    --image-text-overlay: 0.45;
+
+    --image-text-color: #fff1e6;
+    --image-text-size: 16px;
+    --image-text-line-height: 1.85;
+    --image-text-align: center;
+
+    --image-text-padding: 30px;
+}
+
+.image-text {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    width: var(--image-text-width);
+    min-height: var(--image-text-height);
+
+    margin: 10px auto;
+    padding: var(--image-text-padding);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: var(--image-text-radius);
+    overflow: hidden;
+
+    color: var(--image-text-color);
+    font-size: var(--image-text-size);
+    line-height: var(--image-text-line-height);
+    text-align: var(--image-text-align);
+}
+
+/* Lớp phủ tối trên ảnh nền */
+
+.image-text::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: rgba(
+        0, 0, 0, var(--image-text-overlay)
+    );
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Nội dung văn bản */
+
+.image-text-content {
+    position: relative;
+    white-space: pre-wrap;
+    text-shadow: 0 2px 6px #00000080;
+}
+
+/* Giao diện điện thoại */
+
+@media (max-width: 480px) {
+
+    .image-text {
+        padding: 20px;
+    }
+
+}
+
+
+/* =================================
+   HOLOGRAM INTERFACE
+   ================================= */
+
+:root {
+
+    /* Kích thước bối cảnh */
+    --holo-height: 550px;
+
+    /* Vị trí màn hình */
+    --holo-width: 65%;
+    --holo-x: 50%;
+    --holo-y: 12%;
+
+    /* Màu sắc hologram */
+    --holo-opacity: 0.65;
+    --holo-border: #8de8ff;
+    --holo-text: #d9edf5;
+    --holo-title-color: #a4d7e9;
+    --holo-warning-color: #ff6868;
+
+    /* Kích thước chữ */
+    --holo-title-size: 11px;
+    --holo-text-size: 14px;
+    --holo-warning-size: 12px;
+
+    /* Vị trí nút */
+    --holo-button-x: 82%;
+    --holo-button-y: 68%;
+
+    /* Màu sắc nút */
+    --holo-button-bg: #f0dfc8;
+    --holo-button-color: #604c40;
+    --holo-button-size: 14px;
+}
+
+/* Bối cảnh */
+
+.hologram-block {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    min-height: var(--holo-height);
+
+    background-color: #101b24;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Màn hình hologram */
+
+.hologram-screen {
+    position: absolute;
+
+    left: var(--holo-x);
+    top: var(--holo-y);
+    width: var(--holo-width);
+
+    transform: translateX(-50%);
+
+    padding: clamp(14px, 3vw, 28px);
+
+    background: linear-gradient(
+        180deg,
+        rgba(65, 125, 150, var(--holo-opacity)),
+        rgba(12, 28, 45, var(--holo-opacity)) 15%,
+        rgba(12, 28, 45, var(--holo-opacity)) 85%,
+        rgba(100, 220, 240, var(--holo-opacity))
+    );
+
+    border: 1px solid var(--holo-border);
+
+    box-shadow:
+        0 0 15px #76dfff55,
+        inset 0 0 18px #76dfff33;
+
+    backdrop-filter: blur(3px);
+
+    color: var(--holo-text);
+    font-size: var(--holo-text-size);
+    line-height: 1.8;
+}
+
+/* Hiệu ứng scanline */
+
+.hologram-screen::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: repeating-linear-gradient(
+        0deg,
+        transparent 0px,
+        transparent 3px,
+        #a5eaff0c 4px
+    );
+
+    pointer-events: none;
+}
+
+/* Tiêu đề màn hình */
+
+.hologram-heading {
+    color: var(--holo-title-color);
+    font-size: var(--holo-title-size);
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+
+    border-bottom: 1px solid #8de8ff44;
+}
+
+/* Nội dung màn hình */
+
+.hologram-content {
+    position: relative;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Cảnh báo */
+
+.hologram-warning {
+    color: var(--holo-warning-color);
+    font-size: var(--holo-warning-size);
+
+    margin-top: 18px;
+    padding-top: 10px;
+
+    border-top: 1px solid #8de8ff44;
+    white-space: pre-wrap;
+}
+
+/* Trạng thái xác nhận thành công */
+
+.hologram-success {
+    --holo-border: #8ee2cf;
+    --holo-warning-color: #8ee2cf;
+}
+
+/* Vị trí các nút tương tác */
+
+.hologram-actions {
+    position: absolute;
+
+    left: var(--holo-button-x);
+    top: var(--holo-button-y);
+
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Nút tương tác */
+
+.hologram-button {
+    padding: 9px 22px;
+
+    border: 1px solid #ffffff66;
+    border-radius: 30px;
+
+    background: var(--holo-button-bg);
+    color: var(--holo-button-color);
+
+    font-family: Georgia, serif;
+    font-size: var(--holo-button-size);
+    font-weight: bold;
+
+    letter-spacing: 1px;
+    white-space: nowrap;
+
+    box-shadow: 0 3px 12px #00000044;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.hologram-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px #f0dfc866;
+}
+
+.hologram-button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* Nội dung sau khi tương tác */
+
+.hologram-result:not(:empty) {
+    position: relative;
+
+    margin-top: var(--holo-height);
+    padding: 20px;
+
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* Giao diện điện thoại */
+
+@media (max-width: 480px) {
+
+    :root {
+        --holo-height: 480px;
+        --holo-width: 85%;
+        --holo-text-size: 12px;
+        --holo-title-size: 10px;
+        --holo-warning-size: 11px;
+        --holo-button-size: 12px;
+    }
+
 }

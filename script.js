@@ -81,6 +81,182 @@ function blocks(items = []) {
                 break;
             }
 
+
+// =================================
+// GIAO DIỆN HOLOGRAM TƯƠNG TÁC
+// =================================
+
+case 'hologram': {
+
+    n = el('div', 'hologram-block');
+
+    // Ảnh nền bối cảnh
+    if (b.src) {
+        n.style.backgroundImage = `url("${b.src}")`;
+    }
+
+    // Các thông số tùy chỉnh
+    const settings = {
+        height: '--holo-height',
+        width: '--holo-width',
+        x: '--holo-x',
+        y: '--holo-y',
+        opacity: '--holo-opacity',
+        buttonX: '--holo-button-x',
+        buttonY: '--holo-button-y'
+    };
+
+    for (const [key, variable] of Object.entries(settings)) {
+        if (b[key] != null) {
+            n.style.setProperty(variable, b[key]);
+        }
+    }
+
+    if (b.position) {
+        n.style.backgroundPosition = b.position;
+    }
+
+    // Màn hình hologram
+    const screen = el('div', 'hologram-screen');
+
+    const heading = el(
+        'div',
+        'hologram-heading',
+        b.title || 'SYSTEM TERMINAL'
+    );
+
+    const content = rich(
+        el('div', 'hologram-content'),
+        b.text || ''
+    );
+
+    const warning = rich(
+        el('div', 'hologram-warning'),
+        b.warning || ''
+    );
+
+    if (!b.warning) warning.hidden = true;
+
+    screen.append(heading, content, warning);
+
+    // Khu vực nút tương tác
+    const actions = el('div', 'hologram-actions');
+
+    // Nội dung xuất hiện sau khi tương tác
+    const result = el('div', 'hologram-result');
+    result.setAttribute('aria-live', 'polite');
+
+    for (const option of b.options || []) {
+
+        const btn = el(
+            'button',
+            'hologram-button',
+            option.label
+        );
+
+        btn.type = 'button';
+
+        btn.addEventListener('click', () => {
+
+            // Thay đổi nội dung màn hình
+            if (option.text != null) {
+                content.replaceChildren();
+                rich(content, option.text);
+            }
+
+            // Thay đổi tiêu đề
+            if (option.title != null) {
+                heading.textContent = option.title;
+            }
+
+            // Thay đổi cảnh báo
+            if (option.warning != null) {
+                warning.replaceChildren();
+                rich(warning, option.warning);
+                warning.hidden = !option.warning;
+            }
+
+            // Thay đổi ảnh nền
+            if (option.src) {
+                n.style.backgroundImage =
+                    `url("${option.src}")`;
+            }
+
+            // Đổi nội dung nút
+            if (option.newLabel != null) {
+                btn.textContent = option.newLabel;
+            }
+
+            // Hiệu ứng xác nhận thành công
+            if (option.success) {
+                screen.classList.add('hologram-success');
+            }
+
+            // Hiển thị nội dung truyện tiếp theo
+            if (option.blocks) {
+                result.replaceChildren(
+                    blocks(option.blocks)
+                );
+            }
+
+            // Vô hiệu hóa nút sau khi nhấn
+            if (option.once) {
+                btn.disabled = true;
+            }
+
+        });
+
+        actions.append(btn);
+    }
+
+    n.append(screen, actions, result);
+
+    break;
+}
+
+
+            // Đoạn văn có ảnh nền
+case 'imageText': {
+
+    n = el('div', 'image-text');
+
+    // Đường dẫn ảnh nền
+    n.style.backgroundImage =
+        `url("${b.src}")`;
+
+    // Vị trí ảnh nền
+    if (b.position) {
+        n.style.backgroundPosition = b.position;
+    }
+
+    // Độ tối của lớp phủ
+    if (b.overlay != null) {
+        n.style.setProperty(
+            '--image-text-overlay',
+            b.overlay
+        );
+    }
+
+    // Chiều cao tối thiểu
+    if (b.height != null) {
+        n.style.minHeight =
+            typeof b.height === 'number'
+                ? b.height + 'px'
+                : b.height;
+    }
+
+    // Nội dung văn bản
+    const content = rich(
+        el('p', 'image-text-content'),
+        b.text
+    );
+
+    n.append(content);
+
+    break;
+}
+
+
             // Hình ảnh và banner minh họa
             case 'image':
             case 'banner':

@@ -1536,6 +1536,977 @@ window.STORIES.push({
           "text": "Cuộc gặp gỡ đầu tiên của tôi với Sylus tại Lymbo cứ thế khép lại dưới sự giám sát nghiêm ngặt.",
         },
       ]
+    },
+
+
+
+    {
+      "title": "Câu truyện 03: Đối Tượng Cấp 1",
+      "logo": "assets/abyssalrecall-03.png",
+      "subtitle": "[Trong quá trình kiểm tra, tôi phát hiện Sylus đang bị khống chế bởi buồng giam phản vật chất và các mạch áp chế. Bị buộc phải khởi động bài kiểm tra sức chịu đựng đầy đau đớn ấy, tất cả những gì tôi có thể làm là...]",
+      "blocks": [
+        /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
+        
+        {
+          "type": "imageText",
+          "src": "assets/Intercom_Center_Night_Sun_1.jpg",
+          "text": `**Sổ tay nghiệp vụ quản trị viên: Công việc thường ngày – Kiểm tra**
+
+1. Công tác kiểm tra hằng ngày bắt đầu vào lúc 9 giờ sáng.
+2. Đối với các khu vực bên ngoài các sảnh, hai quản trị viên phải cùng tiến hành kiểm tra và luân phiên đảm nhiệm vai trò xác minh dữ liệu và giám sát.
+3. Không được tiến vào các sảnh thuộc phạm vi quản lý của mình ngoài giờ làm việc, trừ trường hợp thực sự cần thiết.
+4. Không được tiến vào các sảnh nằm ngoài phạm vi quản lý của mình trong giờ làm việc, trừ trường hợp thực sự cần thiết.
+12. ...
+
+36. Quản trị viên Sảnh số Một không được tiết lộ tình trạng cơ sở vật chất cho những người không có thẩm quyền, chuyển giao hoặc cho mượn quyền truy cập của quản trị viên, hay mang những vật dụng không liên quan đến công việc vào Sảnh số Một. Các đối tượng thuộc những sảnh khác không được phép tiến vào. Nghiêm cấm tiến vào khi không có sự giám sát của Hệ thống Lymbo hoặc Phó giám ngục.
+`,
+          "height": 220,
+          "overlay": 0.45,
+          "color": "#fff1e6",
+          "size": 16,
+          "align": "left",
+          "lineHeight": 1.85,
+          "position": "center"
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đã không vượt qua bài đánh giá tối qua.",
+        },
+        {
+          "type": "narration",
+          "text": "Không phải vì tôi không thể ghi nhớ toàn bộ nội dung. Trái lại, càng đọc, tôi càng nhận ra cuốn sổ tay nghiệp vụ tưởng chừng khô khan này lại chứa đựng không ít thông tin hữu ích. Những thông tin nằm rải rác giữa hàng loạt quy định, nếu được xâu chuỗi lại, có lẽ sẽ giúp tôi hiểu thêm về cách nơi này vận hành.",
+        },
+        {
+          "type": "narration",
+          "text": "Vì vậy, tôi quyết định giữ nó lại để nghiên cứu thêm mỗi khi có thời gian rảnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Mỗi điều khoản đều được quy định vô cùng chi tiết, nhưng những điều khoản liên quan đến Sảnh số Một lại dài dòng đến mức bất thường. Hơn nữa, tất cả đều được đặt ở cuối sổ tay.",
+        },
+        {
+          "type": "italic",
+          "text": "Chẳng lẽ... chúng được bổ sung riêng vì Sylus sao?",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tạm cất nghi vấn ấy vào một góc trong đầu. Đúng chín giờ sáng, ngày làm việc chính thức đầu tiên của tôi tại Lymbo bắt đầu.",
+        },
+        {
+          "type": "narration",
+          "text": "Không có tiếng chuông báo hiệu. Dọc theo hành lang dài hun hút, những dải đèn trên trần lần lượt sáng lên, phủ ánh sáng trắng lạnh lẽo lên các vách tường. Những cánh cửa nằm im lìm hai bên lối đi, nối tiếp nhau trong một không gian gần như đơn sắc.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh sáng lan dần theo hành lang hình vòng tròn, tựa như một mệnh lệnh không lời, nhắc nhở tất cả mọi người rằng đã đến lúc bắt đầu công việc.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của Hệ thống Lymbo vang lên giữa không gian tĩnh lặng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quy trình kiểm tra định kỳ các khu vực tầng sâu sẽ bắt đầu ngay bây giờ.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Yêu cầu toàn bộ nhân viên kiểm tra xác nhận quyền hạn và duy trì khoảng cách an toàn.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Phối hợp cùng một quản trị viên lâu năm, tôi lần lượt hoàn thành từng hạng mục được liệt kê trong sổ tay nghiệp vụ. Công tác kiểm tra tại vài khu vực đầu tiên diễn ra khá nhanh chóng.",
+        },
+        {
+          "type": "narration",
+          "text": "Xác minh cường độ rào chắn, ghi nhận các chỉ số sinh tồn, xác nhận tình trạng hoạt động của hệ thống áp chế, tải dữ liệu lên...",
+        },
+        {
+          "type": "narration",
+          "text": "Mọi thứ đều diễn ra theo một trình tự cố định.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, khi chúng tôi đến Sảnh số Một, người đồng nghiệp ấy lại quay đầu rời đi mà không nói một lời, như thể phần công việc nguy hiểm nhất vốn dĩ chỉ thuộc về trách nhiệm của riêng tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lặng lẽ nhìn theo.",
+        },
+        {
+          "type": "italic",
+          "text": "... Cứ tưởng có thể xây dựng được chút tình đồng nghiệp.",
+        },
+        {
+          "type": "narration",
+          "text": "Xem ra, trong cái logic vận hành lạnh lùng của nơi này, ngay cả tình đồng nghiệp cũng chẳng phải là một kẽ hở mà tôi có thể tận dụng.",
+        },
+                {
+          "type": "narration",
+          "text": "Trước mắt tôi lại là khối lăng trụ tam giác quen thuộc. Lớp kính đen bao phủ bên ngoài che khuất hoàn toàn không gian bên trong. Ánh sáng từ trần sảnh hắt xuống những đường viền sắc nét của buồng giam, càng làm nổi bật sự tĩnh lặng của nó.",
+        },
+        {
+          "type": "hologram",
+          "src": "assets/lymbo_hall_one.png",
+          "height": "550px",
+          "position": "center",
+          "width": "65%",
+          "x": "50%",
+          "y": "15%",
+          "opacity": 0.65,
+          "title": "LYMBO SYSTEM",
+          "text": `Đối tượng kiểm tra: Mục tiêu số Một
+Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
+
+    "warning": "⚠ DUY TRÌ KHOẢNG CÁCH",
+
+    "buttonX": "75%",
+    "buttonY": "55%",
+
+    "options": [
+        {
+            "label": "Xác nhận.",
+
+            "text": "Thông tin kiểm tra đã được xác nhận.",
+
+            "warning": "✓ ĐÃ CẤP QUYỀN TRUY CẬP",
+
+            "newLabel": "Đã xác nhận.",
+
+            "success": true,
+            "once": true,
+
+            "blocks": [
+                {
+                    "type": "narration",
+                    "text": "Tôi xác nhận thông tin trên màn hình."
+                },
+            ]
+        }
+    ]
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của hệ thống một lần nữa vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên Z, vui lòng hoàn tất lượt xác minh đầu tiên đối với lớp ngoài của U Ảnh Thất. Phó giám ngục sẽ tiến hành kiểm duyệt.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Lại là Phó giám ngục...",
+        },
+        {
+          "type": "narration",
+          "text": "So với vị Giám ngục trên danh nghĩa mà tôi vẫn chưa có cơ hội gặp mặt, có lẽ vị cấp phó này mới là người thực sự nắm quyền kiểm soát các hoạt động thường ngày tại Lymbo.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đã hiểu.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lớp màu đen bao phủ vách kính hình lăng trụ tam giác dần rút đi, tựa như bóng tối đang tan biến dưới ánh sáng. Không gian bên trong U Ảnh Thất từng chút một hiện ra. Ánh đèn trắng từ trần sảnh chiếu xuống chiếc giường lơ lửng giữa buồng giam.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus vẫn giữ dáng vẻ ung dung thường ngày. Mái tóc bạc dưới ánh đèn lạnh, chiếc áo sơ mi xám sẫm cùng những dây đai đen ôm lấy thân người. Trông anh chẳng có vẻ gì là đang bất an trước cuộc kiểm tra sắp diễn ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi giữ ánh mắt hướng thẳng về phía trước, đi ngang qua anh. Tiến đến bàn điều khiển, tôi kết nối với thiết bị đầu cuối theo đúng quy trình.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đang tiến hành xác minh rào chắn bên ngoài.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói đều đều của Hệ thống Lymbo vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Thiết bị áp chế hoạt động ổn định. Áp suất bên trong U Ảnh Thất ổn định. Thiết bị che mắt phải đang hoạt động.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Dữ liệu theo thời gian thực của Sylus lần lượt hiện lên trên màn hình.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chăm chú quan sát đường biểu diễn dao động Evol của anh. Nó gần như đã bị ép thành một đường thẳng. Chỉ thỉnh thoảng mới có một đỉnh dao động nhỏ nhô lên rồi nhanh chóng hạ xuống.",
+        },
+        {
+          "type": "italic",
+          "text": "Năng lượng của Sylus thực sự có thể bị áp chế đến mức này sao...",
+        },
+        {
+          "type": "narration",
+          "text": "Đầu ngón tay tôi dừng lại bên mép màn hình trong giây lát. Tôi nhanh chóng ghi nhớ từng thông số trước khi nhấn nút xác nhận hoàn tất hạng mục đầu tiên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đã hoàn tất xác minh lớp ngoài. Dao động Evol của đối tượng nằm dưới ngưỡng cảnh báo.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Em học nhanh đấy.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói trầm thấp quen thuộc bất chợt vang lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đã buông hai tay đang khoanh trước ngực xuống, quay mặt về phía tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đối tượng số Một, giữ im lặng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lời cảnh cáo của hệ thống dường như chẳng có chút tác dụng nào đối với anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hơi nghiêng mặt, thản nhiên đáp lại.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chỉ là kiểm tra định kỳ thôi mà. Tù nhân không được phép chia sẻ chút kinh nghiệm của mình sao?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh ngừng một chút rồi nói tiếp, giọng điệu vẫn mang theo vẻ châm biếm quen thuộc.",
+        },
+        {
+          "type": "italic",
+          "text": "“Mức độ tiếp đãi thế này còn chẳng đáng được xếp hạng trong số những nhà tù anh từng ghé qua.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Đây là pháo đài Lymbo, không phải nhà tù.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đáp lại bằng giọng điệu nghiêm túc của một quản trị viên đang làm nhiệm vụ.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus quay mặt về phía tôi. Khóe môi anh khẽ nhếch lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Ai nói một nơi nhất thiết phải có hai chữ “nhà tù” trong tên gọi thì mới được xem là nhà tù?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng cười của anh vang lên, lạc lõng giữa những vách kính lạnh lẽo và âm thanh vô cảm của hệ thống. Tôi khẽ rũ mi mắt, cẩn thận giấu đi những cảm xúc không nên xuất hiện trên gương mặt mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, Sylus dường như chẳng có ý định để tôi yên ổn hoàn thành công việc.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh khoanh một tay trước ngực, tay còn lại đưa lên bên thái dương. Đầu hơi nghiêng, ánh mắt hướng về phía tôi với vẻ trêu chọc.",
+        },
+        {
+          "type": "italic",
+          "text": "“Này, lính mới. Trong lúc đào tạo, chẳng ai nói với em rằng quá tận tụy với công việc có thể thu hút những sự chú ý không mong muốn sao?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Qua khóe mắt, tôi thoáng thấy ba thiết bị giám sát đang lơ lửng trong góc phòng.",
+        },
+        {
+          "type": "narration",
+          "text": "Ống kính của chúng ánh lên thứ ánh sáng lạnh lẽo, vô cảm. Từ vị trí của tôi đến nơi Sylus đang đứng, không một góc độ nào nằm ngoài phạm vi giám sát của chúng.",
+        },
+        {
+          "type": "italic",
+          "text": "Ngay khi tôi bước vào đây, đã có ít nhất ba thiết bị giám sát khóa mục tiêu vào tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi vẫn giữ nguyên vẻ mặt, không để ánh mắt mình dừng lại quá lâu ở bất kỳ thiết bị nào.",
+        },
+        {
+          "type": "italic",
+          "text": "Là Hệ thống Lymbo hay Phó giám ngục? Hay thậm chí là vị Giám ngục bí ẩn kia...",
+        },
+        {
+          "type": "narration",
+          "text": "Trái ngược với tôi, Sylus dường như hiểu rõ tình cảnh của mình hơn ai hết. Anh biết những gì đang diễn ra ở đây, trong khi tôi vẫn phải lần mò giữa vô số điều chưa sáng tỏ.",
+        },
+        {
+          "type": "narration",
+          "text": "Vậy mà tôi mới là người đến đây để giúp anh.",
+        },
+        {
+          "type": "italic",
+          "text": "Xét về khả năng gây chuyện, những trò quậy phá của cặp song sinh chẳng khác nào trò trẻ con so với những gì Sylus đã làm.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hơi cúi đầu, gương mặt tiến gần hơn về phía tôi. Dưới những lọn tóc bạc rủ xuống trán, đôi mắt đỏ chăm chú quan sát biểu cảm trên gương mặt tôi. Khóe môi anh thoáng hiện một nét cười.",
+        },
+        {
+          "type": "italic",
+          "text": "“Ánh mắt em có vẻ chẳng mấy biết ơn trước lời nhắc nhở đầy thiện ý của anh nhỉ.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Đối tượng số Một-”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Chừng nào ngươi còn chưa im miệng, ta cũng sẽ không im lặng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus ngắt lời hệ thống một cách không chút khách khí. Anh khẽ nghiêng đầu, vẻ thản nhiên trên gương mặt vẫn không hề thay đổi.",
+        },
+        {
+          "type": "narration",
+          "text": "Một khoảng lặng ngắn ngủi trôi qua trước khi giọng nói máy móc ấy lại vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“...Tiến hành hạng mục kiểm tra tiếp theo. Xác nhận tình trạng hoạt động của các thiết bị áp chế. Quản trị viên Z, vui lòng thực hiện theo quy trình được chỉ định.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Anh đúng là muốn hại chết tôi mà.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thầm than thở trong lòng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đã hiểu. Bắt đầu tiến hành xác nhận…”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lấy lại bình tĩnh, tôi đi theo màn hình được gắn trên cánh tay cơ khí, vòng sang bên hông buồng giam bằng kính mang tên U Ảnh Thất.",
+        },
+        {
+          "type": "narration",
+          "text": "Những đường viền hình học sắc nét của buồng giam phản chiếu ánh đèn trắng từ trên cao. Bên trong, một thiết bị trông giống như sự kết hợp giữa giường bệnh và bàn phẫu thuật từ từ nâng lên, để lộ những lỗ mở vốn được giấu kín trên bức tường phía sau.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi còn chưa kịp hiểu chúng có tác dụng gì thì vài ống dẫn to bằng ngón tay đã ngoằn ngoèo vươn ra từ bên trong.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên Z, hãy kích hoạt khóa chuyển động của đối tượng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thoáng khựng lại.",
+        },
+        {
+          "type": "italic",
+          "text": "“...Đã hiểu.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một cảm giác bất an dấy lên trong lồng ngực. Tôi nhìn về phía Sylus, nhưng trên gương mặt anh vẫn không có bất kỳ dấu hiệu bất thường nào. Vẻ bình thản ấy khiến tôi không thể đoán được điều gì sắp xảy ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhấn nút kích hoạt.",
+        },
+        {
+          "type": "narration",
+          "text": "U Ảnh Thất bắt đầu vận hành với một tiếng ù nhẹ. Một đầu dò quét từ từ hạ xuống, chiếu những tia sáng đỏ mảnh lên các khớp và cổ của Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên màn hình điều khiển, mô hình cơ thể người trong trạng thái bị khóa hiện ra. Ngay phía trên đầu mô hình, một dòng chữ in đậm liên tục nhấp nháy.",
+        },
+        {
+          "type": "bold",
+          "text": "[HẠN CHẾ HOÀN TOÀN KHẢ NĂNG VẬN ĐỘNG]",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus khẽ nghiêng đầu nhìn tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Kể từ khi tên quản trị viên trước bỏ chạy, các người đều trở nên thận trọng hơn nhỉ.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ánh mắt anh vẫn bình thản. Anh nói về những thiết bị đang được dùng để khống chế chính mình bằng giọng điệu nhẹ tênh, như thể đó chẳng phải chuyện gì đáng bận tâm.",
+        },
+        {
+          "type": "italic",
+          "text": "“Một buồng giam phản vật chất vẫn chưa đủ, còn phải bổ sung cả khóa chuyển động, mạch áp chế và tác nhân vô hiệu hóa nữa. Hừ.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh hơi nhíu mày, nghiêng mặt sang một bên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Ta đáng sợ đến thế sao?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Đối tượng số Một, giữ im lặng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không đáp lời anh. Sự chú ý của tôi lúc này đã dồn cả vào những thuật ngữ vừa được nhắc đến.",
+        },
+        {
+          "type": "italic",
+          "text": "Thiết bị áp chế trong buồng giam bằng kính này hoạt động bằng phản vật chất sao? Thảo nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhớ lại đường biểu diễn dao động Evol gần như nằm ngang trên màn hình lúc nãy.",
+        },
+        {
+          "type": "italic",
+          "text": "Khóa chuyển động thì tôi đã tận mắt chứng kiến cách nó hoạt động. Tuy nhiên, vẫn chưa rõ hai thứ còn lại có tác dụng gì... Lát nữa phải xem trong sổ tay có ghi chép về chúng không.",
+        },
+        {
+          "type": "narration",
+          "text": "Buồng giam phản vật chất.",
+        },
+        {
+          "type": "narration",
+          "text": "Khóa chuyển động.",
+        },
+        {
+          "type": "narration",
+          "text": "Mạch áp chế.",
+        },
+        {
+          "type": "narration",
+          "text": "Tác nhân vô hiệu hóa.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi âm thầm ghi nhớ từng thuật ngữ, sau đó cố tình để lộ vẻ cảnh giác trên gương mặt. Tôi trừng mắt nhìn Sylus, như thể những lời vừa rồi của anh thực sự khiến tôi lo lắng cho sự an toàn của bản thân.",
+        },
+        {
+          "type": "italic",
+          "text": "“Hệ thống, tôi còn phải làm gì nữa? Sẽ không có nguy hiểm gì chứ?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đưa mắt nhìn sang một bên rồi lại hướng về phía tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của Hệ thống Lymbo vang lên, vẫn đều đều và vô cảm như trước.",
+        },
+        {
+          "type": "italic",
+          "text": "“Khuyến nghị Quản trị viên Z phớt lờ những lời gây nhiễu của Đối tượng số Một và tiếp tục kiểm tra thiết bị áp chế.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không lập tức làm theo chỉ thị của hệ thống.",
+        },
+        {
+          "type": "italic",
+          "text": "“Hãy cho tôi biết chuyện gì đã xảy ra với quản trị viên tiền nhiệm. Tôi có quyền từ chối bất kỳ quy trình nào đe dọa đến sự an toàn của bản thân.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sau một thoáng im lặng, giọng nói của Hệ thống Lymbo lại vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“...Quản trị viên Z hiện chưa có quyền truy cập nhật ký công tác của các quản trị viên khác.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Dựa trên phát biểu của bạn, hệ thống đã xác định được mục liên quan đến “các mối đe dọa đối với an toàn cá nhân” trong Sổ tay nghiệp vụ quản trị viên.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi kiên nhẫn chờ đợi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Các thao tác có mức độ rủi ro cao bao gồm tiếp xúc với đối tượng thuộc Sảnh số Hai mà không có biện pháp bảo hộ, rời khỏi Lymbo mà không có người đi cùng…”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Một mình tiến vào Tầng ngầm số Năm, vân vân.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống tiếp tục liệt kê bằng chất giọng đều đều, không chút cảm xúc.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đối với bạn, tiến vào U Ảnh Thất mà không có biện pháp bảo hộ, mạch áp chế bị hư hỏng, ở một mình với Đối tượng số Một…”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Những trường hợp này đều được xếp vào nhóm thao tác có mức độ rủi ro cực cao.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Hóa ra quản trị viên có thể mở U Ảnh Thất.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi liếc nhìn mô hình cơ thể người trên màn hình. Cảm giác nặng nề trong lòng cũng vơi đi đôi chút.",
+        },
+        {
+          "type": "narration",
+          "text": "Ít nhất, tôi vừa biết thêm một điều hữu ích.",
+        },
+        {
+          "type": "italic",
+          "text": "“Thế thì nói cũng như không. Cả ba việc đó tôi đều sẽ không làm.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Thành thật xin lỗi, nhưng nếu mạch áp chế bị hư hỏng, bạn sẽ phải tiến vào U Ảnh Thất để tiến hành sửa chữa thủ công.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Trong tình huống đó, bạn có thể sẽ phải thực hiện cả ba việc trên.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Cái gì?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus lên tiếng, giọng nói mang theo chút châm biếm.",
+        },
+        {
+          "type": "italic",
+          "text": "“Nghe có vẻ thành tâm xin lỗi thật đấy.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi âm thầm ghi nhớ những gì hệ thống vừa tiết lộ.",
+        },
+        {
+          "type": "italic",
+          "text": "Phải tìm cách phá hoại mạch áp chế.",
+        },
+        {
+          "type": "narration",
+          "text": "Tuy nhiên, trước những thiết bị giám sát đang lơ lửng quanh mình, tôi vẫn phải tiếp tục đóng vai một quản trị viên mới đang lo lắng cho sự an toàn của bản thân.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tỏ vẻ do dự, như thể đang trải qua một cuộc đấu tranh nội tâm dữ dội. Mãi một lúc sau, tôi mới nghiến răng hạ quyết tâm, làm ra vẻ đã bất chấp mọi rủi ro.",
+        },
+        {
+          "type": "italic",
+          "text": "“Nếu thực sự nguy hiểm đến thế... Lỡ có chuyện gì, Lymbo nhất định phải tăng lương cho tôi đấy.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Yêu cầu của bạn đã được gửi đi và đang chờ phê duyệt. Vui lòng tiếp tục kiểm tra mạch áp chế.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống thản nhiên tiếp nhận yêu cầu ấy rồi lập tức quay trở lại công việc.",
+        },
+        {
+          "type": "italic",
+          "text": "“Trước tiên, hãy xác minh rằng các đầu kết nối của mạch áp chế không bị cản trở.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Dưới sự điều khiển từ xa của tôi, những ống dẫn màu xám thon dài từ từ uốn cong lên trên. Chúng lơ lửng giữa không trung, đung đưa sang hai bên.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi quan sát chuyển động của chúng trước khi báo cáo kết quả.",
+        },
+        {
+          "type": "italic",
+          "text": "“Các kết nối bên trong không bị cản trở. Trạng thái chuyển động ổn định.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Bước thứ hai, xác minh rằng quá trình kết nối giữa mạch áp chế và đối tượng không gặp trở ngại.”* Tiếng hệ thống vẫn đều đều.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Ý của hệ thống là-”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Câu hỏi còn chưa kịp thốt ra trọn vẹn, tôi đã bắt gặp ánh mắt Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ một cái nhìn thoáng qua.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức im bặt, nuốt những lời định nói xuống rồi lặng lẽ tiếp tục công việc.",
+        },
+        {
+          "type": "narration",
+          "text": "Những màn hình hologram màu xanh nhạt lần lượt hiện lên trước mặt tôi. Các thông số kỹ thuật, biểu đồ và mô hình dữ liệu nằm chồng lên nhau, che khuất một phần bóng dáng Sylus phía sau.",
+        },
+        {
+          "type": "narration",
+          "text": "Qua những lớp màn hình bán trong suốt, tôi vẫn có thể nhìn thấy gương mặt anh. Sylus đứng yên, hai tay buông dọc theo thân người. Anh khẽ nhắm mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi hướng sự chú ý trở lại giao diện điều khiển.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi chế độ ghép nối được kích hoạt, những đầu kết nối vươn ra từ các lỗ mở bắt đầu di chuyển về phía Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Các khóa chuyển động quanh tứ chi và cổ anh tăng gấp đôi độ dày, ghìm chặt cơ thể anh xuống giường, không để lại dù chỉ một khoảng trống để cử động.",
+        },
+        {
+          "type": "narration",
+          "text": "Màn hình thiết bị đầu cuối chậm rãi trượt dọc theo U Ảnh Thất để thu thập dữ liệu. Tôi đi theo nó, từ vị trí đối diện Sylus dần di chuyển sang bên cạnh anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Những giao diện hologram bán trong suốt phủ một lớp ánh sáng xanh lạnh lên bóng lưng quen thuộc. Các biểu đồ và thông số kỹ thuật liên tục thay đổi trước mắt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Những cổng ghép nối được bố trí thành một vòng ngay trên vùng xương bả vai của Sylus. Không có bất kỳ cổng kết nối nào tương tự ở những vị trí khác trên cơ thể anh.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tất cả hệ thống đã sẵn sàng. Có thể tiến hành ghép nối.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi hít sâu.",
+        },
+        {
+          "type": "narration",
+          "text": "Hàm răng nghiến chặt đến mức tôi gần như không thể thốt nên lời. Tôi nhanh chóng cúi đầu, dồn toàn bộ sự chú ý vào bảng điều khiển.",
+        },
+        {
+          "type": "narration",
+          "text": "Không được chần chừ.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thực hiện từng thao tác với sự chính xác của một cỗ máy, cố gắng không để cảm xúc xen vào bất kỳ chuyển động nào của đôi tay.",
+        },
+        {
+          "type": "narration",
+          "text": "*“Các đầu kết nối từ số Một đến số Tám đã được căn chỉnh đúng vị trí. Bắt đầu trình tự ghép nối.”* Giọng tôi vang lên cố giữ bình tĩnh.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tám ống dẫn đồng loạt lao về phía trước, tựa như những con rắn độc bất ngờ vồ lấy con mồi. Chúng khóa chặt vào các cổng ghép nối trên lưng Sylus bằng một tiếng khớp nối đầy thô bạo.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đã tải quy trình kiểm tra sức chịu đựng... Phát hiện bản nâng cấp. Quá trình đồng bộ hóa đã hoàn tất.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của Hệ thống Lymbo vẫn đều đều vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Vui lòng xác minh liệu mạch áp chế đã được nâng cấp có thể duy trì trạng thái ổn định khi dao động năng lượng Protocore gia tăng hay không. Bạn có muốn bắt đầu bài kiểm tra sức chịu đựng không?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một lớp mồ hôi mỏng rịn ra trong lòng bàn tay tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không biết cái gọi là bài kiểm tra sức chịu đựng này sẽ khiến Sylus phải trải qua những gì. Những thông số trên màn hình, những ống dẫn nối liền với cơ thể anh, tất cả đều không thể cho tôi một câu trả lời.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng có một điều tôi biết rất rõ.",
+        },
+        {
+          "type": "narration",
+          "text": "NỞ đâu đó, phía sau những ống kính giám sát lạnh lẽo kia, có kẻ đang âm thầm quan sát từng hành động của tôi. Chúng đang chờ xem liệu Quản trị viên Z có đủ năng lực để đảm nhiệm công việc tại Sảnh số Một hay không.",
+        },
+        {
+          "type": "italic",
+          "text": "Tập trung nào. Đừng để lộ bất cứ điều gì.",
+        },
+        {
+          "type": "narration",
+          "text": "Không một ai được phép biết rằng tôi quan tâm đến Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đưa tay về phía bảng điều khiển. Một đoạn trao đổi vô cảm với hệ thống.",
+        },
+        {
+          "type": "italic",
+          "text": "“Vui lòng xác nhận cấp độ kiểm tra.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Cấp độ Hai.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Vui lòng xác nhận thời lượng kiểm tra.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Hai mươi giây.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hai mươi giây.",
+        },
+        {
+          "type": "narration",
+          "text": "Một khoảng thời gian đủ ngắn để không lưu lại bất kỳ dấu vết tổn thương rõ rệt nào trong hồ sơ.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng cũng đủ dài để khiến một người bộc lộ bản chất thật sự của mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi giữ cho các ngón tay thật vững, kìm nén ý muốn quay sang nhìn Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Rồi nhấn nút bắt đầu. Âm thanh máy móc lại vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Bài kiểm tra sức chịu đựng đã được khởi động. Bắt đầu chuỗi áp chế số Một.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Hai mươi, mười chín, mười tám-”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không khí bên trong U Ảnh Thất dường như đột ngột biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa những lớp giao diện hologram, bóng lưng Sylus vẫn hiện diện trước mắt tôi. Cuối cùng, một thoáng căng cứng rất nhẹ cũng lan qua vai và lưng anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Hơi thở của Sylus nặng nề, những tiếng gầm gừ phát ra từ cổ họng anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi buộc mình phải dời mắt đi, nhìn chằm chằm vào màn hình bảng điều khiển.",
+        },
+        {
+          "type": "narration",
+          "text": "Dao động Evol đang tăng mạnh. Mạch áp chế đang phản hồi. Tải trọng thần kinh tiếp tục gia tăng...",
+        },
+        {
+          "type": "narration",
+          "text": "Những con số liên tục thay đổi. Từng thông số, từng đường biểu diễn đều đang nói với tôi cùng một điều.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đang phải chịu đựng nỗi đau vượt ngoài sức tưởng tượng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Mười một, mười, chín-”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng đếm ngược của hệ thống vẫn vang lên với nhịp điệu đều đặn, không nhanh hơn, cũng chẳng chậm đi.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở góc dưới bên phải màn hình, các thông số kiểm soát đỉnh đang tiến sát giới hạn trên.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh mắt tôi dừng lại ở đó.",
+        },
+        {
+          "type": "italic",
+          "text": "Có lẽ tôi vẫn còn cơ hội để...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chuyển sang giao diện hiệu chỉnh hỗ trợ thủ công.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không dừng bài kiểm tra, cũng không thay đổi chương trình đang vận hành.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chỉ giảm áp lực xuống một mức nhỏ nhất có thể.",
+        },
+        {
+          "type": "narration",
+          "text": "Một sự điều chỉnh vừa đủ để hệ thống không ghi nhận đó là hành vi vi phạm, nhưng cũng đủ để Sylus có thể lấy lại hơi thở.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng gầm gừ của anh dường như thả lỏng hơn, có lẽ việc này đã có tác dụng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Bốn, ba, hai-”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus từ từ cúi đầu. Những lọn tóc bạc vốn đang khẽ run rẩy cũng dần trở nên bất động.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên màn hình, đường cong dao động cuối cùng cũng ổn định trở lại.",
+        },
+        {
+          "type": "italic",
+          "text": "“Bài kiểm tra đã hoàn tất.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những khóa chuyển động chói mắt biến mất. Tám ống dẫn lần lượt thu trở lại vào các cổng kết nối, trả lại sự tĩnh lặng cho không gian bên trong buồng giam.",
+        },
+        {
+          "type": "narration",
+          "text": "Lớp màu đen một lần nữa lan dần trên bề mặt rào chắn trong suốt.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay trước khi tia sáng cuối cùng biến mất, Sylus khẽ nghiêng đầu sang một bên. Giữa những lọn tóc bạc rủ xuống, một ánh đỏ thẫm thấp thoáng xuyên qua tấm che mắt áp chế của anh.",
+        },
+        {
+          "type": "italic",
+          "text": "Desidero Core quả thực không dễ đối phó.",
+        },
+        {
+          "type": "narration",
+          "text": "Lớp kính đen khép lại, che khuất bóng dáng Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Trước mắt tôi giờ chỉ còn khối lăng trụ tam giác lạnh lẽo, im lìm dưới ánh đèn trắng từ trần sảnh. Những đường viền sắc nét của nó vẫn sáng lên như trước, tựa như tất cả những gì vừa xảy ra chưa từng tồn tại.",
+        },
+        {
+          "type": "narration",
+          "text": "*“...Tôi đã hoàn thành nhiệm vụ của mình chưa?”* Tôi cất tiếng hỏi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "*“Yêu cầu kiểm duyệt bổ sung đã được gửi đến Phó giám ngục.”* Hệ thống Lymbo đáp lời. *“Quản trị viên Z, bạn đã hoàn thành công việc.”*",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi gật đầu.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau đó, tôi quay người rời đi mà không ngoảnh lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng tôi biết rằng, trong hai mươi giây vừa qua, tôi và Sylus đã thành công thực hiện màn phối hợp đầu tiên của mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong chiếc lồng tưởng chừng kín kẽ đến mức không gì có thể lọt qua ấy, chúng tôi đã mở ra một vết nứt.",
+        },
+        {
+          "type": "italic",
+          "text": "Một vết nứt thuộc về riêng hai chúng tôi.",
+        },
+
+
+
+        
+
+
+      ]
     }
   ]
 });
