@@ -825,7 +825,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "Chỉ vỏn vẹn hai chữ, khép lại toàn bộ hồ sơ của một con người.",
+          "text": "Chỉ vỏn vẹn ba chữ, khép lại toàn bộ hồ sơ của một con người.",
         },
         {
           "type": "narration",
@@ -2512,13 +2512,848 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "type": "italic",
           "text": "Một vết nứt thuộc về riêng hai chúng tôi.",
         },
-
-
-
-        
-
-
       ]
-    }
-  ]
+    },
+    {
+      "title": "Câu truyện 04: Những Kẻ Gây Rối",
+      "logo": "assets/abyssalrecall-04.png",
+      "subtitle": "[Nhờ sự giúp đỡ của Quản trị viên F, tôi đã liên lạc được với Zavra. Ngay khi cô ấy đề xuất “lẻn xuống Tầng ngầm số Năm trong lúc Sảnh số Hai đang hỗn loạn”, một người tên Semyon bất chợt lên tiếng…]",
+      "blocks": [
+        /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
+        
+        {"type": "banner", "src": "assets/21.jpg", "alt": "Sảnh trắng", "position": "center"},
+        {
+          "type": "narration",
+          "text": "Rời khỏi Sảnh số Một, tôi bất ngờ nhận được lời mời dùng bữa từ nữ quản trị viên đã dứt khoát bỏ đi vào sáng nay.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở một nơi mà mọi chuyện dường như đều nằm ngoài phạm vi của lẽ thường, việc một người có thái độ lạnh nhạt như cô ấy chủ động mời một quản trị viên mới dùng bữa quả thực khiến tôi không khỏi nghi ngờ.",
+        },
+        {
+          "type": "italic",
+          "text": "Cô ấy có mục đích gì khác chăng? Dù sao thì đây cũng là cơ hội tốt để tìm hiểu thêm về những gì đang diễn ra bên trong Lymbo.",
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống Lymbo không đưa ra bất kỳ phản hồi nào. Xem ra, việc tiếp xúc giữa các quản trị viên ở mức độ này vẫn nằm trong phạm vi cho phép.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi tôi đến ngã rẽ dẫn vào nhà ăn, Quản trị viên F đã đứng chờ sẵn. Có vẻ cô ấy vừa trở về từ Sảnh số Hai.",
+        },
+        {
+          "type": "narration",
+          "text": "Hành lang trước mắt trải dài theo một đường cong lớn. Những mảng kim loại màu xám nối tiếp nhau, bao bọc lấy lối đi. Dọc theo trần và vách tường, những dải đèn trắng lạnh lẽo uốn lượn theo kiến trúc hình vòng cung, tạo cảm giác như mọi con đường trong pháo đài này, dù bắt đầu từ đâu, cuối cùng cũng sẽ dẫn về cùng một tâm điểm.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đưa mắt quan sát kiến trúc xung quanh rồi lên tiếng hỏi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tất cả hành lang ở đây đều được thiết kế theo hình vòng tròn sao?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Như vậy sẽ thuận tiện hơn cho việc quản lý từng khu vực riêng biệt và cô lập những nguy cơ phát sinh đột ngột.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không ngờ một câu hỏi xã giao đơn giản lại khơi đúng mạch chuyện của cô ấy. Chẳng đợi tôi hỏi thêm, Quản trị viên F đã chủ động tiếp tục giải thích:",
+        },
+        {
+          "type": "italic",
+          "text": "“Nhà ăn không có khung giờ phục vụ cố định, vì vậy quản trị viên ở các khu vực khác nhau có thể bổ sung năng lượng bất cứ lúc nào.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Không giới hạn số bữa ăn mỗi ngày sao?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Trước đây thì không. Tuy nhiên, từng có một quản trị viên ăn nhiều đến mức rơi vào tình trạng nguy kịch. Bây giờ, mỗi người chỉ được phép dùng tối đa bốn bữa một ngày.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhất thời không biết nên đáp lại thế nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Dường như chẳng nhận thấy điều gì bất thường trong câu chuyện mình vừa kể, cô ấy bình thản bổ sung:",
+        },
+        {
+          "type": "italic",
+          "text": "“À, người đó là Quản trị viên F tiền nhiệm. Do tiếp xúc với những đối tượng được lưu giữ trong sảnh mà không có biện pháp bảo hộ nên đã bị xâm nhiễm.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Xâm nhiễm...?",
+        },
+        {
+          "type": "narration",
+          "text": "Quản trị viên F liếc nhìn tôi. Đồng tử của cô ấy khẽ dịch chuyển, như thể đang phân tích phản ứng của tôi trước thông tin vừa rồi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đừng lo. Những chuyện như thế này chủ yếu chỉ xảy ra ở Sảnh số Hai thôi.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Có lẽ nhận ra vẻ bối rối trong mắt tôi, cô ấy hơi ghé người lại gần, hạ thấp giọng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Cô vừa mới đến nên có lẽ vẫn chưa biết. Rất nhiều đối tượng ở Sảnh số Hai là những Evolver thuộc hệ Tâm trí. Chỉ cần một chút sơ suất, tâm trí của cô cũng có thể bị xâm phạm.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi âm thầm suy nghĩ về những gì cô ấy vừa tiết lộ.",
+        },
+        {
+          "type": "italic",
+          "text": "Vậy là người tiền nhiệm của cô ấy đã bị một Evolver hệ Tâm trí xâm nhiễm, dẫn đến hành vi ăn uống mất kiểm soát sao?",
+        },
+        {
+          "type": "narration",
+          "text": "Thấy tôi mãi không lên tiếng, Quản trị viên F có lẽ cho rằng câu chuyện vừa rồi đã khiến tôi sợ hãi. Cô ấy trở lại giọng điệu bình thường, thản nhiên nói thêm:",
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên ở Sảnh số Một thường chết rất nhanh gọn, chẳng phải chịu đau đớn gì. Cô may mắn đấy.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Ồ...”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Khóe môi cô ấy hơi cong lên. Thế nhưng, trong đôi mắt ấy lại chẳng có lấy một chút ấm áp.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở Lymbo, ngay cả việc có thể chết mà không phải chịu đau đớn dường như cũng được xem là một loại may mắn.",
+        },
+        {
+          "type": "italic",
+          "text": "“Mỗi sảnh đều có những đối tượng sở hữu năng lực khác thường. Lymbo sử dụng đủ mọi phương thức để khống chế chúng, nhưng khó tránh khỏi những kẽ hở.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cô ấy tiếp tục giải thích bằng giọng điệu đều đều.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quy định khuyến cáo không nên tiến vào các sảnh nằm ngoài khu vực được phân công. Khi đối mặt với một Evolver mà cô không hiểu rõ năng lực, cô sẽ dễ rơi vào thế bị động hơn.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi gật đầu, không để lộ thêm bất kỳ suy nghĩ nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Ít nhất là vào lúc này, tôi cần tiếp tục đóng tốt vai diễn của mình - một quản trị viên mới có đủ năng lực để đảm nhận công việc, nhưng vẫn chưa am hiểu về những gì tồn tại bên trong Lymbo.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhà ăn cũng chẳng mang lại cảm giác dễ chịu hơn những nơi khác trong pháo đài. Thức ăn ở đây dường như chỉ tồn tại với một mục đích duy nhất: cung cấp đủ dinh dưỡng để duy trì hoạt động của cơ thể.",
+        },
+        {
+          "type": "narration",
+          "text": "Không gian dùng bữa chìm trong im lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Người “bạn đồng hành trong bữa ăn” của tôi lặng lẽ ăn hết phần mình, sau đó ngồi chờ tôi ăn xong.",
+        },
+        {
+          "type": "narration",
+          "text": "Thấy Quản trị viên F vẫn kiên nhẫn chờ đợi, tôi ngẩng đầu nhìn cô ấy với vẻ khó hiểu.",
+        },
+        {
+          "type": "italic",
+          "text": "“Sảnh số Hai nằm gần Sảnh số Một, vì vậy từ nay chúng ta sẽ là cộng sự cố định trong các đợt kiểm tra.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cô ấy giải thích.",
+        },
+        {
+          "type": "italic",
+          "text": "“Để đề phòng những tình huống khẩn cấp, tôi sẽ đưa cô đến Sảnh số Hai để tìm hiểu sơ qua.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Có thể làm vậy sao? Thế tôi có thể đưa cô đến Sảnh số Một không?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi không muốn đến đó.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Câu trả lời dứt khoát đến mức chẳng để lại chút dư địa nào cho cuộc trò chuyện. Nhìn vào ánh mắt kiên định không chút dao động của cô ấy, tôi không khỏi tự hỏi liệu người trước mặt mình có phải đã bị các đối tượng ở Sảnh số Hai xâm nhiễm rồi không.",
+        },
+        {
+          "type": "narration",
+          "text": "Rời khỏi nhà ăn, chúng tôi tiếp tục men theo hành lang hình vòng cung của pháo đài. Ánh sáng trắng lạnh lẽo từ những dải đèn chạy dọc theo vách kim loại khiến khung cảnh trước mắt trở nên đơn điệu đến lạ thường.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong lúc bước đi, lời của Luke chợt vang lên trong tâm trí tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Gã này cũng không vào được đây qua các kênh tuyển dụng thông thường. Hắn là gián điệp do một trong những đối tượng cấp 2 của Lymbo cài vào.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Nhớ lại nhiệm vụ bí mật gắn liền với thân phận hiện tại của mình, tôi quyết định nhân cơ hội này thăm dò thêm một chút.",
+        },
+        {
+          "type": "italic",
+          "text": "“Những đối tượng ở Sảnh số Hai đều là đối tượng cấp 2 sao?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Đương nhiên. Chúng là những kẻ chuyên gây rối nhất. Ở đây thêm một thời gian, sớm muộn gì cô cũng sẽ nghe đến tên chúng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Quản trị viên F tiếp tục:",
+        },
+        {
+          "type": "italic",
+          "text": "“Chẳng hạn như Zavra, một Evolver hệ Tâm trí đặc biệt thành thạo việc tạo ra ảo giác.”",
+          indent: 30,
+        },
+        {
+          "type": "bold",
+          "text": "Zavra.",
+        },
+        {
+          "type": "narration",
+          "text": "Cái tên ấy cuối cùng cũng xuất hiện trong cuộc trò chuyện.",
+        },
+        {"type": "banner", "src": "assets/Prison_Day_Sun_1.jpg", "alt": "Phòng giam lớn", "position": "center"},
+        {
+          "type": "narration",
+          "text": "Khi bước qua cánh cổng dẫn vào Sảnh số Hai, một không gian hoàn toàn khác biệt so với Sảnh số Một hiện ra trước mắt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu Sảnh số Một là một không gian được thiết kế để giam giữ một đối tượng duy nhất, thì nơi này lại giống như phần thân của một con tàu khổng lồ đã bị khoét rỗng. Những vách kim loại màu xám đậm vươn cao, bao quanh một khoảng không rộng lớn theo chiều thẳng đứng.",
+        },
+        {
+          "type": "narration",
+          "text": "Các kết cấu thép đan xen giữa những tầng khác nhau. Những cầu thang kim loại, lan can và lối đi treo giữa không trung nối liền từng khu vực. Ánh sáng nhợt nhạt từ phía trên rọi xuống, xen lẫn với những đốm sáng đỏ nhỏ bé của các thiết bị điện tử trong bóng tối.",
+        },
+        {
+          "type": "narration",
+          "text": "Một lối đi có kết cấu khung thép bắc ngang khoảng không rộng lớn. Vị trí chúng tôi đang đứng vừa vặn chia toàn bộ không gian thành hai khu vực trên và dưới.",
+        },
+        {
+          "type": "narration",
+          "text": "Đưa mắt quan sát xung quanh, tôi nhanh chóng nhận ra những khoang hình vuông với kích thước khác nhau, nằm rải rác khắp sảnh, chính là các buồng giam riêng biệt dành cho những đối tượng được lưu giữ tại đây.",
+        },
+        {
+          "type": "narration",
+          "text": "Phần lớn các buồng giam ở khu vực bên dưới đều được đặt trên mặt sàn, cách lối đi không quá xa. Tuy nhiên, càng hướng mắt lên cao, số lượng buồng giam lại càng thưa thớt.",
+        },
+        {
+          "type": "narration",
+          "text": "Một số thậm chí còn được treo ngược dưới trần nhà, ở độ cao hàng chục mét, hoàn toàn tách biệt khỏi mọi lối đi.",
+        },
+        {
+          "type": "narration",
+          "text": "Cách bố trí ấy rõ ràng không phải ngẫu nhiên.",
+        },
+        {
+          "type": "italic",
+          "text": "Tất cả đối tượng ở Sảnh số Hai đều thuộc cấp 2, nhưng khu vực phía trên nguy hiểm hơn khu vực phía dưới rất nhiều. Nếu không có nhiệm vụ được giao, không ai được phép tiếp cận.",
+        },
+        {
+          "type": "narration",
+          "text": "Quản trị viên F giải thích khi tôi vẫn đang quan sát những buồng giam trên cao.",
+        },
+        {
+          "type": "italic",
+          "text": "“Bất kỳ đối tượng nào từng khiến quản trị viên bị xâm nhiễm đều sẽ được chuyển lên khu vực phía trên.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Quả nhiên đúng như tôi nghĩ. Đối tượng càng nguy hiểm thì càng bị giam giữ ở những vị trí khó tiếp cận.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Zavra từng gây rối trước đây, vậy nên cô ta đã bị chuyển lên khu vực phía trên.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngước nhìn những buồng giam nằm biệt lập giữa khoảng không. Xem ra, việc thiết lập liên lạc với Zavra sẽ không dễ dàng như tôi mong đợi.",
+        },
+        {
+          "type": "narration",
+          "text": "Điều đáng chú ý là kể từ khi bước vào Sảnh số Hai, thái độ của Quản trị viên F đã trở nên thoải mái hơn hẳn. Sự dè dặt ban đầu dường như cũng dần biến mất khi cô ấy trở về khu vực thuộc quyền quản lý của mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Thấy tôi không tiếp tục dò hỏi, cô ấy quyết định chủ động lật ngửa bài.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi đã làm việc ở Sảnh số Hai một thời gian dài. Thành tích công tác của tôi khá tốt, vì vậy tôi có được một mức độ tự do nhất định trong phạm vi quyền hạn quản trị.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Trong thời gian nghỉ, khi tôi không thực hiện nhiệm vụ, Hệ thống Lymbo sẽ không chủ động ghi lại các hành động của tôi.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi giải thích về quyền hạn của mình tại Sảnh số Hai, Quản trị viên F bất ngờ đi thẳng vào vấn đề.",
+        },
+        {
+          "type": "italic",
+          "text": "“Cô là người thay thế Quản trị viên Z, vậy nên cô đến đây vì Zavra. Tôi nói đúng chứ?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hóa ra, từ lời mời dùng bữa cho đến chuyến tham quan Sảnh số Hai này, tất cả đều không đơn thuần xuất phát từ lòng hiếu khách.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi âm thầm nâng cao cảnh giác, nhưng ngoài mặt vẫn giữ vẻ bình thản.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đại khái là vậy. Tôi chỉ biết nhiệm vụ của mình là đưa Zavra ra ngoài, nhưng họ không nói cho tôi biết phải làm thế nào.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Quản trị viên F gật đầu, dường như không quá bất ngờ trước câu trả lời của tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Cũng không thể trách họ được. Thông tin tình báo bên trong Lymbo rất hiếm khi lọt được ra ngoài. Một khi đã vào đây, cô chỉ có thể tùy cơ ứng biến.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cô ấy tiếp tục...",
+        },
+        {
+          "type": "italic",
+          "text": "“Họ không tăng thêm thù lao, nhưng tôi đã nhận phần của mình rồi. Tôi sẽ không nuốt lời.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giữa không gian rộng lớn của Sảnh số Hai, những lối đi bằng thép chồng chéo lên nhau, nối liền các tầng giam giữ. Ánh sáng lạnh lẽo phủ lên những bậc cầu thang và lan can kim loại, trong khi những đốm sáng đỏ thấp thoáng phía sau các kết cấu thép.",
+        },
+        {
+          "type": "narration",
+          "text": "Quản trị viên F lấy ra một vật nhỏ.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đây là thiết bị liên lạc mà tôi đã đưa cho Zavra vài tháng trước, nhân lúc cô ta gây náo loạn. Thiết bị này được bảo mật.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một chiếc tai nghe nhỏ xíu rơi vào lòng bàn tay tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi gật đầu ra hiệu, Quản trị viên F chủ động lùi lại, để tôi có không gian riêng tư, đồng thời theo dõi hoạt động của Hệ thống Lymbo.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đeo chiếc tai nghe vào, nhưng không vội mở kênh liên lạc. Trước tiên, tôi cần sắp xếp lại những thông tin đang đan xen trong đầu mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Mới chỉ hai ngày kể từ khi đặt chân đến Lymbo, vậy mà lượng thông tin tôi thu thập được đã vượt xa dự tính ban đầu.",
+        },
+        {
+          "type": "italic",
+          "text": "Vấn đề thực sự nằm ở thiết bị phản vật chất và mạch áp chế bên trong U Ảnh Thất.",
+        },
+        {
+          "type": "narration",
+          "text": "Hình ảnh Sylus trong buồng giam biệt lập một lần nữa hiện lên trong tâm trí tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "Một thứ áp chế năng lượng của Sylus, thứ còn lại gây nhiễu Desidero Core.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai cơ chế khác nhau, cùng tồn tại để duy trì sự khống chế đối với anh.",
+        },
+        {
+          "type": "italic",
+          "text": "Nếu có thể vô hiệu hóa một trong hai, tôi sẽ có cơ hội phá vỡ hệ thống này.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, biết được điểm yếu của hệ thống và có thể tiếp cận nó lại là hai chuyện hoàn toàn khác nhau.",
+        },
+        {
+          "type": "italic",
+          "text": "Sảnh số Một chỉ cho phép ra vào khi có nhiệm vụ được giao. Tôi không thể tự do đi lại như Quản trị viên F.",
+        },
+        {
+          "type": "italic",
+          "text": "Hơn nữa, điều kiện để tiến vào U Ảnh Thất vô cùng hạn chế. Hiện tại, cách duy nhất là tiến vào sửa chữa mạch áp chế khi nó bị hư hỏng...",
+        },
+        {
+          "type": "italic",
+          "text": "Đó có lẽ là cơ hội duy nhất để tôi trực tiếp tiếp xúc với anh ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Đúng lúc ấy, những lời Quản trị viên F vừa nói chợt lóe lên trong tâm trí tôi. Một ý tưởng mơ hồ bắt đầu thành hình.",
+        },
+        {
+          "type": "italic",
+          "text": "Zavra đã nhiều lần gây rối... Trong khi đó, khi đối tượng có hành vi bất thường, quản trị viên lại được phép thực hiện nhiều biện pháp can thiệp hơn...",
+        },
+        {
+          "type": "italic",
+          "text": "Zavra... Mạch áp chế bị hư hỏng... Tiếp xúc ở cự ly gần...",
+        },
+        {
+          "type": "narration",
+          "text": "Từng mảnh thông tin tưởng chừng rời rạc đang dần tiến lại gần nhau. Tôi có cảm giác chỉ cần tìm được một mắt xích cuối cùng, tất cả sẽ kết nối thành một kế hoạch hoàn chỉnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, mắt xích ấy vẫn nằm ngoài tầm với.",
+        },
+        {
+          "type": "narration",
+          "text": "Lo rằng sự im lặng kéo dài sẽ khiến Quản trị viên F sinh nghi, tôi đành tạm gác lại cảm giác bồn chồn trong lòng rồi bật thiết bị liên lạc.",
+        },
+        {
+          "type": "narration",
+          "text": "Một giọng nữ truyền đến từ đầu bên kia.",
+        },
+        {
+          "type": "italic",
+          "text": "“...Alo? Có ai nghe thấy không?”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Zavra, tôi là người thay thế Quản trị viên Z tiền nhiệm.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi cũng đoán vậy. Nghe giọng cô có vẻ điềm tĩnh hơn người trước nhiều. Hy vọng lần này mọi chuyện sẽ thuận lợi hơn.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không mất thời gian cho những lời chào hỏi dư thừa, Zavra nhanh chóng đi vào trọng tâm.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi sẽ không vòng vo nữa mà nói thẳng những việc cô cần làm.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Khi Sảnh số Hai xảy ra náo loạn, hãy lấy thiết bị phát tín hiệu mà tôi gửi chỗ F, trộn nó vào thức ăn thừa của cô rồi gửi trả về nhà ăn.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng lắng nghe.",
+        },
+        {
+          "type": "italic",
+          "text": "“Sau khi làm xong, hãy đến Tầng ngầm số Năm nhanh nhất có thể và gạt một công tắc màu đỏ vàng.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói từ chiếc tai nghe vẫn tiếp tục, nhẹ nhàng như thể cô ta chỉ đang hướng dẫn tôi thực hiện một công việc hết sức bình thường.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chỉ vậy thôi. Sau đó, lợi dụng tình hình hỗn loạn, tìm một cửa sổ hướng Bắc rồi nhảy xuống biển. Người của tôi sẽ vớt cô lên.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ riêng việc xuống Tầng ngầm số Năm đã là một trong những hoạt động có mức độ rủi ro cao nhất tại Lymbo. Vậy mà qua lời kể của Zavra, toàn bộ quá trình ấy lại đơn giản chẳng khác gì một chuyến đi siêu thị mua đồ.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi khẽ nhướng mày trước sự thản nhiên của Zavra.",
+        },
+        {
+          "type": "italic",
+          "text": "“Nghe có vẻ khá đơn giản. Vậy tại sao Quản trị viên Z tiền nhiệm lại không làm được?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của Zavra lại truyền đến từ đầu bên kia chiếc tai nghe.",
+        },
+        {
+          "type": "italic",
+          "text": "“Hắn quá nhát gan, bị đối tượng ở Sảnh số Một dọa cho khiếp vía. Thế là hắn bỏ chạy, cuối cùng lại trở thành mục tiêu của Phó giám ngục.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cô ta không hề che giấu sự khinh thường khi nhắc đến người tiền nhiệm của tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "“Đừng làm chuyện ngu ngốc. Nhớ kỹ, phải tránh xa Phó giám ngục. Dù thế nào đi nữa, tuyệt đối đừng thu hút sự chú ý của ông ta.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Dứt lời, Zavra bật cười.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng cười nhẹ tênh truyền qua chiếc tai nghe, mang theo một âm hưởng hư ảo khó tả, tựa như vọng đến từ một giấc mộng xa xôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong thoáng chốc, một cơn choáng váng bất ngờ ập đến. Những đường nét của Sảnh số Hai trước mắt tôi dường như trở nên thiếu chân thực.",
+        },
+        {
+          "type": "narration",
+          "text": "Còn chưa kịp lấy lại tỉnh táo để đề phòng, tiếng còi báo động chói tai đã đột ngột vang lên, phá vỡ sự tĩnh lặng của toàn bộ sảnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói máy móc quen thuộc của Hệ thống Lymbo lập tức vang lên giữa không gian rộng lớn.",
+        },
+        {
+          "type": "italic",
+          "text": "“Báo động một chiều được kích hoạt tại Sảnh số Hai. Nguồn phát: Semyon, đối tượng cấp 2.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Quyền truy cập kênh liên lạc với Semyon đã được cấp.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ngay sau thông báo của hệ thống, một giọng nói xa lạ bất ngờ chen vào.",
+        },
+        {
+          "type": "italic",
+          "text": "“Tôi 'nghe' thấy rồi! Con mụ Zavra đó đang âm mưu vượt ngục trong đầu!”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Zavra lập tức tỏ vẻ bực bội.",
+        },
+        {
+          "type": "italic",
+          "text": "“Chậc, cái tên điên này!”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống Lymbo nhanh chóng đưa ra chỉ thị tiếp theo.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên F, lập tức kiểm tra thiết bị ngăn chặn Evol hệ Tâm trí trong buồng giam của Semyon.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thoáng ngạc nhiên trước phản ứng của hệ thống.",
+        },
+        {
+          "type": "narration",
+          "text": "So với việc một đối tượng đang âm mưu vượt ngục, Hệ thống Lymbo dường như quan tâm hơn đến khả năng thiết bị ngăn chặn đã xảy ra trục trặc.",
+        },
+        {
+          "type": "narration",
+          "text": "Chi tiết ấy khiến tôi bất chợt nhận ra một điều.",
+        },
+        {
+          "type": "italic",
+          "text": "Không chỉ U Ảnh Thất của Sylus, mà mỗi buồng giam đều được trang bị thiết bị ngăn chặn...",
+        },
+        {
+          "type": "italic",
+          "text": "Lymbo đã chuẩn bị những biện pháp đối phó riêng biệt cho từng loại Evol.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi một lần nữa đưa mắt nhìn những buồng giam biệt lập xung quanh.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh đèn cảnh báo nhuộm đỏ những vách kim loại xám lạnh. Những lối đi bằng thép bắc ngang khoảng không, những buồng giam nằm tách biệt ở các độ cao khác nhau — tất cả đều được bố trí theo một trật tự có chủ đích.",
+        },
+        {
+          "type": "narration",
+          "text": "Từ cách thiết kế không gian cho đến các quy trình quản lý, nơi này ngay từ đầu đã không được xây dựng để trở thành một cơ sở giam giữ thông thường.",
+        },
+        {
+          "type": "italic",
+          "text": "Tôi từng cho rằng cách những quản trị viên này đối xử với các Evolver thật man rợ...",
+        },
+        {
+          "type": "italic",
+          "text": "Nhưng có lẽ chính tư tưởng cô lập các Evolver để quan sát và kiểm soát họ mới là lý do Lymbo được xây dựng ngay từ đầu.",
+        },
+        {
+          "type": "narration",
+          "text": "Một vài lời đồn từng nghe trước đây chợt hiện lên trong trí nhớ tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Trước khi Thảm họa Khe nứt Thời Không xảy ra, con người sợ hãi các Evolver nhiều hơn là tôn trọng họ. Thay vì chấp nhận sự tồn tại của những người sở hữu năng lực khác thường, họ mong muốn đặt những người ấy dưới sự “quản lý”.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn lại những buồng giam đang chìm trong sắc đỏ của đèn cảnh báo.",
+        },
+        {
+          "type": "narration",
+          "text": "Một giả thuyết bất chợt nảy sinh.",
+        },
+        {
+          "type": "italic",
+          "text": "Lẽ nào Lymbo đã tồn tại từ thời điểm đó...?",
+        },
+        {
+          "type": "italic",
+          "text": "“Đừng đứng ngây ra đó nữa.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của Quản trị viên F kéo tôi trở về thực tại.",
+        },
+        {
+          "type": "italic",
+          "text": "“Cứ làm như thể cô đã cộng tác với tôi từ trước đến giờ rồi đi theo tôi.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Nhưng còn...”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi hơi nghiêng đầu, kín đáo để cô ấy nhìn thấy chiếc tai nghe mà mình vẫn chưa tháo ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Quản trị viên F suy nghĩ trong giây lát, sau đó kéo tôi sang một bên và giúp tôi mặc bộ đồ bảo hộ chuyên dụng.",
+        },
+        {
+          "type": "italic",
+          "text": "“Hệ thống đang giám sát chúng ta, tín hiệu từ tai nghe có thể bị phát hiện.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giữa không gian ngập trong ánh đèn cảnh báo, cô ấy tiếp tục giải thích.",
+        },
+        {
+          "type": "italic",
+          "text": "“Bộ đồ bảo hộ có thể ngăn chặn phần lớn năng lượng Evol, đồng thời che giấu sự hiện diện của chiếc tai nghe. Khi lên đến trên đó, hãy tìm cơ hội nghiền nát nó.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Bệ nâng từ từ đi lên dưới sự giám sát của những thiết bị lơ lửng giữa không trung. Chúng lặng lẽ dõi theo từng chuyển động của tôi, chẳng khác nào những con mắt không bao giờ chớp của Hệ thống Lymbo.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong bộ đồ bảo hộ kín mít, tôi men theo lối đi bằng thép treo giữa khoảng không.",
+        },
+        {
+          "type": "narration",
+          "text": "Những tầng hành lang kim loại lần lượt trải ra trước mắt. Ánh sáng trắng nhợt nhạt từ phía trên xuyên qua các kết cấu thép, hắt xuống những khoảng không sâu hun hút bên dưới. Càng lên cao, những buồng giam càng trở nên thưa thớt.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi tôi đến trước buồng giam treo ngược đã được hệ thống đánh dấu, một bảng điều khiển hologram lập tức hiện lên. Trên màn hình trong suốt ánh xanh, hàng loạt thông số kỹ thuật hiển thị những bất thường tại một số vị trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lần lượt hiệu chỉnh lại các thông số. Ngay khi chuẩn bị nhấn nút thiết lập lại, một tiếng bíp sắc lạnh bất ngờ cắt ngang sự tĩnh lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của Phó giám ngục vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên F, cô đang làm gì vậy?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức quay phắt lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở phía dưới, Quản trị viên F vẫn đang đứng trên mặt sàn, trước màn hình điều khiển. Ánh sáng xanh lạnh lẽo hắt lên gương mặt cô ấy, khiến nụ cười cứng đờ nơi khóe môi càng trở nên sắc lạnh.",
+        },
+        {
+          "type": "italic",
+          "text": "“Để tôi báo cáo tình hình với ông nhé, thưa Phó giám ngục. Kể từ khi ông được điều đến đây để nâng cấp hệ thống, Lymbo cứ liên tục phát sinh hết vấn đề này đến vấn đề khác.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Sự xuất hiện của ông đã khiến tôi phải xử lý biết bao công việc không cần thiết.”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn bằng giọng điệu ấy, cô ấy tiếp tục.",
+        },
+        {
+          "type": "italic",
+          "text": "“Vậy nên, tôi mong ông sớm trở thành một vấn đề mà tôi không còn phải xử lý nữa.”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Hay tốt hơn hết, ông và cái hệ thống thảm hại đầy rẫy lỗ hổng của mình hãy vĩnh viễn biến mất khỏi Lymbo đi. Ông thấy thế nào?”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng cảnh báo của Hệ thống Lymbo lập tức vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "“Cảnh báo! Quản trị viên F chưa tải lên báo cáo đánh giá cá nhân trong ngày hôm nay. Nghi ngờ nguyên nhân là do bị đối tượng cấp 2 xâm nhiễm!”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Quản trị viên Sảnh số Ba và Sảnh số Năm, lập tức đóng các van ngăn chặn Evol tại khu vực phụ trách!”",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng còi báo động dồn dập vang vọng khắp không gian rộng lớn của Sảnh số Hai.",
+        },
+        {
+          "type": "narration",
+          "text": "Trước mặt tôi, những bảng điều khiển hologram bắt đầu chớp nháy. Ánh sáng xanh trên các màn hình trở nên chập chờn, những hình ảnh và thông số kỹ thuật liên tục gián đoạn.",
+        },
+        {
+          "type": "italic",
+          "text": "Tách!",
+        },
+        {
+          "type": "narration",
+          "text": "Sau một âm thanh sắc gọn, màn hình trước mắt tôi đột ngột biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Gần như ngay lập tức, những luồng năng lượng Evol từ vô số nguồn khác nhau cuồn cuộn tràn ra, bao phủ toàn bộ không gian.",
+        },
+        {
+          "type": "narration",
+          "text": "Tất cả thiết bị ngăn chặn Evol trong Sảnh số Hai đã đồng loạt ngừng hoạt động.",
+        },
+        {
+          "type": "narration",
+          "text": "Những buồng giam vốn được cô lập cẩn mật giờ đây không còn khả năng ngăn chặn năng lượng của các đối tượng bên trong. Vô số luồng Evol đan xen, chồng chéo lên nhau, biến cả sảnh thành một vùng năng lượng hỗn loạn.",
+        },
+        {
+          "type": "narration",
+          "text": "Cơ thể tôi phản ứng nhanh hơn cả suy nghĩ.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay khi những luồng năng lượng Evol từ mọi phía ập đến, năng lực của chính tôi đã lập tức bùng lên, chống lại sự tác động từ bên ngoài.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa những luồng năng lượng hỗn loạn, tôi tạo ra một khoảng không gian không bị ảnh hưởng bao quanh mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, còn chưa kịp định thần, tôi chợt nghe thấy một tiếng thở hổn hển đầy hoảng loạn, như thể có ai đó đang cố gắng kìm nén nỗi kinh hoàng đang dâng lên trong lồng ngực.",
+        },
+        {
+          "type": "narration",
+          "text": "Âm thanh ấy phát ra từ buồng giam ngay phía trước.",
+        },
+        {
+          "type": "narration",
+          "text": "Là Semyon.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lời lẩm bẩm đứt quãng của hắn lọt vào tai tôi. Giọng nói run rẩy, rời rạc, gần như không còn giữ được sự mạch lạc.",
+        },
+        {
+          "type": "italic",
+          "text": "“Phó giám ngục là...”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Một con quái vật...”",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "“Một con quái vật có vô số giọng nói bên trong đầu...!”",
+          indent: 30,
+        },
+
+
+
+      ],
+    },
+  ],
 });
