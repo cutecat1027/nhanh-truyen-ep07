@@ -239,21 +239,35 @@ case 'imageText': {
                 break;
             }
 
+            
+            // Hình ảnh và banner minh họa
             case 'image':
             case 'banner':
+
                 n = el(
                     'img',
                     b.type === 'banner'
                         ? 'story-image story-banner'
                         : 'story-image'
                 );
+
                 n.src = b.src;
                 n.alt = b.alt || '';
                 n.loading = 'lazy';
+
+                // Hiệu ứng đèn đỏ cảnh báo
+                if (b.type === 'banner' && b.effect === 'alarm') {
+                    n.classList.add('alarm-banner');
+                }
+
+                // Điều chỉnh vị trí ảnh
                 if (b.type === 'banner' && b.position) {
                     n.style.objectPosition = b.position;
                 }
+
                 break;
+
+
             // Âm thanh
             case 'sound':
                 n = el('audio', 'story-audio');

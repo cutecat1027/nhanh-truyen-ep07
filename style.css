@@ -1026,3 +1026,59 @@ details[open]>.chapters,details[open]>.reader {
     .dizzy-main { animation: none !important; filter: none !important; transform: none !important; }
     .dizzy-control { display: none; }
 }
+
+
+/* =================================
+   RED EMERGENCY LIGHT
+   ================================= */
+
+:root {
+
+    --alarm-color: #b90000;
+    --alarm-duration: 3s;
+    --alarm-intensity: 0.45;
+    --alarm-glow: 15px;
+}
+
+/* Hiệu ứng đèn cảnh báo */
+
+.story-image.story-banner.alarm-banner {
+
+    animation: red-emergency-light
+        var(--alarm-duration)
+        ease-in-out
+        infinite;
+}
+
+@keyframes red-emergency-light {
+
+    0%, 100% {
+
+        filter: none;
+
+        box-shadow:
+            0 0 0 transparent;
+    }
+
+    50% {
+
+        filter:
+            sepia(var(--alarm-intensity))
+            saturate(2.5)
+            hue-rotate(-45deg);
+
+        box-shadow:
+            0 0 var(--alarm-glow)
+            var(--alarm-color);
+    }
+}
+
+/* Hỗ trợ người nhạy cảm với chuyển động */
+
+@media (prefers-reduced-motion: reduce) {
+    .story-image.story-banner.alarm-banner {
+        animation: none;
+        filter: none;
+        box-shadow: none;
+    }
+}

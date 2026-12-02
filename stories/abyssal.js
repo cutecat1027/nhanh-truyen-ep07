@@ -146,7 +146,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Không ngờ thứ này lại hiệu quả đến vậy...”* Hắn lẩm bẩm. *“Biết thế trước khi đi đã lấy thêm vài món trong lô hàng này rồi.”* ",
+          "text": "*- Không ngờ thứ này lại hiệu quả đến vậy...* Hắn lẩm bẩm. *- Biết thế trước khi đi đã lấy thêm vài món trong lô hàng này rồi.* ",
           indent: 30
         },
         {
@@ -155,7 +155,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Ự—!”* - Một tiếng rên đau đớn bật ra khỏi cổ họng hắn.",
+          "text": "*- Ự—!* - Một tiếng rên đau đớn bật ra khỏi cổ họng hắn.",
           indent: 30
         },
         {
@@ -188,21 +188,21 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Trông chẳng có gì đặc biệt, vậy mà uy lực lại không hề nhỏ.”",
+          "text": "- Trông chẳng có gì đặc biệt, vậy mà uy lực lại không hề nhỏ.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "Vừa dứt lời, từ phía hai “đối tượng thử nghiệm” nằm cách đó không xa, những tiếng rên rỉ bắt đầu vang lên."
+          "text": "Vừa dứt lời, từ phía hai - đối tượng thử nghiệm nằm cách đó không xa, những tiếng rên rỉ bắt đầu vang lên."
         },
         {
           "type": "italic",
-          "text": "“Ái da, đầu tôi... Sao sờ vào lại thấy nó bẹt dí thế này?”",
+          "text": "- Ái da, đầu tôi... Sao sờ vào lại thấy nó bẹt dí thế này?",
           indent: 30
         },
         {
           "type": "italic",
-          "text": "“Cậu đang sờ đầu tôi đấy! Đau...”",
+          "text": "- Cậu đang sờ đầu tôi đấy! Đau...",
           indent: 30
         },
         {
@@ -211,26 +211,26 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“...Xem ra hai cậu vẫn ổn nhỉ. Có định đứng dậy không đây?”",
+          "text": "- ...Xem ra hai cậu vẫn ổn nhỉ. Có định đứng dậy không đây?",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "Tôi cất cái *“lon nước ngọt”* đi, rồi chỉ về phía gã đàn ông đang nằm bất tỉnh trên mặt đất."
+          "text": "Tôi cất cái *- lon nước ngọt* đi, rồi chỉ về phía gã đàn ông đang nằm bất tỉnh trên mặt đất."
         },
         {
           "type": "italic",
-          "text": "“Với cả, khi trở về, nhớ nhắc người của các cậu tạm thời đừng bén mảng đến thành phố Linkon.”",
+          "text": "- Với cả, khi trở về, nhớ nhắc người của các cậu tạm thời đừng bén mảng đến thành phố Linkon.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Thôi nào, chẳng lẽ chị cũng quản cả chuyện bán mấy món đồ nhái không có giấy phép sao?”* Luke lên tiếng.",
+          "text": "*- Thôi nào, chẳng lẽ chị cũng quản cả chuyện bán mấy món đồ nhái không có giấy phép sao?* Luke lên tiếng.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Ồ, vậy tôi phải giả vờ như mình không vừa tận mắt chứng kiến hai cậu bị món ‘đồ nhái’ này đánh bại à?”*",
+          "text": "*- Ồ, vậy tôi phải giả vờ như mình không vừa tận mắt chứng kiến hai cậu bị món ‘đồ nhái’ này đánh bại à?*",
           indent: 30
         },
         {
@@ -239,32 +239,32 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Được rồi, là bọn tôi đánh giá thấp hắn. Kế hoạch ban đầu là chặn hắn lại...”",
+          "text": "- Được rồi, là bọn tôi đánh giá thấp hắn. Kế hoạch ban đầu là chặn hắn lại...",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Rồi bắt quả tang tại trận!”* Kieran nhanh nhảu tiếp lời Luke.",
+          "text": "*- Rồi bắt quả tang tại trận!* Kieran nhanh nhảu tiếp lời Luke.",
           indent: 30
         },
         {
           "type": "italic",
-          "text": "“Ai mà ngờ vừa rời vạch xuất phát đã vấp ngã...”",
+          "text": "- Ai mà ngờ vừa rời vạch xuất phát đã vấp ngã...",
           indent: 30
         },
         {
           "type": "italic",
-          "text": "“Món đồ chơi mới của hắn khiến bọn tôi chịu thiệt.”",
+          "text": "- Món đồ chơi mới của hắn khiến bọn tôi chịu thiệt.",
           indent: 30
         },
         {
           "type": "italic",
-          "text": "“Sau đó, đến vạch đích cũng lại vấp thêm lần nữa...”",
+          "text": "- Sau đó, đến vạch đích cũng lại vấp thêm lần nữa...",
           indent: 30
         },
         {
           "type": "italic",
-          "text": "“Rồi chị xuất hiện, chẳng tốn chút công sức nào mà giành luôn phần thắng.”",
+          "text": "- Rồi chị xuất hiện, chẳng tốn chút công sức nào mà giành luôn phần thắng.",
           indent: 30
         },
         {
@@ -273,7 +273,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Giờ hắn thuộc về chị đấy!”",
+          "text": "- Giờ hắn thuộc về chị đấy!",
           indent: 30
         },
         {
@@ -282,31 +282,31 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Vậy hắn không phải người của Onychinus. Loại vũ khí mới này cũng không phải do Onychinus chế tạo?”",
+          "text": "- Vậy hắn không phải người của Onychinus. Loại vũ khí mới này cũng không phải do Onychinus chế tạo?",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "Luke và Kieran nhìn chiếc *“lon nước ngọt”* trong tay tôi, rồi quay sang nhìn nhau."
+          "text": "Luke và Kieran nhìn chiếc *- lon nước ngọt* trong tay tôi, rồi quay sang nhìn nhau."
         },
         {
           "type": "narration",
-          "text": "*“Chị vẫn chưa biết thứ này là gì à?”* Luke hỏi.",
+          "text": "*- Chị vẫn chưa biết thứ này là gì à?* Luke hỏi.",
           indent: 30
         },
         {
           "type": "italic",
-          "text": "“Cho đến lúc tới đây, tôi vẫn chưa nhận được thông tin tình báo cụ thể nào.”",
+          "text": "- Cho đến lúc tới đây, tôi vẫn chưa nhận được thông tin tình báo cụ thể nào.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Vậy thì cho phép tôi giải thích cặn kẽ cho chị xem.”* Kieran lên tiếng.",
+          "text": "*- Vậy thì cho phép tôi giải thích cặn kẽ cho chị xem.* Kieran lên tiếng.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "Kieran khập khiễng bước tới, lấy điện thoại ra rồi mở một hình ảnh có vẻ là bản quét cấu tạo bên trong chiếc *“lon nước ngọt”*."
+          "text": "Kieran khập khiễng bước tới, lấy điện thoại ra rồi mở một hình ảnh có vẻ là bản quét cấu tạo bên trong chiếc *- lon nước ngọt*."
         },
         {
           "type": "narration",
@@ -318,17 +318,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Bọn tôi đã nhờ Philip kiểm nghiệm. Trong khoảnh khắc thiết bị được kích hoạt, bên trong nó đã xảy ra phản ứng hủy cặp.”",
+          "text": "- Bọn tôi đã nhờ Philip kiểm nghiệm. Trong khoảnh khắc thiết bị được kích hoạt, bên trong nó đã xảy ra phản ứng hủy cặp.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Đừng thấy nó nhỏ, kích thước chỉ bằng một hạt vừng thôi. Nếu thứ này phát nổ, tiếng động chắc chắn không nhỏ đâu.”* Luke chen vào.",
+          "text": "*- Đừng thấy nó nhỏ, kích thước chỉ bằng một hạt vừng thôi. Nếu thứ này phát nổ, tiếng động chắc chắn không nhỏ đâu.* Luke chen vào.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Philip nói công nghệ được sử dụng trong thiết bị này rất có thể cùng loại với công nghệ chế tạo vũ khí phản vật chất.”* Kieran nói tiếp.",
+          "text": "*- Philip nói công nghệ được sử dụng trong thiết bị này rất có thể cùng loại với công nghệ chế tạo vũ khí phản vật chất.* Kieran nói tiếp.",
           indent: 30
         },
         {
@@ -349,7 +349,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Còn Sylus thì sao? Gần đây anh ấy đang làm gì? Tôi không thể liên lạc được với anh ấy nên mới đến đây xem tình hình thế nào.”",
+          "text": "- Còn Sylus thì sao? Gần đây anh ấy đang làm gì? Tôi không thể liên lạc được với anh ấy nên mới đến đây xem tình hình thế nào.",
           indent: 30
         },
         {
@@ -358,7 +358,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Với tình hình hỗn loạn hiện tại, đám linh cẩu ở đây hẳn đã nóng lòng muốn hành động. Vậy tại sao anh ấy vẫn chưa có động tĩnh gì? Hay anh ấy đang có kế hoạch khác?”",
+          "text": "- Với tình hình hỗn loạn hiện tại, đám linh cẩu ở đây hẳn đã nóng lòng muốn hành động. Vậy tại sao anh ấy vẫn chưa có động tĩnh gì? Hay anh ấy đang có kế hoạch khác?",
           indent: 30
         },
         {
@@ -367,12 +367,12 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Sếp... có chút việc cần giải quyết. Hiện giờ anh ấy không có ở đây.”* Luke đáp.",
+          "text": "*- Sếp... có chút việc cần giải quyết. Hiện giờ anh ấy không có ở đây.* Luke đáp.",
           indent: 30
         },
         {
           "type": "narration",
-          "text": "*“Bên ngoài đang đồn rằng sếp lại mất tích rồi. Chắc đám người kia đang định mở tiệc ăn mừng. Lần trước anh ấy biến mất, chúng cũng làm thế mà.”* Kieran tiếp lời.",
+          "text": "*- Bên ngoài đang đồn rằng sếp lại mất tích rồi. Chắc đám người kia đang định mở tiệc ăn mừng. Lần trước anh ấy biến mất, chúng cũng làm thế mà.* Kieran tiếp lời.",
           indent: 30
         },
         {
@@ -381,7 +381,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Hai cậu không chịu nói rõ là vì Sylus đã dặn không được tiết lộ với tôi, hay còn có chuyện gì khác?”",
+          "text": "- Hai cậu không chịu nói rõ là vì Sylus đã dặn không được tiết lộ với tôi, hay còn có chuyện gì khác?",
           indent: 30
         },
         {
@@ -410,22 +410,22 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Tôi đến đây không chỉ để chặn bắt những tên tội phạm mang theo hàng hóa nguy hiểm. Còn có một chuyện quan trọng mà tôi cần nói với hai cậu.”",
+          "text": "- Tôi đến đây không chỉ để chặn bắt những tên tội phạm mang theo hàng hóa nguy hiểm. Còn có một chuyện quan trọng mà tôi cần nói với hai cậu.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Chị muốn nói chuyện gì?”* Cả hai đồng thanh hỏi.",
+          "text": "*- Chị muốn nói chuyện gì?* Cả hai đồng thanh hỏi.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Hai cậu cũng hiểu rõ như tôi, sở dĩ khu N109 có thể tồn tại là nhờ rào chắn từ trường ngăn cách nơi này với thế giới bên ngoài. Vì rào chắn đang trở nên bất ổn, Liên minh Evol chuẩn bị tiến hành đánh giá lại mức độ đe dọa của khu vực.”",
+          "text": "- Hai cậu cũng hiểu rõ như tôi, sở dĩ khu N109 có thể tồn tại là nhờ rào chắn từ trường ngăn cách nơi này với thế giới bên ngoài. Vì rào chắn đang trở nên bất ổn, Liên minh Evol chuẩn bị tiến hành đánh giá lại mức độ đe dọa của khu vực.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Nếu Liên minh xác định rằng rào chắn không còn đủ khả năng kiềm chế những mối nguy hiểm bên trong khu N109, và chúng có nguy cơ lan sang thành phố Linkon hoặc các khu vực lân cận...”",
+          "text": "- Nếu Liên minh xác định rằng rào chắn không còn đủ khả năng kiềm chế những mối nguy hiểm bên trong khu N109, và chúng có nguy cơ lan sang thành phố Linkon hoặc các khu vực lân cận...",
           indent: 30,
         },
         {
@@ -434,7 +434,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Liên minh sẽ kích hoạt một hệ thống phòng vệ với cơ chế phong tỏa nghiêm ngặt hơn, biến khu N109 thành một khu vực bị cô lập hoàn toàn...”",
+          "text": "- Liên minh sẽ kích hoạt một hệ thống phòng vệ với cơ chế phong tỏa nghiêm ngặt hơn, biến khu N109 thành một khu vực bị cô lập hoàn toàn...",
           indent: 30,
         },
         {
@@ -455,7 +455,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Việc cấp thiết nhất lúc này là đưa Sylus trở về, để anh ấy kiềm chế đám người đang nóng lòng muốn khuấy đảo mọi chuyện.”",
+          "text": "- Việc cấp thiết nhất lúc này là đưa Sylus trở về, để anh ấy kiềm chế đám người đang nóng lòng muốn khuấy đảo mọi chuyện.",
           indent: 30,
         },
         {
@@ -464,7 +464,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Vậy nên, hai cậu có thể cho tôi biết sếp của mình đang ở đâu được không?”",
+          "text": "- Vậy nên, hai cậu có thể cho tôi biết sếp của mình đang ở đâu được không?",
           indent: 30,
         },
         {
@@ -473,7 +473,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Tôi vốn nghĩ rằng, dù thế giới bên ngoài có hỗn loạn đến đâu thì cũng chẳng thể sánh được với khu N109. Sylus lúc nào cũng có thể xoay xở được...”",
+          "text": "- Tôi vốn nghĩ rằng, dù thế giới bên ngoài có hỗn loạn đến đâu thì cũng chẳng thể sánh được với khu N109. Sylus lúc nào cũng có thể xoay xở được...",
           indent: 30,
         },
         {
@@ -482,12 +482,12 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Nếu thông tin mà bọn tôi vừa phải vất vả lắm mới moi được là chính xác, thì hình như sếp đang gặp chút rắc rối.”* Kieran dè dặt lên tiếng.",
+          "text": "*- Nếu thông tin mà bọn tôi vừa phải vất vả lắm mới moi được là chính xác, thì hình như sếp đang gặp chút rắc rối.* Kieran dè dặt lên tiếng.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Rắc rối thông thường thì chẳng làm khó được sếp đâu. Chuyện lần này phải gọi là rắc rối cấp sử thi. Nhưng tóm lại thì...”* Luke tiếp lời.",
+          "text": "*- Rắc rối thông thường thì chẳng làm khó được sếp đâu. Chuyện lần này phải gọi là rắc rối cấp sử thi. Nhưng tóm lại thì...* Luke tiếp lời.",
           indent: 30,
         },
         {
@@ -496,7 +496,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Anh ấy đang gặp rắc rối.”*",
+          "text": "*- Anh ấy đang gặp rắc rối.*",
           indent: 30,
         },
         {
@@ -521,27 +521,27 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Sảnh số Một?”* Tôi nhìn những dòng thông tin trên màn hình. *“Còn Lymbo là gì?”*",
+          "text": "*- Sảnh số Một?* Tôi nhìn những dòng thông tin trên màn hình. *- Còn Lymbo là gì?*",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Lymbo ấy à... Nơi đó có cả một câu chuyện dài đấy.”* Luke lên tiếng.",
+          "text": "*- Lymbo ấy à... Nơi đó có cả một câu chuyện dài đấy.* Luke lên tiếng.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Nói ngắn gọn thôi.”*",
+          "text": "*- Nói ngắn gọn thôi.*",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Bề ngoài, mọi người thường gọi nó là một trang viên hoặc một tòa lâu đài. Nhưng thực chất, đó là một hòn đảo bí ẩn.”* Kieran giải thích.",
+          "text": "*- Bề ngoài, mọi người thường gọi nó là một trang viên hoặc một tòa lâu đài. Nhưng thực chất, đó là một hòn đảo bí ẩn.* Kieran giải thích.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Chắc hẳn không phải một hòn đảo nghỉ dưỡng bình thường rồi.”*",
+          "text": "*- Chắc hẳn không phải một hòn đảo nghỉ dưỡng bình thường rồi.*",
           indent: 30,
         },
         {
@@ -550,17 +550,17 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Chị tò mò à? Vậy thì hỏi đúng người rồi đấy.”*",
+          "text": "*- Chị tò mò à? Vậy thì hỏi đúng người rồi đấy.*",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Lymbo là một trong số ít những nơi trên thế giới dám cạnh tranh với EVER.”* Kieran nói.",
+          "text": "*- Lymbo là một trong số ít những nơi trên thế giới dám cạnh tranh với EVER.* Kieran nói.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Không chỉ những đối tượng mà EVER nhắm đến đâu. Ngay cả hai đứa tôi cũng từng suýt bị bắt rồi tống vào đó.”* Luke tiếp lời.",
+          "text": "*- Không chỉ những đối tượng mà EVER nhắm đến đâu. Ngay cả hai đứa tôi cũng từng suýt bị bắt rồi tống vào đó.* Luke tiếp lời.",
           indent: 30,
         },
         {
@@ -569,12 +569,12 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“...Tại sao Lymbo lại muốn bắt hai cậu?”*",
+          "text": "*- ...Tại sao Lymbo lại muốn bắt hai cậu?*",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Chẳng qua là vì bọn tôi khiến một số người cảm thấy sợ hãi thôi.”*",
+          "text": "*- Chẳng qua là vì bọn tôi khiến một số người cảm thấy sợ hãi thôi.*",
           indent: 30,
         },
         {
@@ -583,22 +583,22 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Khách hàng của Lymbo đủ mọi thành phần. Có những kẻ sẵn sàng bỏ tiền để giam giữ những đối thủ khiến chúng đau đầu nhất.”*",
+          "text": "*- Khách hàng của Lymbo đủ mọi thành phần. Có những kẻ sẵn sàng bỏ tiền để giam giữ những đối thủ khiến chúng đau đầu nhất.*",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Đặc biệt là những Evolver sở hữu năng lực khác thường.”* Kieran bổ sung.",
+          "text": "*- Đặc biệt là những Evolver sở hữu năng lực khác thường.* Kieran bổ sung.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Cũng có những kẻ vướng phải rắc rối lớn, tự nguyện bỏ tiền để ‘nhận phòng’. Chúng tin rằng nơi nguy hiểm nhất cũng chính là nơi an toàn nhất.”",
+          "text": "- Cũng có những kẻ vướng phải rắc rối lớn, tự nguyện bỏ tiền để ‘nhận phòng’. Chúng tin rằng nơi nguy hiểm nhất cũng chính là nơi an toàn nhất.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Tóm lại, những ‘cư dân dài hạn’ ở đó, nếu không phải hạng người cực kỳ hung ác thì cũng mang trong mình những toan tính riêng. Ngay cả những kẻ ít nguy hiểm nhất cũng chẳng khác nào những món vũ khí biết đi.”",
+          "text": "- Tóm lại, những ‘cư dân dài hạn’ ở đó, nếu không phải hạng người cực kỳ hung ác thì cũng mang trong mình những toan tính riêng. Ngay cả những kẻ ít nguy hiểm nhất cũng chẳng khác nào những món vũ khí biết đi.",
           indent: 30,
         },
         {
@@ -607,7 +607,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Vậy là Lymbo không bắt được thuộc hạ của Sylus, nên dứt khoát bắt luôn cả Sylus sao?”",
+          "text": "- Vậy là Lymbo không bắt được thuộc hạ của Sylus, nên dứt khoát bắt luôn cả Sylus sao?",
           indent: 30,
         },
         {
@@ -616,17 +616,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Gan cũng lớn thật đấy! Bộ chúng là bạo chúa à?!”",
+          "text": "- Gan cũng lớn thật đấy! Bộ chúng là bạo chúa à?!",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Nơi đó nằm ngoài lãnh thổ của bất kỳ quốc gia nào, cho nên... Ừ, cũng gần như thế.”* Luke đáp.",
+          "text": "*- Nơi đó nằm ngoài lãnh thổ của bất kỳ quốc gia nào, cho nên... Ừ, cũng gần như thế.* Luke đáp.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Sếp đời nào lại để mình bị bắt. Chỉ là bọn tôi không biết anh ấy đang tính làm gì thôi.”",
+          "text": "- Sếp đời nào lại để mình bị bắt. Chỉ là bọn tôi không biết anh ấy đang tính làm gì thôi.",
           indent: 30,
         },
         {
@@ -635,7 +635,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Sao nghe quen đến lạ thế nhỉ...”",
+          "text": "- Sao nghe quen đến lạ thế nhỉ...",
           indent: 30,
         },
         {
@@ -644,7 +644,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Chẳng phải chính là khu N109 sao! Ờm... Một phiên bản cô đặc hơn?”",
+          "text": "- Chẳng phải chính là khu N109 sao! Ờm... Một phiên bản cô đặc hơn?",
           indent: 30,
         },
         {
@@ -653,7 +653,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Haha, chính xác!”",
+          "text": "- Haha, chính xác!",
           indent: 30,
         },
         {
@@ -662,7 +662,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Chị nói như vậy, tự nhiên tôi lại thấy chuyện đột nhập vào Lymbo cứu sếp cũng chẳng có gì khó khăn.”* Luke vui vẻ nói.",
+          "text": "*- Chị nói như vậy, tự nhiên tôi lại thấy chuyện đột nhập vào Lymbo cứu sếp cũng chẳng có gì khó khăn.* Luke vui vẻ nói.",
           indent: 30,
         },
         {
@@ -679,7 +679,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Vậy cụ thể hai cậu định ‘giải cứu’ anh ấy bằng cách nào?”*",
+          "text": "*- Vậy cụ thể hai cậu định ‘giải cứu’ anh ấy bằng cách nào?*",
           indent: 30,
         },
         {
@@ -692,7 +692,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“‘Treo thưởng hậu hĩnh cho bất kỳ ai cung cấp được phương thức vượt qua cơ chế phân quyền quản trị của Lymbo và điều động một quản trị viên...’ Có người đăng bài treo thưởng tìm kiếm sự trợ giúp.”*",
+          "text": "*- ‘Treo thưởng hậu hĩnh cho bất kỳ ai cung cấp được phương thức vượt qua cơ chế phân quyền quản trị của Lymbo và điều động một quản trị viên...’ Có người đăng bài treo thưởng tìm kiếm sự trợ giúp.*",
           indent: 30,
         },
         {
@@ -701,27 +701,27 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Hai cậu định liên lạc với Quản trị viên Z để thăm dò tình hình bên trong đó sao?”*",
+          "text": "*- Hai cậu định liên lạc với Quản trị viên Z để thăm dò tình hình bên trong đó sao?*",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Ban đầu đúng là định như vậy, nhưng...”* Luke bỏ lửng câu nói.",
+          "text": "*- Ban đầu đúng là định như vậy, nhưng...* Luke bỏ lửng câu nói.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Năm tiếng sau khi bài treo thưởng được đăng tải, một người cung cấp tin đã xác nhận rằng Quản trị viên Z mất liên lạc.”* Kieran tiếp lời.",
+          "text": "*- Năm tiếng sau khi bài treo thưởng được đăng tải, một người cung cấp tin đã xác nhận rằng Quản trị viên Z mất liên lạc.* Kieran tiếp lời.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Chắc là đã rời khỏi cõi người sống rồi.”* Luke thản nhiên bổ sung.",
+          "text": "*- Chắc là đã rời khỏi cõi người sống rồi.* Luke thản nhiên bổ sung.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Cho nên...”* Kieran kéo dài giọng.",
+          "text": "*- Cho nên...* Kieran kéo dài giọng.",
           indent: 30,
         },
         {
@@ -734,7 +734,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“...Cho nên, Sylus ở Sảnh số Một của Lymbo đang cần một quản trị viên.”*",
+          "text": "*- ...Cho nên, Sylus ở Sảnh số Một của Lymbo đang cần một quản trị viên.*",
           indent: 30,
         },  
       ]
@@ -781,7 +781,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Chúc mừng chị nhận công việc mới! Kể từ hôm nay, Quản trị viên Z đương nhiệm chính thức bắt đầu nhiệm kỳ huy hoàng của mình tại Lymbo!”",
+          "text": "- Chúc mừng chị nhận công việc mới! Kể từ hôm nay, Quản trị viên Z đương nhiệm chính thức bắt đầu nhiệm kỳ huy hoàng của mình tại Lymbo!",
           indent: 30,
         },
         {
@@ -790,7 +790,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Em cá là chị đã nghĩ ra tám trăm kế hoạch tuyệt diệu để phá tan Lymbo từ bên trong rồi, đúng không?”",
+          "text": "- Em cá là chị đã nghĩ ra tám trăm kế hoạch tuyệt diệu để phá tan Lymbo từ bên trong rồi, đúng không?",
           indent: 30,
         },
         {
@@ -799,12 +799,12 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Xin lỗi vì phải làm các cậu thất vọng. Nhưng điều tôi thực sự nghĩ đến lúc này là công việc này có thể khiến tôi mất mạng bất cứ lúc nào, vậy mà đến mức lương cũng chẳng được ghi rõ.”",
+          "text": "- Xin lỗi vì phải làm các cậu thất vọng. Nhưng điều tôi thực sự nghĩ đến lúc này là công việc này có thể khiến tôi mất mạng bất cứ lúc nào, vậy mà đến mức lương cũng chẳng được ghi rõ.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Tụi em cũng muốn biết lắm chứ.”* Luke đáp. *“Nhưng người tiền nhiệm còn chẳng sống nổi đến ngày nhận khoản lương đầu tiên, nên hiện tại không có thông tin đáng tin cậy để tham khảo.”*",
+          "text": "*- Tụi em cũng muốn biết lắm chứ.* Luke đáp. *- Nhưng người tiền nhiệm còn chẳng sống nổi đến ngày nhận khoản lương đầu tiên, nên hiện tại không có thông tin đáng tin cậy để tham khảo.*",
           indent: 30,
         },
         {
@@ -829,12 +829,12 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Tên này cũng không gia nhập Lymbo qua con đường tuyển dụng thông thường. Hắn là gián điệp được một trong những đối tượng cấp 2 của Lymbo cài vào.”* Luke giải thích.",
+          "text": "*- Tên này cũng không gia nhập Lymbo qua con đường tuyển dụng thông thường. Hắn là gián điệp được một trong những đối tượng cấp 2 của Lymbo cài vào.* Luke giải thích.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Chẳng ai biết trong chưa đầy một tháng, hắn đã gặp phải chuyện gì, cũng chẳng biết vì sao hắn lại chết.”* Kieran nói thêm.",
+          "text": "*- Chẳng ai biết trong chưa đầy một tháng, hắn đã gặp phải chuyện gì, cũng chẳng biết vì sao hắn lại chết.* Kieran nói thêm.",
           indent: 30,
         },
         {
@@ -843,12 +843,12 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Các cậu đúng là tìm cho tôi một thân phận may mắn để kế thừa đấy.”",
+          "text": "- Các cậu đúng là tìm cho tôi một thân phận may mắn để kế thừa đấy.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Chị chỉ mượn lai lịch của hắn thôi mà. Khi thực sự làm nhiệm vụ, chị muốn trở thành ai thì sẽ là người đó.”",
+          "text": "- Chị chỉ mượn lai lịch của hắn thôi mà. Khi thực sự làm nhiệm vụ, chị muốn trở thành ai thì sẽ là người đó.",
           indent: 30,
         },
         {
@@ -869,12 +869,12 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Thân phận của tôi có đến ba lớp. Chỉ cần một lớp ngụy trang bị phá vỡ, có lẽ tôi sẽ được đích thân trải nghiệm lý do vì sao người tiền nhiệm của mình phải rời khỏi cõi đời này.”",
+          "text": "- Thân phận của tôi có đến ba lớp. Chỉ cần một lớp ngụy trang bị phá vỡ, có lẽ tôi sẽ được đích thân trải nghiệm lý do vì sao người tiền nhiệm của mình phải rời khỏi cõi đời này.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Chị không cần bi quan đến thế đâu.”* Luke lên tiếng.",
+          "text": "*- Chị không cần bi quan đến thế đâu.* Luke lên tiếng.",
           indent: 30,
         },
         {
@@ -883,7 +883,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Chỉ cần gặp được sếp, anh ấy sẽ có vô số cách để bảo toàn thân phận giả của chị.”",
+          "text": "- Chỉ cần gặp được sếp, anh ấy sẽ có vô số cách để bảo toàn thân phận giả của chị.",
           indent: 30,
         },
         {
@@ -900,7 +900,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“...Hy vọng các cậu nói đúng.”",
+          "text": "- ...Hy vọng các cậu nói đúng.",
           indent: 30,
         },
         {
@@ -923,7 +923,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*“Sắp đến nơi rồi.”* Giọng Luke vang lên qua tai nghe.",
+          "text": "*- Sắp đến nơi rồi.* Giọng Luke vang lên qua tai nghe.",
           indent: 30,
         },
         {"type": "banner", "src": "assets/Cliff.png", "alt": "vach_dao", "position": "top"},
@@ -954,7 +954,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Chị có thấy vòng tròn bao quanh bên ngoài không?”",
+          "text": "- Chị có thấy vòng tròn bao quanh bên ngoài không?",
           indent: 30,
         },
         {
@@ -967,22 +967,22 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Trong thông tin tình báo các cậu đưa cho tôi không có đề cập đến những thứ này.”",
+          "text": "- Trong thông tin tình báo các cậu đưa cho tôi không có đề cập đến những thứ này.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Trên bản thiết kế mà tụi em có được cũng không thấy.”* Kieran đáp. *“Chắc chúng mới được lắp đặt gần đây.”*",
+          "text": "*- Trên bản thiết kế mà tụi em có được cũng không thấy.* Kieran đáp. *- Chắc chúng mới được lắp đặt gần đây.*",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Khó mà nói được chúng được dùng để ngăn người bên ngoài xâm nhập…”",
+          "text": "- Khó mà nói được chúng được dùng để ngăn người bên ngoài xâm nhập…",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Hay để ngăn người bên trong thoát ra.”",
+          "text": "- Hay để ngăn người bên trong thoát ra.",
           indent: 30,
         },
         {
@@ -995,17 +995,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Dù là thế nào thì xem ra Sylus cũng đang được hưởng đãi ngộ cấp VIP nhỉ.”",
+          "text": "- Dù là thế nào thì xem ra Sylus cũng đang được hưởng đãi ngộ cấp VIP nhỉ.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Sếp của tụi em lúc nào cũng xứng đáng được hưởng đãi ngộ cao nhất.”* Luke đáp.",
+          "text": "*- Sếp của tụi em lúc nào cũng xứng đáng được hưởng đãi ngộ cao nhất.* Luke đáp.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Nhất là khoản khiến người khác ngứa mắt.”* Kieran bổ sung.",
+          "text": "*- Nhất là khoản khiến người khác ngứa mắt.* Kieran bổ sung.",
           indent: 30,
         },
         {
@@ -1022,17 +1022,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Sao còn chưa hạ cánh?”",
+          "text": "- Sao còn chưa hạ cánh?",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Tụi em đã thống nhất rằng bây giờ chưa phải lúc để tất cả những người có năng lực của Onychinus bị tóm gọn một mẻ.”* Luke giải thích.",
+          "text": "*- Tụi em đã thống nhất rằng bây giờ chưa phải lúc để tất cả những người có năng lực của Onychinus bị tóm gọn một mẻ.* Luke giải thích.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Mấy thiết bị chưa rõ chức năng kia vừa mới xuất hiện quanh đảo. Nhỡ chúng được bố trí để đối phó với sếp, rồi cả hai đứa em cũng sa lưới thì sao?”*",
+          "text": "*- Mấy thiết bị chưa rõ chức năng kia vừa mới xuất hiện quanh đảo. Nhỡ chúng được bố trí để đối phó với sếp, rồi cả hai đứa em cũng sa lưới thì sao?*",
           indent: 30,
         },
         {
@@ -1041,17 +1041,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Các cậu định thả một mình tôi xuống đó à?”",
+          "text": "- Các cậu định thả một mình tôi xuống đó à?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "““Thả” nghe thô lỗ quá. Nếu sếp mà biết, chắc tụi em sẽ bị anh ấy cằn nhằn mãi mất.”",
+          "text": "- - Thả nghe thô lỗ quá. Nếu sếp mà biết, chắc tụi em sẽ bị anh ấy cằn nhằn mãi mất.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Tụi em đang tạo cơ hội cho vị quản trị viên mới có một màn ra mắt thật hoành tráng đấy chứ!”* Kieran hào hứng nói.",
+          "text": "*- Tụi em đang tạo cơ hội cho vị quản trị viên mới có một màn ra mắt thật hoành tráng đấy chứ!* Kieran hào hứng nói.",
           indent: 30,
         },
         {
@@ -1060,7 +1060,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Để ngay từ ngày đầu tiên, tất cả những người bên trong đều biết rằng kẻ mới đến này không dễ bị giết đâu.”",
+          "text": "- Để ngay từ ngày đầu tiên, tất cả những người bên trong đều biết rằng kẻ mới đến này không dễ bị giết đâu.",
           indent: 30,
         },
         {
@@ -1077,17 +1077,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Tôi thấy các cậu chỉ muốn xem tôi nhảy khỏi trực thăng thôi.”",
+          "text": "- Tôi thấy các cậu chỉ muốn xem tôi nhảy khỏi trực thăng thôi.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Đó là phần thưởng kèm theo.”",
+          "text": "- Đó là phần thưởng kèm theo.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Mục đích chính vẫn là để thị uy.”",
+          "text": "- Mục đích chính vẫn là để thị uy.",
           indent: 30,
         },
         {
@@ -1108,7 +1108,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Mở cửa khoang đi.”",
+          "text": "- Mở cửa khoang đi.",
           indent: 30,
         },
         {
@@ -1117,7 +1117,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Chúc ca trực đầu tiên của chị thuận lợi, Quản trị viên Z! Chúc chị may mắn!”",
+          "text": "- Chúc ca trực đầu tiên của chị thuận lợi, Quản trị viên Z! Chúc chị may mắn!",
           indent: 30,
         },
         {
@@ -1172,12 +1172,12 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Xác minh danh tính hoàn tất. Chào mừng đến với hệ thống Lymbo.”",
+          "text": "- Xác minh danh tính hoàn tất. Chào mừng đến với hệ thống Lymbo.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“[Quản trị viên Z, quyền truy cập của bạn đã được kích hoạt. Vui lòng đọc Sổ tay nghiệp vụ quản trị viên và hoàn thành bài đánh giá trực tuyến trong vòng tám giờ.]”",
+          "text": "- [Quản trị viên Z, quyền truy cập của bạn đã được kích hoạt. Vui lòng đọc Sổ tay nghiệp vụ quản trị viên và hoàn thành bài đánh giá trực tuyến trong vòng tám giờ.]",
           indent: 30,
         },
         {
@@ -1190,7 +1190,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“...Còn phải làm bài kiểm tra nữa à? Có thể bỏ qua không?”",
+          "text": "- ...Còn phải làm bài kiểm tra nữa à? Có thể bỏ qua không?",
           indent: 30,
         },
         {
@@ -1199,27 +1199,27 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Nội dung đánh giá bao gồm quyền hạn và trách nhiệm của quản trị viên, nhằm giúp quản trị viên làm quen với nhiệm vụ và đảm bảo an toàn cá nhân.”",
+          "text": "- Nội dung đánh giá bao gồm quyền hạn và trách nhiệm của quản trị viên, nhằm giúp quản trị viên làm quen với nhiệm vụ và đảm bảo an toàn cá nhân.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Nếu không vượt qua thì sao? Tôi sẽ bị sa thải à?”",
+          "text": "- Nếu không vượt qua thì sao? Tôi sẽ bị sa thải à?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Hệ thống yêu cầu quản trị viên đọc sổ tay nghiệp vụ. Bài đánh giá sẽ được mở lại sau mỗi tám giờ cho đến khi bạn đạt yêu cầu.”",
+          "text": "- Hệ thống yêu cầu quản trị viên đọc sổ tay nghiệp vụ. Bài đánh giá sẽ được mở lại sau mỗi tám giờ cho đến khi bạn đạt yêu cầu.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Kết quả đánh giá không ảnh hưởng đến việc phân công nhiệm vụ hay tính lương. Tuy nhiên, vì sự an toàn của quản trị viên, chúng tôi khuyến nghị bạn nên nắm rõ nội dung sổ tay càng sớm càng tốt.”",
+          "text": "- Kết quả đánh giá không ảnh hưởng đến việc phân công nhiệm vụ hay tính lương. Tuy nhiên, vì sự an toàn của quản trị viên, chúng tôi khuyến nghị bạn nên nắm rõ nội dung sổ tay càng sớm càng tốt.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“...”",
+          "text": "- ...",
           indent: 30,
         },
         {
@@ -1249,7 +1249,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Tôi là Phó giám ngục của Lymbo. Quản trị viên Z, hãy di chuyển theo lộ trình do hệ thống chỉ định đến khu vực được phân công để trình diện.”",
+          "text": "- Tôi là Phó giám ngục của Lymbo. Quản trị viên Z, hãy di chuyển theo lộ trình do hệ thống chỉ định đến khu vực được phân công để trình diện.",
           indent: 30,
         },
         {
@@ -1258,17 +1258,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Không được đi chệch khỏi lộ trình, cũng không được chạm vào bất kỳ thiết bị hay cơ sở vật chất nào chưa được cấp phép trên đường đi.”",
+          "text": "- Không được đi chệch khỏi lộ trình, cũng không được chạm vào bất kỳ thiết bị hay cơ sở vật chất nào chưa được cấp phép trên đường đi.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Lymbo sẽ không chịu trách nhiệm về hậu quả phát sinh từ bất kỳ hành động tự ý nào.”",
+          "text": "- Lymbo sẽ không chịu trách nhiệm về hậu quả phát sinh từ bất kỳ hành động tự ý nào.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Đã hiểu.”* Tôi đáp vô cảm.",
+          "text": "*- Đã hiểu.* Tôi đáp vô cảm.",
           indent: 30,
         },
         {
@@ -1298,7 +1298,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Đây chẳng phải là buổi trình diện của nhân viên mới sao? Đến một bóng người cũng không định cho tôi gặp à?”",
+          "text": "- Đây chẳng phải là buổi trình diện của nhân viên mới sao? Đến một bóng người cũng không định cho tôi gặp à?",
           indent: 30,
         },
         {
@@ -1323,7 +1323,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Bạn đang tiến vào Sảnh số Một. Cấp độ quyền truy cập của khu vực hiện tại: Cao nhất.”",
+          "text": "- Bạn đang tiến vào Sảnh số Một. Cấp độ quyền truy cập của khu vực hiện tại: Cao nhất.",
           indent: 30,
         },
         {
@@ -1345,7 +1345,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Sau khi đến khu vực được phân công, hãy hoàn tất quy trình xác nhận đối tượng lần đầu.”",
+          "text": "- Sau khi đến khu vực được phân công, hãy hoàn tất quy trình xác nhận đối tượng lần đầu.",
           indent: 30,
         },
         {
@@ -1354,17 +1354,17 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Không được vượt qua vạch giới hạn an toàn, cũng không được thực hiện bất kỳ cuộc trao đổi không cần thiết nào với đối tượng.”",
+          "text": "- Không được vượt qua vạch giới hạn an toàn, cũng không được thực hiện bất kỳ cuộc trao đổi không cần thiết nào với đối tượng.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Thế nào được xem là “không cần thiết”?”",
+          "text": "- Thế nào được xem là - không cần thiết?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Điều đó do tôi quyết định.”",
+          "text": "- Điều đó do tôi quyết định.",
           indent: 30,
         },
         {
@@ -1398,7 +1398,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên Z, nhiệm vụ của bạn tại Sảnh số Một đã được xác nhận.”",
+          "text": "- Quản trị viên Z, nhiệm vụ của bạn tại Sảnh số Một đã được xác nhận.",
           indent: 30,
         },
         {
@@ -1460,7 +1460,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Em là quản trị viên thứ năm muốn tìm chết mà bước vào đây. Chào mừng.”",
+          "text": "- Em là quản trị viên thứ năm muốn tìm chết mà bước vào đây. Chào mừng.",
           indent: 30,
         },
         {"type": "banner", "src": "assets/lymbo_hall_one_sylus.png", "alt": "Sanh-mot-Lymbo-Sylus", "position": "top"},
@@ -1494,7 +1494,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Đã xác nhận Đối tượng số Một.”",
+          "text": "- Đã xác nhận Đối tượng số Một.",
           indent: 30,
         },
         {
@@ -1503,7 +1503,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Hoàn tất xác nhận ban đầu. Lập tức rời khỏi Sảnh số Một.”",
+          "text": "- Hoàn tất xác nhận ban đầu. Lập tức rời khỏi Sảnh số Một.",
           indent: 30,
         },
         {
@@ -1516,7 +1516,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Cho phép anh chúc em có một nhiệm kỳ thật dễ chịu... Thưa cô quản trị viên.”",
+          "text": "- Cho phép anh chúc em có một nhiệm kỳ thật dễ chịu... Thưa cô quản trị viên.",
           indent: 30,
         },
         {
@@ -1606,12 +1606,12 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "“Quy trình kiểm tra định kỳ các khu vực tầng sâu sẽ bắt đầu ngay bây giờ.”",
+          "text": "- Quy trình kiểm tra định kỳ các khu vực tầng sâu sẽ bắt đầu ngay bây giờ.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Yêu cầu toàn bộ nhân viên kiểm tra xác nhận quyền hạn và duy trì khoảng cách an toàn.”",
+          "text": "- Yêu cầu toàn bộ nhân viên kiểm tra xác nhận quyền hạn và duy trì khoảng cách an toàn.",
           indent: 30,
         },
         {
@@ -1692,7 +1692,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên Z, vui lòng hoàn tất lượt xác minh đầu tiên đối với lớp ngoài của U Ảnh Thất. Phó giám ngục sẽ tiến hành kiểm duyệt.”",
+          "text": "- Quản trị viên Z, vui lòng hoàn tất lượt xác minh đầu tiên đối với lớp ngoài của U Ảnh Thất. Phó giám ngục sẽ tiến hành kiểm duyệt.",
           indent: 30,
         },
         {
@@ -1705,7 +1705,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đã hiểu.”",
+          "text": "- Đã hiểu.",
           indent: 30,
         },
         {
@@ -1722,7 +1722,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đang tiến hành xác minh rào chắn bên ngoài.”",
+          "text": "- Đang tiến hành xác minh rào chắn bên ngoài.",
           indent: 30,
         },
         {
@@ -1731,7 +1731,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Thiết bị áp chế hoạt động ổn định. Áp suất bên trong U Ảnh Thất ổn định. Thiết bị che mắt phải đang hoạt động.”",
+          "text": "- Thiết bị áp chế hoạt động ổn định. Áp suất bên trong U Ảnh Thất ổn định. Thiết bị che mắt phải đang hoạt động.",
           indent: 30,
         },
         {
@@ -1752,12 +1752,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đã hoàn tất xác minh lớp ngoài. Dao động Evol của đối tượng nằm dưới ngưỡng cảnh báo.”",
+          "text": "- Đã hoàn tất xác minh lớp ngoài. Dao động Evol của đối tượng nằm dưới ngưỡng cảnh báo.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Em học nhanh đấy.”",
+          "text": "- Em học nhanh đấy.",
           indent: 30,
         },
         {
@@ -1770,7 +1770,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đối tượng số Một, giữ im lặng.”",
+          "text": "- Đối tượng số Một, giữ im lặng.",
           indent: 30,
         },
         {
@@ -1783,7 +1783,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Chỉ là kiểm tra định kỳ thôi mà. Tù nhân không được phép chia sẻ chút kinh nghiệm của mình sao?”",
+          "text": "- Chỉ là kiểm tra định kỳ thôi mà. Tù nhân không được phép chia sẻ chút kinh nghiệm của mình sao?",
           indent: 30,
         },
         {
@@ -1792,12 +1792,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Mức độ tiếp đãi thế này còn chẳng đáng được xếp hạng trong số những nhà tù anh từng ghé qua.”",
+          "text": "- Mức độ tiếp đãi thế này còn chẳng đáng được xếp hạng trong số những nhà tù anh từng ghé qua.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Đây là pháo đài Lymbo, không phải nhà tù.”",
+          "text": "- Đây là pháo đài Lymbo, không phải nhà tù.",
           indent: 30,
         },
         {
@@ -1810,7 +1810,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Ai nói một nơi nhất thiết phải có hai chữ “nhà tù” trong tên gọi thì mới được xem là nhà tù?”",
+          "text": "- Ai nói một nơi nhất thiết phải có hai chữ - nhà tù trong tên gọi thì mới được xem là nhà tù?",
           indent: 30,
         },
         {
@@ -1827,7 +1827,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Này, lính mới. Trong lúc đào tạo, chẳng ai nói với em rằng quá tận tụy với công việc có thể thu hút những sự chú ý không mong muốn sao?”",
+          "text": "- Này, lính mới. Trong lúc đào tạo, chẳng ai nói với em rằng quá tận tụy với công việc có thể thu hút những sự chú ý không mong muốn sao?",
           indent: 30,
         },
         {
@@ -1872,17 +1872,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Ánh mắt em có vẻ chẳng mấy biết ơn trước lời nhắc nhở đầy thiện ý của anh nhỉ.”",
+          "text": "- Ánh mắt em có vẻ chẳng mấy biết ơn trước lời nhắc nhở đầy thiện ý của anh nhỉ.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Đối tượng số Một-”",
+          "text": "- Đối tượng số Một-",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Chừng nào ngươi còn chưa im miệng, ta cũng sẽ không im lặng.”",
+          "text": "- Chừng nào ngươi còn chưa im miệng, ta cũng sẽ không im lặng.",
           indent: 30,
         },
         {
@@ -1895,7 +1895,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“...Tiến hành hạng mục kiểm tra tiếp theo. Xác nhận tình trạng hoạt động của các thiết bị áp chế. Quản trị viên Z, vui lòng thực hiện theo quy trình được chỉ định.”",
+          "text": "- ...Tiến hành hạng mục kiểm tra tiếp theo. Xác nhận tình trạng hoạt động của các thiết bị áp chế. Quản trị viên Z, vui lòng thực hiện theo quy trình được chỉ định.",
           indent: 30,
         },
         {
@@ -1908,7 +1908,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đã hiểu. Bắt đầu tiến hành xác nhận…”",
+          "text": "- Đã hiểu. Bắt đầu tiến hành xác nhận…",
           indent: 30,
         },
         {
@@ -1925,7 +1925,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên Z, hãy kích hoạt khóa chuyển động của đối tượng.”",
+          "text": "- Quản trị viên Z, hãy kích hoạt khóa chuyển động của đối tượng.",
           indent: 30,
         },
         {
@@ -1934,7 +1934,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“...Đã hiểu.”",
+          "text": "- ...Đã hiểu.",
           indent: 30,
         },
         {
@@ -1963,7 +1963,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Kể từ khi tên quản trị viên trước bỏ chạy, các người đều trở nên thận trọng hơn nhỉ.”",
+          "text": "- Kể từ khi tên quản trị viên trước bỏ chạy, các người đều trở nên thận trọng hơn nhỉ.",
           indent: 30,
         },
         {
@@ -1972,7 +1972,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Một buồng giam phản vật chất vẫn chưa đủ, còn phải bổ sung cả khóa chuyển động, mạch áp chế và tác nhân vô hiệu hóa nữa. Hừ.”",
+          "text": "- Một buồng giam phản vật chất vẫn chưa đủ, còn phải bổ sung cả khóa chuyển động, mạch áp chế và tác nhân vô hiệu hóa nữa. Hừ.",
           indent: 30,
         },
         {
@@ -1981,12 +1981,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Ta đáng sợ đến thế sao?”",
+          "text": "- Ta đáng sợ đến thế sao?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Đối tượng số Một, giữ im lặng.”",
+          "text": "- Đối tượng số Một, giữ im lặng.",
           indent: 30,
         },
         {
@@ -2027,7 +2027,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Hệ thống, tôi còn phải làm gì nữa? Sẽ không có nguy hiểm gì chứ?”",
+          "text": "- Hệ thống, tôi còn phải làm gì nữa? Sẽ không có nguy hiểm gì chứ?",
           indent: 30,
         },
         {
@@ -2040,7 +2040,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Khuyến nghị Quản trị viên Z phớt lờ những lời gây nhiễu của Đối tượng số Một và tiếp tục kiểm tra thiết bị áp chế.”",
+          "text": "- Khuyến nghị Quản trị viên Z phớt lờ những lời gây nhiễu của Đối tượng số Một và tiếp tục kiểm tra thiết bị áp chế.",
           indent: 30,
         },
         {
@@ -2049,7 +2049,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Hãy cho tôi biết chuyện gì đã xảy ra với quản trị viên tiền nhiệm. Tôi có quyền từ chối bất kỳ quy trình nào đe dọa đến sự an toàn của bản thân.”",
+          "text": "- Hãy cho tôi biết chuyện gì đã xảy ra với quản trị viên tiền nhiệm. Tôi có quyền từ chối bất kỳ quy trình nào đe dọa đến sự an toàn của bản thân.",
           indent: 30,
         },
         {
@@ -2058,12 +2058,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“...Quản trị viên Z hiện chưa có quyền truy cập nhật ký công tác của các quản trị viên khác.”",
+          "text": "- ...Quản trị viên Z hiện chưa có quyền truy cập nhật ký công tác của các quản trị viên khác.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Dựa trên phát biểu của bạn, hệ thống đã xác định được mục liên quan đến “các mối đe dọa đối với an toàn cá nhân” trong Sổ tay nghiệp vụ quản trị viên.”",
+          "text": "- Dựa trên phát biểu của bạn, hệ thống đã xác định được mục liên quan đến - các mối đe dọa đối với an toàn cá nhân trong Sổ tay nghiệp vụ quản trị viên.",
           indent: 30,
         },
         {
@@ -2072,12 +2072,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Các thao tác có mức độ rủi ro cao bao gồm tiếp xúc với đối tượng thuộc Sảnh số Hai mà không có biện pháp bảo hộ, rời khỏi Lymbo mà không có người đi cùng…”",
+          "text": "- Các thao tác có mức độ rủi ro cao bao gồm tiếp xúc với đối tượng thuộc Sảnh số Hai mà không có biện pháp bảo hộ, rời khỏi Lymbo mà không có người đi cùng…",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Một mình tiến vào Tầng ngầm số Năm, vân vân.”",
+          "text": "- Một mình tiến vào Tầng ngầm số Năm, vân vân.",
           indent: 30,
         },
         {
@@ -2086,12 +2086,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đối với bạn, tiến vào U Ảnh Thất mà không có biện pháp bảo hộ, mạch áp chế bị hư hỏng, ở một mình với Đối tượng số Một…”",
+          "text": "- Đối với bạn, tiến vào U Ảnh Thất mà không có biện pháp bảo hộ, mạch áp chế bị hư hỏng, ở một mình với Đối tượng số Một…",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Những trường hợp này đều được xếp vào nhóm thao tác có mức độ rủi ro cực cao.”",
+          "text": "- Những trường hợp này đều được xếp vào nhóm thao tác có mức độ rủi ro cực cao.",
           indent: 30,
         },
         {
@@ -2108,22 +2108,22 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Thế thì nói cũng như không. Cả ba việc đó tôi đều sẽ không làm.”",
+          "text": "- Thế thì nói cũng như không. Cả ba việc đó tôi đều sẽ không làm.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Thành thật xin lỗi, nhưng nếu mạch áp chế bị hư hỏng, bạn sẽ phải tiến vào U Ảnh Thất để tiến hành sửa chữa thủ công.”",
+          "text": "- Thành thật xin lỗi, nhưng nếu mạch áp chế bị hư hỏng, bạn sẽ phải tiến vào U Ảnh Thất để tiến hành sửa chữa thủ công.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Trong tình huống đó, bạn có thể sẽ phải thực hiện cả ba việc trên.”",
+          "text": "- Trong tình huống đó, bạn có thể sẽ phải thực hiện cả ba việc trên.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Cái gì?”",
+          "text": "- Cái gì?",
           indent: 30,
         },
         {
@@ -2132,7 +2132,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Nghe có vẻ thành tâm xin lỗi thật đấy.”",
+          "text": "- Nghe có vẻ thành tâm xin lỗi thật đấy.",
           indent: 30,
         },
         {
@@ -2153,12 +2153,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Nếu thực sự nguy hiểm đến thế... Lỡ có chuyện gì, Lymbo nhất định phải tăng lương cho tôi đấy.”",
+          "text": "- Nếu thực sự nguy hiểm đến thế... Lỡ có chuyện gì, Lymbo nhất định phải tăng lương cho tôi đấy.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Yêu cầu của bạn đã được gửi đi và đang chờ phê duyệt. Vui lòng tiếp tục kiểm tra mạch áp chế.”",
+          "text": "- Yêu cầu của bạn đã được gửi đi và đang chờ phê duyệt. Vui lòng tiếp tục kiểm tra mạch áp chế.",
           indent: 30,
         },
         {
@@ -2167,7 +2167,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Trước tiên, hãy xác minh rằng các đầu kết nối của mạch áp chế không bị cản trở.”",
+          "text": "- Trước tiên, hãy xác minh rằng các đầu kết nối của mạch áp chế không bị cản trở.",
           indent: 30,
         },
         {
@@ -2180,17 +2180,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Các kết nối bên trong không bị cản trở. Trạng thái chuyển động ổn định.”",
+          "text": "- Các kết nối bên trong không bị cản trở. Trạng thái chuyển động ổn định.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Bước thứ hai, xác minh rằng quá trình kết nối giữa mạch áp chế và đối tượng không gặp trở ngại.”* Tiếng hệ thống vẫn đều đều.",
+          "text": "*- Bước thứ hai, xác minh rằng quá trình kết nối giữa mạch áp chế và đối tượng không gặp trở ngại.* Tiếng hệ thống vẫn đều đều.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Ý của hệ thống là-”",
+          "text": "- Ý của hệ thống là-",
           indent: 30,
         },
         {
@@ -2239,7 +2239,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Tất cả hệ thống đã sẵn sàng. Có thể tiến hành ghép nối.”",
+          "text": "- Tất cả hệ thống đã sẵn sàng. Có thể tiến hành ghép nối.",
           indent: 30,
         },
         {
@@ -2260,7 +2260,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "*“Các đầu kết nối từ số Một đến số Tám đã được căn chỉnh đúng vị trí. Bắt đầu trình tự ghép nối.”* Giọng tôi vang lên cố giữ bình tĩnh.",
+          "text": "*- Các đầu kết nối từ số Một đến số Tám đã được căn chỉnh đúng vị trí. Bắt đầu trình tự ghép nối.* Giọng tôi vang lên cố giữ bình tĩnh.",
           indent: 30,
         },
         {
@@ -2269,7 +2269,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đã tải quy trình kiểm tra sức chịu đựng... Phát hiện bản nâng cấp. Quá trình đồng bộ hóa đã hoàn tất.”",
+          "text": "- Đã tải quy trình kiểm tra sức chịu đựng... Phát hiện bản nâng cấp. Quá trình đồng bộ hóa đã hoàn tất.",
           indent: 30,
         },
         {
@@ -2278,7 +2278,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Vui lòng xác minh liệu mạch áp chế đã được nâng cấp có thể duy trì trạng thái ổn định khi dao động năng lượng Protocore gia tăng hay không. Bạn có muốn bắt đầu bài kiểm tra sức chịu đựng không?”",
+          "text": "- Vui lòng xác minh liệu mạch áp chế đã được nâng cấp có thể duy trì trạng thái ổn định khi dao động năng lượng Protocore gia tăng hay không. Bạn có muốn bắt đầu bài kiểm tra sức chịu đựng không?",
           indent: 30,
         },
         {
@@ -2311,22 +2311,22 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Vui lòng xác nhận cấp độ kiểm tra.”",
+          "text": "- Vui lòng xác nhận cấp độ kiểm tra.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Cấp độ Hai.”",
+          "text": "- Cấp độ Hai.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Vui lòng xác nhận thời lượng kiểm tra.”",
+          "text": "- Vui lòng xác nhận thời lượng kiểm tra.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Hai mươi giây.”",
+          "text": "- Hai mươi giây.",
           indent: 30,
         },
         {
@@ -2351,7 +2351,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Bài kiểm tra sức chịu đựng đã được khởi động. Bắt đầu chuỗi áp chế số Một.”",
+          "text": "- Bài kiểm tra sức chịu đựng đã được khởi động. Bắt đầu chuỗi áp chế số Một.",
           indent: 30,
         },
         {
@@ -2368,7 +2368,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Hai mươi, mười chín, mười tám-”",
+          "text": "- Hai mươi, mười chín, mười tám-",
           indent: 30,
         },
         {
@@ -2401,7 +2401,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Mười một, mười, chín-”",
+          "text": "- Mười một, mười, chín-",
           indent: 30,
         },
         {
@@ -2442,7 +2442,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Bốn, ba, hai-”",
+          "text": "- Bốn, ba, hai-",
           indent: 30,
         },
         {
@@ -2455,7 +2455,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Bài kiểm tra đã hoàn tất.”",
+          "text": "- Bài kiểm tra đã hoàn tất.",
           indent: 30,
         },
         {
@@ -2484,12 +2484,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "*“...Tôi đã hoàn thành nhiệm vụ của mình chưa?”* Tôi cất tiếng hỏi.",
+          "text": "*- ...Tôi đã hoàn thành nhiệm vụ của mình chưa?* Tôi cất tiếng hỏi.",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "*“Yêu cầu kiểm duyệt bổ sung đã được gửi đến Phó giám ngục.”* Hệ thống Lymbo đáp lời. *“Quản trị viên Z, bạn đã hoàn thành công việc.”*",
+          "text": "*- Yêu cầu kiểm duyệt bổ sung đã được gửi đến Phó giám ngục.* Hệ thống Lymbo đáp lời. *- Quản trị viên Z, bạn đã hoàn thành công việc.*",
           indent: 30,
         },
         {
@@ -2517,7 +2517,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
     {
       "title": "Câu truyện 04: Những Kẻ Gây Rối",
       "logo": "assets/abyssalrecall-04.png",
-      "subtitle": "[Nhờ sự giúp đỡ của Quản trị viên F, tôi đã liên lạc được với Zavra. Ngay khi cô ấy đề xuất “lẻn xuống Tầng ngầm số Năm trong lúc Sảnh số Hai đang hỗn loạn”, một người tên Semyon bất chợt lên tiếng…]",
+      "subtitle": "[Nhờ sự giúp đỡ của Quản trị viên F, tôi đã liên lạc được với Zavra. Ngay khi cô ấy đề xuất - lẻn xuống Tầng ngầm số Năm trong lúc Sảnh số Hai đang hỗn loạn, một người tên Semyon bất chợt lên tiếng…]",
       "blocks": [
         /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
         
@@ -2552,12 +2552,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Tất cả hành lang ở đây đều được thiết kế theo hình vòng tròn sao?”",
+          "text": "- Tất cả hành lang ở đây đều được thiết kế theo hình vòng tròn sao?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Như vậy sẽ thuận tiện hơn cho việc quản lý từng khu vực riêng biệt và cô lập những nguy cơ phát sinh đột ngột.”",
+          "text": "- Như vậy sẽ thuận tiện hơn cho việc quản lý từng khu vực riêng biệt và cô lập những nguy cơ phát sinh đột ngột.",
           indent: 30,
         },
         {
@@ -2566,17 +2566,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Nhà ăn không có khung giờ phục vụ cố định, vì vậy quản trị viên ở các khu vực khác nhau có thể bổ sung năng lượng bất cứ lúc nào.”",
+          "text": "- Nhà ăn không có khung giờ phục vụ cố định, vì vậy quản trị viên ở các khu vực khác nhau có thể bổ sung năng lượng bất cứ lúc nào.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Không giới hạn số bữa ăn mỗi ngày sao?”",
+          "text": "- Không giới hạn số bữa ăn mỗi ngày sao?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Trước đây thì không. Tuy nhiên, từng có một quản trị viên ăn nhiều đến mức rơi vào tình trạng nguy kịch. Bây giờ, mỗi người chỉ được phép dùng tối đa bốn bữa một ngày.”",
+          "text": "- Trước đây thì không. Tuy nhiên, từng có một quản trị viên ăn nhiều đến mức rơi vào tình trạng nguy kịch. Bây giờ, mỗi người chỉ được phép dùng tối đa bốn bữa một ngày.",
           indent: 30,
         },
         {
@@ -2589,7 +2589,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“À, người đó là Quản trị viên F tiền nhiệm. Do tiếp xúc với những đối tượng được lưu giữ trong sảnh mà không có biện pháp bảo hộ nên đã bị xâm nhiễm.”",
+          "text": "- À, người đó là Quản trị viên F tiền nhiệm. Do tiếp xúc với những đối tượng được lưu giữ trong sảnh mà không có biện pháp bảo hộ nên đã bị xâm nhiễm.",
           indent: 30,
         },
         {
@@ -2602,7 +2602,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đừng lo. Những chuyện như thế này chủ yếu chỉ xảy ra ở Sảnh số Hai thôi.”",
+          "text": "- Đừng lo. Những chuyện như thế này chủ yếu chỉ xảy ra ở Sảnh số Hai thôi.",
           indent: 30,
         },
         {
@@ -2611,7 +2611,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Cô vừa mới đến nên có lẽ vẫn chưa biết. Rất nhiều đối tượng ở Sảnh số Hai là những Evolver thuộc hệ Tâm trí. Chỉ cần một chút sơ suất, tâm trí của cô cũng có thể bị xâm phạm.”",
+          "text": "- Cô vừa mới đến nên có lẽ vẫn chưa biết. Rất nhiều đối tượng ở Sảnh số Hai là những Evolver thuộc hệ Tâm trí. Chỉ cần một chút sơ suất, tâm trí của cô cũng có thể bị xâm phạm.",
           indent: 30,
         },
         {
@@ -2628,12 +2628,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên ở Sảnh số Một thường chết rất nhanh gọn, chẳng phải chịu đau đớn gì. Cô may mắn đấy.”",
+          "text": "- Quản trị viên ở Sảnh số Một thường chết rất nhanh gọn, chẳng phải chịu đau đớn gì. Cô may mắn đấy.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Ồ...”",
+          "text": "- Ồ...",
           indent: 30,
         },
         {
@@ -2646,7 +2646,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Mỗi sảnh đều có những đối tượng sở hữu năng lực khác thường. Lymbo sử dụng đủ mọi phương thức để khống chế chúng, nhưng khó tránh khỏi những kẽ hở.”",
+          "text": "- Mỗi sảnh đều có những đối tượng sở hữu năng lực khác thường. Lymbo sử dụng đủ mọi phương thức để khống chế chúng, nhưng khó tránh khỏi những kẽ hở.",
           indent: 30,
         },
         {
@@ -2655,7 +2655,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Quy định khuyến cáo không nên tiến vào các sảnh nằm ngoài khu vực được phân công. Khi đối mặt với một Evolver mà cô không hiểu rõ năng lực, cô sẽ dễ rơi vào thế bị động hơn.”",
+          "text": "- Quy định khuyến cáo không nên tiến vào các sảnh nằm ngoài khu vực được phân công. Khi đối mặt với một Evolver mà cô không hiểu rõ năng lực, cô sẽ dễ rơi vào thế bị động hơn.",
           indent: 30,
         },
         {
@@ -2676,7 +2676,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Người “bạn đồng hành trong bữa ăn” của tôi lặng lẽ ăn hết phần mình, sau đó ngồi chờ tôi ăn xong.",
+          "text": "Người - bạn đồng hành trong bữa ăn của tôi lặng lẽ ăn hết phần mình, sau đó ngồi chờ tôi ăn xong.",
         },
         {
           "type": "narration",
@@ -2684,7 +2684,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Sảnh số Hai nằm gần Sảnh số Một, vì vậy từ nay chúng ta sẽ là cộng sự cố định trong các đợt kiểm tra.”",
+          "text": "- Sảnh số Hai nằm gần Sảnh số Một, vì vậy từ nay chúng ta sẽ là cộng sự cố định trong các đợt kiểm tra.",
           indent: 30,
         },
         {
@@ -2693,17 +2693,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Để đề phòng những tình huống khẩn cấp, tôi sẽ đưa cô đến Sảnh số Hai để tìm hiểu sơ qua.”",
+          "text": "- Để đề phòng những tình huống khẩn cấp, tôi sẽ đưa cô đến Sảnh số Hai để tìm hiểu sơ qua.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Có thể làm vậy sao? Thế tôi có thể đưa cô đến Sảnh số Một không?”",
+          "text": "- Có thể làm vậy sao? Thế tôi có thể đưa cô đến Sảnh số Một không?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Tôi không muốn đến đó.”",
+          "text": "- Tôi không muốn đến đó.",
           indent: 30,
         },
         {
@@ -2724,7 +2724,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Gã này cũng không vào được đây qua các kênh tuyển dụng thông thường. Hắn là gián điệp do một trong những đối tượng cấp 2 của Lymbo cài vào.”",
+          "text": "- Gã này cũng không vào được đây qua các kênh tuyển dụng thông thường. Hắn là gián điệp do một trong những đối tượng cấp 2 của Lymbo cài vào.",
           indent: 30,
         },
         {
@@ -2733,12 +2733,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Những đối tượng ở Sảnh số Hai đều là đối tượng cấp 2 sao?”",
+          "text": "- Những đối tượng ở Sảnh số Hai đều là đối tượng cấp 2 sao?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Đương nhiên. Chúng là những kẻ chuyên gây rối nhất. Ở đây thêm một thời gian, sớm muộn gì cô cũng sẽ nghe đến tên chúng.”",
+          "text": "- Đương nhiên. Chúng là những kẻ chuyên gây rối nhất. Ở đây thêm một thời gian, sớm muộn gì cô cũng sẽ nghe đến tên chúng.",
           indent: 30,
         },
         {
@@ -2747,7 +2747,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Chẳng hạn như Zavra, một Evolver hệ Tâm trí đặc biệt thành thạo việc tạo ra ảo giác.”",
+          "text": "- Chẳng hạn như Zavra, một Evolver hệ Tâm trí đặc biệt thành thạo việc tạo ra ảo giác.",
           indent: 30,
         },
         {
@@ -2801,7 +2801,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Bất kỳ đối tượng nào từng khiến quản trị viên bị xâm nhiễm đều sẽ được chuyển lên khu vực phía trên.”",
+          "text": "- Bất kỳ đối tượng nào từng khiến quản trị viên bị xâm nhiễm đều sẽ được chuyển lên khu vực phía trên.",
           indent: 30,
         },
         {
@@ -2827,12 +2827,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Tôi đã làm việc ở Sảnh số Hai một thời gian dài. Thành tích công tác của tôi khá tốt, vì vậy tôi có được một mức độ tự do nhất định trong phạm vi quyền hạn quản trị.”",
+          "text": "- Tôi đã làm việc ở Sảnh số Hai một thời gian dài. Thành tích công tác của tôi khá tốt, vì vậy tôi có được một mức độ tự do nhất định trong phạm vi quyền hạn quản trị.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Trong thời gian nghỉ, khi tôi không thực hiện nhiệm vụ, Hệ thống Lymbo sẽ không chủ động ghi lại các hành động của tôi.”",
+          "text": "- Trong thời gian nghỉ, khi tôi không thực hiện nhiệm vụ, Hệ thống Lymbo sẽ không chủ động ghi lại các hành động của tôi.",
           indent: 30,
         },
         {
@@ -2841,7 +2841,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Cô là người thay thế Quản trị viên Z, vậy nên cô đến đây vì Zavra. Tôi nói đúng chứ?”",
+          "text": "- Cô là người thay thế Quản trị viên Z, vậy nên cô đến đây vì Zavra. Tôi nói đúng chứ?",
           indent: 30,
         },
         {
@@ -2854,7 +2854,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đại khái là vậy. Tôi chỉ biết nhiệm vụ của mình là đưa Zavra ra ngoài, nhưng họ không nói cho tôi biết phải làm thế nào.”",
+          "text": "- Đại khái là vậy. Tôi chỉ biết nhiệm vụ của mình là đưa Zavra ra ngoài, nhưng họ không nói cho tôi biết phải làm thế nào.",
           indent: 30,
         },
         {
@@ -2863,7 +2863,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Cũng không thể trách họ được. Thông tin tình báo bên trong Lymbo rất hiếm khi lọt được ra ngoài. Một khi đã vào đây, cô chỉ có thể tùy cơ ứng biến.”",
+          "text": "- Cũng không thể trách họ được. Thông tin tình báo bên trong Lymbo rất hiếm khi lọt được ra ngoài. Một khi đã vào đây, cô chỉ có thể tùy cơ ứng biến.",
           indent: 30,
         },
         {
@@ -2872,7 +2872,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Họ không tăng thêm thù lao, nhưng tôi đã nhận phần của mình rồi. Tôi sẽ không nuốt lời.”",
+          "text": "- Họ không tăng thêm thù lao, nhưng tôi đã nhận phần của mình rồi. Tôi sẽ không nuốt lời.",
           indent: 30,
         },
         {
@@ -2885,7 +2885,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đây là thiết bị liên lạc mà tôi đã đưa cho Zavra vài tháng trước, nhân lúc cô ta gây náo loạn. Thiết bị này được bảo mật.”",
+          "text": "- Đây là thiết bị liên lạc mà tôi đã đưa cho Zavra vài tháng trước, nhân lúc cô ta gây náo loạn. Thiết bị này được bảo mật.",
           indent: 30,
         },
         {
@@ -2970,17 +2970,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“...Alo? Có ai nghe thấy không?”",
+          "text": "- ...Alo? Có ai nghe thấy không?",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Zavra, tôi là người thay thế Quản trị viên Z tiền nhiệm.”",
+          "text": "- Zavra, tôi là người thay thế Quản trị viên Z tiền nhiệm.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Tôi cũng đoán vậy. Nghe giọng cô có vẻ điềm tĩnh hơn người trước nhiều. Hy vọng lần này mọi chuyện sẽ thuận lợi hơn.”",
+          "text": "- Tôi cũng đoán vậy. Nghe giọng cô có vẻ điềm tĩnh hơn người trước nhiều. Hy vọng lần này mọi chuyện sẽ thuận lợi hơn.",
           indent: 30,
         },
         {
@@ -2989,12 +2989,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Tôi sẽ không vòng vo nữa mà nói thẳng những việc cô cần làm.”",
+          "text": "- Tôi sẽ không vòng vo nữa mà nói thẳng những việc cô cần làm.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Khi Sảnh số Hai xảy ra náo loạn, hãy lấy thiết bị phát tín hiệu mà tôi gửi chỗ F, trộn nó vào thức ăn thừa của cô rồi gửi trả về nhà ăn.”",
+          "text": "- Khi Sảnh số Hai xảy ra náo loạn, hãy lấy thiết bị phát tín hiệu mà tôi gửi chỗ F, trộn nó vào thức ăn thừa của cô rồi gửi trả về nhà ăn.",
           indent: 30,
         },
         {
@@ -3003,7 +3003,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Sau khi làm xong, hãy đến Tầng ngầm số Năm nhanh nhất có thể và gạt một công tắc màu đỏ vàng.”",
+          "text": "- Sau khi làm xong, hãy đến Tầng ngầm số Năm nhanh nhất có thể và gạt một công tắc màu đỏ vàng.",
           indent: 30,
         },
         {
@@ -3012,7 +3012,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Chỉ vậy thôi. Sau đó, lợi dụng tình hình hỗn loạn, tìm một cửa sổ hướng Bắc rồi nhảy xuống biển. Người của tôi sẽ vớt cô lên.”",
+          "text": "- Chỉ vậy thôi. Sau đó, lợi dụng tình hình hỗn loạn, tìm một cửa sổ hướng Bắc rồi nhảy xuống biển. Người của tôi sẽ vớt cô lên.",
           indent: 30,
         },
         {
@@ -3025,7 +3025,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Nghe có vẻ khá đơn giản. Vậy tại sao Quản trị viên Z tiền nhiệm lại không làm được?”",
+          "text": "- Nghe có vẻ khá đơn giản. Vậy tại sao Quản trị viên Z tiền nhiệm lại không làm được?",
           indent: 30,
         },
         {
@@ -3034,7 +3034,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Hắn quá nhát gan, bị đối tượng ở Sảnh số Một dọa cho khiếp vía. Thế là hắn bỏ chạy, cuối cùng lại trở thành mục tiêu của Phó giám ngục.”",
+          "text": "- Hắn quá nhát gan, bị đối tượng ở Sảnh số Một dọa cho khiếp vía. Thế là hắn bỏ chạy, cuối cùng lại trở thành mục tiêu của Phó giám ngục.",
           indent: 30,
         },
         {
@@ -3043,7 +3043,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đừng làm chuyện ngu ngốc. Nhớ kỹ, phải tránh xa Phó giám ngục. Dù thế nào đi nữa, tuyệt đối đừng thu hút sự chú ý của ông ta.”",
+          "text": "- Đừng làm chuyện ngu ngốc. Nhớ kỹ, phải tránh xa Phó giám ngục. Dù thế nào đi nữa, tuyệt đối đừng thu hút sự chú ý của ông ta.",
           indent: 30,
         },
         {
@@ -3068,12 +3068,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Báo động một chiều được kích hoạt tại Sảnh số Hai. Nguồn phát: Semyon, đối tượng cấp 2.”",
+          "text": "- Báo động một chiều được kích hoạt tại Sảnh số Hai. Nguồn phát: Semyon, đối tượng cấp 2.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Quyền truy cập kênh liên lạc với Semyon đã được cấp.”",
+          "text": "- Quyền truy cập kênh liên lạc với Semyon đã được cấp.",
           indent: 30,
         },
         {
@@ -3082,7 +3082,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Tôi 'nghe' thấy rồi! Con mụ Zavra đó đang âm mưu vượt ngục trong đầu!”",
+          "text": "- Tôi 'nghe' thấy rồi! Con mụ Zavra đó đang âm mưu vượt ngục trong đầu!",
           indent: 30,
         },
         {
@@ -3091,7 +3091,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Chậc, cái tên điên này!”",
+          "text": "- Chậc, cái tên điên này!",
           indent: 30,
         },
         {
@@ -3100,7 +3100,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên F, lập tức kiểm tra thiết bị ngăn chặn Evol hệ Tâm trí trong buồng giam của Semyon.”",
+          "text": "- Quản trị viên F, lập tức kiểm tra thiết bị ngăn chặn Evol hệ Tâm trí trong buồng giam của Semyon.",
           indent: 30,
         },
         {
@@ -3149,7 +3149,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Trước khi Thảm họa Khe nứt Thời Không xảy ra, con người sợ hãi các Evolver nhiều hơn là tôn trọng họ. Thay vì chấp nhận sự tồn tại của những người sở hữu năng lực khác thường, họ mong muốn đặt những người ấy dưới sự “quản lý”.",
+          "text": "Trước khi Thảm họa Khe nứt Thời Không xảy ra, con người sợ hãi các Evolver nhiều hơn là tôn trọng họ. Thay vì chấp nhận sự tồn tại của những người sở hữu năng lực khác thường, họ mong muốn đặt những người ấy dưới sự - quản lý.",
         },
         {
           "type": "narration",
@@ -3165,7 +3165,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Đừng đứng ngây ra đó nữa.”",
+          "text": "- Đừng đứng ngây ra đó nữa.",
           indent: 30,
         },
         {
@@ -3174,12 +3174,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Cứ làm như thể cô đã cộng tác với tôi từ trước đến giờ rồi đi theo tôi.”",
+          "text": "- Cứ làm như thể cô đã cộng tác với tôi từ trước đến giờ rồi đi theo tôi.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Nhưng còn...”",
+          "text": "- Nhưng còn...",
           indent: 30,
         },
         {
@@ -3192,7 +3192,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Hệ thống đang giám sát chúng ta, tín hiệu từ tai nghe có thể bị phát hiện.”",
+          "text": "- Hệ thống đang giám sát chúng ta, tín hiệu từ tai nghe có thể bị phát hiện.",
           indent: 30,
         },
         {
@@ -3201,7 +3201,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Bộ đồ bảo hộ có thể ngăn chặn phần lớn năng lượng Evol, đồng thời che giấu sự hiện diện của chiếc tai nghe. Khi lên đến trên đó, hãy tìm cơ hội nghiền nát nó.”",
+          "text": "- Bộ đồ bảo hộ có thể ngăn chặn phần lớn năng lượng Evol, đồng thời che giấu sự hiện diện của chiếc tai nghe. Khi lên đến trên đó, hãy tìm cơ hội nghiền nát nó.",
           indent: 30,
         },
         {
@@ -3230,7 +3230,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên F, cô đang làm gì vậy?”",
+          "text": "- Quản trị viên F, cô đang làm gì vậy?",
           indent: 30,
         },
         {
@@ -3243,12 +3243,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Để tôi báo cáo tình hình với ông nhé, thưa Phó giám ngục. Kể từ khi ông được điều đến đây để nâng cấp hệ thống, Lymbo cứ liên tục phát sinh hết vấn đề này đến vấn đề khác.”",
+          "text": "- Để tôi báo cáo tình hình với ông nhé, thưa Phó giám ngục. Kể từ khi ông được điều đến đây để nâng cấp hệ thống, Lymbo cứ liên tục phát sinh hết vấn đề này đến vấn đề khác.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Sự xuất hiện của ông đã khiến tôi phải xử lý biết bao công việc không cần thiết.”",
+          "text": "- Sự xuất hiện của ông đã khiến tôi phải xử lý biết bao công việc không cần thiết.",
           indent: 30,
         },
         {
@@ -3257,12 +3257,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Vậy nên, tôi mong ông sớm trở thành một vấn đề mà tôi không còn phải xử lý nữa.”",
+          "text": "- Vậy nên, tôi mong ông sớm trở thành một vấn đề mà tôi không còn phải xử lý nữa.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Hay tốt hơn hết, ông và cái hệ thống thảm hại đầy rẫy lỗ hổng của mình hãy vĩnh viễn biến mất khỏi Lymbo đi. Ông thấy thế nào?”",
+          "text": "- Hay tốt hơn hết, ông và cái hệ thống thảm hại đầy rẫy lỗ hổng của mình hãy vĩnh viễn biến mất khỏi Lymbo đi. Ông thấy thế nào?",
           indent: 30,
         },
         {
@@ -3271,12 +3271,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Cảnh báo! Quản trị viên F chưa tải lên báo cáo đánh giá cá nhân trong ngày hôm nay. Nghi ngờ nguyên nhân là do bị đối tượng cấp 2 xâm nhiễm!”",
+          "text": "- Cảnh báo! Quản trị viên F chưa tải lên báo cáo đánh giá cá nhân trong ngày hôm nay. Nghi ngờ nguyên nhân là do bị đối tượng cấp 2 xâm nhiễm!",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Quản trị viên Sảnh số Ba và Sảnh số Năm, lập tức đóng các van ngăn chặn Evol tại khu vực phụ trách!”",
+          "text": "- Quản trị viên Sảnh số Ba và Sảnh số Năm, lập tức đóng các van ngăn chặn Evol tại khu vực phụ trách!",
           indent: 30,
         },
         {
@@ -3337,20 +3337,1090 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "“Phó giám ngục là...”",
+          "text": "- Phó giám ngục là...",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Một con quái vật...”",
+          "text": "- Một con quái vật...",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "“Một con quái vật có vô số giọng nói bên trong đầu...!”",
+          "text": "- Một con quái vật có vô số giọng nói bên trong đầu...!",
           indent: 30,
         },
 
+
+
+      ],
+    },
+    {
+      "title": "Câu truyện 05: Hành Động Trong Bóng Tối",
+      "logo": "assets/abyssalrecall-04.png",
+      "subtitle": "[Khi Hệ thống Lymbo sụp đổ, Sylus tiết lộ với tôi rằng toàn bộ cơ sở này đang được cải tạo thành một - Mảng Neo Ranh Giới, có khả năng tước bỏ tọa độ hiện thực của một người. Tại nơi sâu thẳm bên dưới trục giếng, tôi mở hệ thống hiệu chỉnh và đưa thiết bị chứa virus của Sylus vào bên trong...]",
+      "blocks": [
+        /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
+        
+        {
+          "type": "banner", 
+          "src": "assets/Intercom_Center_Night_Sun_1.jpg", 
+          "alt": "Hành lang Sảnh 1", 
+          "position": "center",
+          "effect": "alarm"
+        },
+        {
+          "type": "narration",
+          "text": "Ánh đèn xanh lạnh lẽo trải dài trên những hành lang kim loại của pháo đài Lymbo. Hai bên vách tường, những dãy thiết bị điện tử vẫn lặng lẽ vận hành, hoàn toàn tương phản với tình trạng hỗn loạn vừa xảy ra tại Sảnh số Hai.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không biết Quản trị viên F đã làm gì. Chỉ biết rằng sau khi toàn bộ thiết bị ngăn chặn Evol tại Sảnh số Hai ngừng hoạt động, Hệ thống Lymbo cũng theo đó mà sụp đổ.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi tôi chật vật thoát khỏi nơi ấy, Phó giám ngục đã huy động toàn bộ nguồn lực hiện có để trấn áp những Evolver đang mất kiểm soát.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không rõ điều gì đã khiến Quản trị viên F đột nhiên phát điên, nhưng có một điều không thể phủ nhận.",
+        },
+        {
+          "type": "italic",
+          "text": "Đây là một cơ hội hoàn hảo.",
+        },
+        {
+          "type": "narration",
+          "text": "Với thân phận quản trị viên phụ trách Sảnh số Một, tôi thậm chí chẳng cần tìm cho mình một lý do chính đáng. Cúi thấp đầu, tôi vội vã băng qua hành lang, tiến thẳng về phía nơi giam giữ Sylus.",
+        },
+        {
+          "type": "banner", 
+          "src": "assets/lymbo_hall_one.png", 
+          "alt": "Sảnh 1", 
+          "position": "center"
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa dẫn vào Sảnh số Một mở ra. Khối lăng trụ đen tuyền quen thuộc dần hiện lên trước mắt, những đường viền sáng lạnh chạy dọc theo các cạnh kính. Trên mặt sàn kim loại, vạch giới hạn an toàn màu đỏ vẫn còn nguyên vẹn.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hệ thống! Tình trạng hiện tại của U Ảnh Thất thế nào?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không có lời hồi đáp.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngoài tiếng máy móc vận hành trầm thấp, cả căn phòng chìm trong sự tĩnh lặng. Tim tôi chợt nảy lên. Tôi lập tức định truy cập bảng điều khiển của U Ảnh Thất. ",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng đúng lúc ấy, từ một góc phòng, một tiếng bíp rất khẽ của quá trình quét danh tính vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "...!",
+        },
+        {
+          "type": "narration",
+          "text": "Thiết bị giám sát lơ lửng vẫn còn hoạt động.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nín thở trong giây lát.",
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống đã sụp đổ, nhưng điều đó không có nghĩa là mọi con mắt của Lymbo đều đã nhắm lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Hàng loạt suy nghĩ lướt qua trong đầu. Dẫu vậy, tôi vẫn giữ cho đôi tay mình thật ổn định, tiếp tục thực hiện các thao tác kết nối với thiết bị đầu cuối kiểm tra như thể chưa từng nhận ra điều gì bất thường.",
+        },
+        {
+          "type": "narration",
+          "text": "Những bảng dữ liệu hologram màu xanh lam lần lượt hiện lên trước mắt. Các biểu đồ, thông số và mô hình mô phỏng phủ kín khoảng không phía trước U Ảnh Thất.",
+        },
+        {
+          "type": "narration",
+          "text": "Chẳng bao lâu sau, hàng loạt thông báo lỗi màu đỏ và cam liên tiếp xuất hiện trên màn hình.",
+        },
+        {
+          "type": "italic",
+          "text": "Quả nhiên, U Ảnh Thất cũng đã bị ảnh hưởng.",
+        },
+        {
+          "type": "narration",
+          "text": "Dưới sự giám sát của thiết bị lơ lửng, tôi kiên nhẫn thực hiện từng thao tác sửa chữa, tận tụy đến mức chẳng khác nào một quản trị viên đang thực sự lo lắng cho tình trạng vận hành của hệ thống.",
+        },
+        {
+          "type": "narration",
+          "text": "Một lần.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai lần.",
+        },
+        {
+          "type": "narration",
+          "text": "Rồi lại thêm một lần nữa.",
+        },
+        {
+          "type": "narration",
+          "text": "Mọi nỗ lực đều kết thúc bằng những thông báo lỗi.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi quá trình tự động sửa chữa tiếp tục bị gián đoạn, tôi không còn kiềm chế vẻ bực tức trên gương mặt, siết chặt nắm tay rồi giáng mạnh xuống thiết bị đầu cuối.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đúng là đồ phế thải. Chẳng được tích sự gì!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cú đấm mạnh đến mức những vết nứt nhỏ xuất hiện dọc theo đường tiếp giáp giữa màn hình và lớp vỏ bên ngoài.",
+        },
+        {
+          "type": "narration",
+          "text": "Một loạt âm báo lỗi khe khẽ vang lên. Ngay sau đó, cùng với một tiếng vút sắc gọn, lớp màu đen bao phủ cả bốn mặt kính của U Ảnh Thất đồng loạt biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Bóng dáng quen thuộc hiện ra sau lớp kính trong suốt.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đang đứng trước chiếc giường lơ lửng, trên tay cầm hai sợi cáp kết nối.",
+        },
+        {
+          "type": "narration",
+          "text": "Dưới ánh sáng trắng lạnh từ trần phòng, mái tóc bạc của anh ánh lên một sắc xám nhạt. Chiếc sơ mi tối màu với phần tay áo xắn lên để lộ cẳng tay, những dây đai đen ôm lấy vai và lồng ngực. Đôi mắt đỏ hướng thẳng về phía tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh mắt chúng tôi chạm nhau.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn anh. Anh cũng nhìn tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Sự im lặng kéo dài trong vài khoảnh khắc, rồi một tiếng cười khẩy bật ra từ cổ họng anh. Tôi một lần nữa hướng sự chú ý về phía thiết bị đầu cuối.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hệ thống! Hệ thống! Có tình huống khẩn cấp!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn không có lời hồi đáp từ hệ thống. Còn Sylus thì thể hiện sự thích thú trước tình cảnh chật vật mà tôi đang thể hiện.",
+        },
+        {
+          "type": "narration",
+          "text": "Không còn cách nào, tôi tiếp tục ôm lấy thiết bị đầu cuối, loay hoay thực hiện những thao tác vô nghĩa, chỉ khiến các cảnh báo lỗi xuất hiện ngày một nhiều hơn.",
+        },
+        {
+          "type": "narration",
+          "text": "Đứng bên kia lớp kính, Sylus lặng lẽ quan sát màn kịch vụng về ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Khóe môi anh thoáng cong lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh khoanh hai tay trước ngực, dáng vẻ ung dung.",
+        },
+        {
+          "type": "italic",
+          "text": "- Quản trị viên xuất hiện ngoài khung giờ kiểm tra... Vậy mà Hệ thống Lymbo chẳng có chút phản ứng nào.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Bên ngoài náo nhiệt thật đấy. Lần này lại xảy ra chuyện gì rồi?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn anh, cố duy trì vẻ nghiêm nghị của một quản trị viên đang thi hành nhiệm vụ.",
+        },
+        {
+          "type": "narration",
+          "text": "- Phó giám ngục đã huy động toàn bộ lực lượng hiện có để phong tỏa Sảnh số Hai. Mọi chuyện sẽ sớm kết thúc thôi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tiếp tục, cố ý nhấn mạnh từng lời.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chức năng ghi chép của hệ thống có thể tạm thời không khả dụng, nhưng điều đó không có nghĩa là việc giám sát đã ngừng lại.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giữa chúng tôi vẫn còn một lớp kính trong suốt. Và đâu đó trong căn phòng này, thiết bị giám sát vẫn đang hoạt động.",
+        },
+        {
+          "type": "italic",
+          "text": "- Thiết bị giám sát trong này vẫn đang hoạt động. Tôi khuyên anh đừng có hành động vượt quá giới hạn.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sau một tràng lời lẽ mang đầy tính “đe dọa” của tôi, Sylus dường như đã hiểu được tình hình.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh khẽ nhướng mày, thản nhiên vung hai sợi cáp kết nối đã mất phản hồi. Vẻ thích thú vẫn còn vương nơi khóe môi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh trước giờ vẫn luôn rất ngoan ngoãn mà.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Nhưng hiếm khi Lymbo náo nhiệt đến thế. Là khách quý ở đây, sao anh có thể không bày tỏ chút thành ý được chứ?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Từng lời được thốt ra một cách chậm rãi, đầy chủ ý. Bất chợt, những ngón tay bên trong đôi găng đen siết chặt thành nắm đấm. Khóa chuyển động lập tức được kích hoạt. Chỉ trong chớp mắt, những vòng sáng đỏ đã quấn quanh cổ tay anh, khóa chặt chúng tại chỗ.",
+        },
+        {
+          "type": "banner", 
+          "src": "assets/lymbo_hall_one.png", 
+          "alt": "Sảnh 1", 
+          "position": "center",
+          "effect":"alarm"
+        },
+        {
+          "type": "narration",
+          "text": "Sắc đỏ của tín hiệu cảnh báo dần phủ lên không gian vốn lạnh lẽo của buồng giam. Những vòng sáng chớp nháy bất thường, tựa như một mạch điện đang đứng trước nguy cơ quá tải. Sylus khẽ cười khẩy. Anh từ từ gập khuỷu tay.",
+        },
+        {
+          "type": "narration",
+          "text": "Bên dưới lớp tay áo xắn cao, từng thớ cơ trên cánh tay căng lên khi chống lại lực cản cực đại của khóa chuyển động. Động tác ấy chậm chạp và nặng nề, nhưng không hề có dấu hiệu dừng lại. Rồi hai tiếng đứt gãy trầm đục liên tiếp vang lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai sợi cáp kết nối được chế tạo từ một loại vật liệu không xác định đã đứt lìa.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thoáng sững người.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng còi báo động chói tai vang lên từ khắp mọi hướng trong Sảnh số Hai. Gần như cùng lúc, tín hiệu cảnh báo bên trong U Ảnh Thất cũng được kích hoạt. Mạch áp chế đã bị hư hỏng nghiêm trọng.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên màn hình thiết bị đầu cuối, giữa hàng loạt thông báo lỗi, một cửa sổ mới hiện ra đúng như mong đợi.",
+        },
+        {
+          "type": "bold",
+          "text": "[KHỞI ĐỘNG QUY TRÌNH SỬA CHỮA THỦ CÔNG?]",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Đây chính là điều tôi vẫn luôn chờ đợi!",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức nhấn xác nhận. Ba mục thao tác lần lượt xuất hiện trên giao diện điều khiển.",
+        },
+        {
+          "type": "bold",
+          "text": "[QUY TRÌNH SỬA CHỮA THỦ CÔNG]",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Tiến vào U Ảnh Thất, thay thế linh kiện phần cứng của mạch áp chế, gia cố khóa chuyển động…",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhanh chóng đọc qua từng mục.",
+        },
+        {
+          "type": "narration",
+          "text": "Không có bất kỳ tùy chọn nào cho phép vô hiệu hóa thiết bị phản vật chất hay khóa chuyển động. Nói cách khác, ngay cả khi U Ảnh Thất được mở ra, những thiết bị ấy vẫn sẽ tiếp tục hạn chế sức mạnh của Sylus. Việc thoát khỏi buồng giam đối với anh vẫn gần như bất khả thi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhắm mắt, hít một hơi thật sâu để ổn định tinh thần, sau đó đưa tay lựa chọn hai mục đầu tiên.",
+        },
+        {
+          "type": "narration",
+          "text": "Cơ cấu vận hành của buồng giam bắt đầu chuyển động. Tấm kính hình tam giác trước mặt tôi từ từ trượt lên trên. Rào cản duy nhất ngăn cách chúng tôi cuối cùng cũng biến mất, dù chỉ là trong một khoảng thời gian ngắn ngủi.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hơi cúi người về phía tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Khoảng cách đột ngột được thu hẹp. Đôi mắt đỏ thẫm nhìn thẳng vào mắt tôi, vẻ bình thản trên gương mặt anh hoàn toàn đối lập với những tín hiệu cảnh báo đang không ngừng vang lên xung quanh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Thưa cô Quản trị viên, em chắc chắn muốn bắt đầu công việc trong tình trạng này sao?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh trầm thấp, mang theo chút ý vị trêu chọc quen thuộc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ở Lymbo, tiếp xúc với các đối tượng mà không có biện pháp bảo hộ thích hợp thường chẳng có kết cục tốt đẹp đâu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh thản nhiên ném hai sợi cáp kết nối đã đứt sang một bên. Chúng lăn trên mặt sàn kính rồi dừng lại ngay dưới chân tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đứng thẳng người, hơi hất cằm lên. Ánh mắt anh vẫn hướng về phía tôi, không hề che giấu vẻ khiêu khích.",
+        },
+        {
+          "type": "italic",
+          "text": "- Trừ khi em có thể chứng minh rằng mình sở hữu sức mạnh đủ để không cần đến bất kỳ biện pháp bảo hộ nào.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn anh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh cho rằng... tôi không có khả năng đó sao?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thiết bị giám sát vẫn đang lơ lửng giữa không trung. Trước con mắt chưa từng ngừng theo dõi của Lymbo, tôi ngang nhiên lao vào U Ảnh Thất. Đến khi Sylus nâng cánh tay lên đỡ đòn, tôi đã áp sát anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Khóa chuyển động và thiết bị phản vật chất vẫn đang hạn chế khả năng di chuyển của anh. Tôi tận dụng lợi thế ấy, liên tục tấn công, không cho anh cơ hội kéo giãn khoảng cách giữa hai người.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau vài lượt giao đấu, tôi từng bước dồn anh lùi sâu vào bên trong buồng giam.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng còi báo động vẫn không ngừng vang lên, hòa lẫn với những tiếng va chạm trầm đục của nắm đấm giáng xuống da thịt. Những âm thanh chồng chéo lên nhau, biến không gian bên trong U Ảnh Thất thành một mớ hỗn loạn.",
+        },
+        {
+          "type": "narration",
+          "text": "Và đó cũng chính là lớp ngụy trang hoàn hảo cho cuộc trao đổi giữa tôi và Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Mỗi lần áp sát nhau, chúng tôi lại tranh thủ những khoảnh khắc ngắn ngủi để thì thầm vài câu, vừa đủ để đối phương nghe thấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi. Dưới mái tóc bạc hơi rối, đôi mắt đỏ thẫm vẫn ánh lên vẻ thích thú quen thuộc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Mới có hai ngày mà em đã gây ra náo loạn lớn đến thế này rồi. Quả nhiên không ngoài mong đợi của anh. Nào, em đã làm gì bọn họ vậy?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cau mày. Trong tình cảnh này mà anh vẫn còn tâm trí để tò mò về những chuyện đó sao?",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh thực sự định lãng phí thời gian vào mấy câu hỏi không đâu này sao? Vào thẳng vấn đề đi!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Khóe môi Sylus khẽ cong lên. Trái ngược với sự sốt ruột của tôi, anh vẫn giữ vẻ ung dung đến khó hiểu.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nóng vội thật đấy. Bình tĩnh nào, anh đâu có ngồi đây chờ người đến cứu.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Nhưng nếu em đã đến rồi, anh cũng có thể kết thúc màn kịch nhàm chán này sớm hơn vài ngày.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không một lời báo trước, Sylus bất ngờ lao tới. Cánh tay tôi bị anh vặn ngược ra sau. Tầm nhìn chao đảo trong tích tắc, và trước khi kịp lấy lại thăng bằng, cả người tôi đã bị quật xuống mặt sàn kính lạnh lẽo.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus ghìm chặt tôi bên dưới.",
+        },
+        {
+          "type": "narration",
+          "text": "Gương mặt anh đột ngột áp sát. Ở khoảng cách này, tôi có thể nhìn rõ từng sợi tóc bạc rủ xuống trước trán, đường nét sắc lạnh nơi khóe mắt và sắc đỏ sâu thẳm trong đôi đồng tử ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Vẻ trêu chọc ban nãy đã nhường chỗ cho sự nghiêm túc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nghe cho kỹ. Lymbo đang được cải tạo thành một Mảng Neo Ranh Giới.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một khái niệm hoàn toàn xa lạ.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nếu em không hiểu khái niệm đó, cứ hình dung nó như một cánh cửa.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cánh cửa đó dẫn đến đâu?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đến nơi nằm ngoài hiện thực.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bất giác cau mày. Không chỉ bởi ý nghĩa khó tin ẩn chứa trong câu nói ấy, mà còn bởi thời gian dành cho cuộc trao đổi giữa chúng tôi đang từng giây trôi qua.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus tiếp tục giải thích.",
+        },
+        {
+          "type": "italic",
+          "text": "- Mỗi người trên Trái Đất đều có một tọa độ hiện thực.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cơ thể, ý thức, mọi liên kết vật lý giữa em và thế giới này đều được neo giữ tại tọa độ đó.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh ngừng lại trong thoáng chốc rồi nói tiếp.",
+        },
+        {
+          "type": "italic",
+          "text": "- Cánh cửa này trước tiên sẽ khóa mục tiêu, sau đó loại bỏ mục tiêu ấy khỏi hiện thực.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Một khi tọa độ hiện thực của một người bị tách bỏ, mọi mối liên kết giữa người đó và thế giới này cũng sẽ bị cắt đứt.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hồ sơ từng ghi nhận sự tồn tại của họ sẽ trở nên không thể truy vết. Những dấu tích họ để lại, dù nhỏ bé hay sâu đậm đến đâu, cũng sẽ dần mất đi ý nghĩa. Và cuối cùng, ngay cả những người từng quen biết họ cũng sẽ quên rằng họ đã từng tồn tại.",
+        },
+        {
+          "type": "narration",
+          "text": "Không phải cái chết.",
+        },
+        {
+          "type": "narration",
+          "text": "Mà là sự biến mất của chính sự tồn tại.",
+        },
+        {
+          "type": "narration",
+          "text": "Một người từng sống trên thế giới này, từng gặp gỡ những người khác, từng để lại vô số ký ức trong cuộc đời của họ, cuối cùng lại trở thành một người chưa từng hiện hữu.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi kìm nén sự kinh ngạc và cảm giác khó tin đang cuộn trào trong lòng. Lúc này không phải thời điểm để chìm đắm trong những suy nghĩ ấy. Tôi ghé sát vào tai anh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em cần làm gì?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lợi dụng góc khuất được tạo ra bởi cơ thể hai người và chiếc giường lơ lửng, Sylus kín đáo đặt một vật nhỏ vào lòng bàn tay tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cảm nhận được những cạnh sắc của nó áp vào da thịt.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đây là...?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vẻ mặt Sylus vẫn bình thản, giọng nói thấp đến mức gần như tan vào những âm thanh hỗn loạn xung quanh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Lymbo đã đặc biệt chuẩn bị ba hệ thống mới dành riêng cho anh. Anh cũng định đáp lễ bằng ba món quà nhỏ.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đây là những thiết bị vi mô dùng để truyền virus hiệu chỉnh. Một cái dành cho trường năng lượng ở Tầng ngầm số Năm, cái còn lại dành cho bảng điều khiển trung tâm trên tầng Bảy.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Tầng ngầm số Năm. Bảng điều khiển trung tâm trên tầng Bảy.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đang ghi nhớ từng địa điểm, chăm chú lắng nghe từng lời anh nói thì Sylus đột nhiên im bặt. Tôi khẽ cử động cánh tay đang bị anh ghìm giữ.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sao anh lại dừng rồi? Còn cái cuối cùng thì sao?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lực đè lên xương bả vai tôi dần được nới lỏng. Từ phía sau đầu, giọng nói trầm thấp của Sylus khe khẽ vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đến lúc phản công rồi, mèo con.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- ...Chậc!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức nhấc gối, tung một cú đá ngang hướng lên trên. Mượn đà từ cú đá hụt, tôi chống tay xuống mặt sàn kính rồi bật người đứng dậy.",
+        },
+        {
+          "type": "narration",
+          "text": "Cũng vào lúc ấy, tôi chợt nhận ra không gian xung quanh đã trở nên yên tĩnh hơn hẳn.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng còi báo động tại Sảnh số Hai đã im bặt.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đứng trước chiếc giường lơ lửng. Đôi môi anh khẽ mấp máy, nhưng không có bất kỳ âm thanh nào thoát ra.",
+        },
+        {
+          "type": "italic",
+          "text": "Cái cuối cùng cứ để anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Chưa kịp phản ứng, nắm đấm của Sylus đã một lần nữa lao về phía tôi. Một đòn tấn công mà tôi đã quá đỗi quen thuộc.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh đưa bàn tay đeo găng đen lên, bàn tay còn lại giữ lấy cổ tay mình. Vẻ ung dung thường ngày lại hiện hữu trên gương mặt ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "- Khán giả đã vào vị trí rồi. Hay là chúng ta dành tặng họ một màn hạ màn thật hoành tráng nhỉ?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đừng hòng!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cơ thể tôi theo phản xạ uốn thành một đường cong. Toàn bộ sức lực tích tụ được dồn vào một cú đá xoay người.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus bị đánh bật về phía sau. Lực va chạm khiến phần trên của chiếc giường lơ lửng xê dịch khỏi vị trí ban đầu, để lộ một khe hở chỉ rộng chừng nửa ngón tay.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay khi khóa chuyển động khôi phục trạng thái bình thường và được kích hoạt trở lại, Sylus chống một tay lên mép giường.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa những ngón tay được bao bọc bởi lớp găng đen, một bóng đen nhỏ bé, nhẹ bẫng thoáng hiện trong tích tắc.",
+        },
+        {
+          "type": "narration",
+          "text": "Rồi nó biến mất vào bên trong khung giường.",
+        },
+        {
+          "type": "narration",
+          "text": "Mọi chuyện diễn ra nhanh đến mức nếu không chủ tâm quan sát, có lẽ ngay cả tôi cũng sẽ bỏ qua khoảnh khắc ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "Thiết bị thứ ba là dành cho mạch áp chế.",
+        },
+        {
+          "type": "narration",
+          "text": "Ba hệ thống mới mà Lymbo đã chuẩn bị riêng cho Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Và ba món quà anh dành để đáp lễ.",
+        },
+        {
+          "type": "narration",
+          "text": "Phía trên đầu, Hệ thống Lymbo quen thuộc đã khởi động trở lại, bắt đầu đồng bộ dữ liệu với tình trạng hiện tại của Sảnh số Hai.",
+        },
+        {
+          "type": "narration",
+          "text": "Màn kịch của chúng tôi cũng đã đến lúc kết thúc.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chậm rãi thở ra, từng bước lùi khỏi U Ảnh Thất, như thể đang thận trọng rút lui khỏi lãnh địa của một con thú hoang.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở phía cuối buồng giam, Sylus ung dung tựa người vào vách kính, một chân co lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lặng lẽ nhìn anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Chiếc sơ mi xám sẫm, cà vạt đen cùng những dây đai ôm sát lồng ngực vẫn khiến anh trông chẳng khác nào một người đang bình thản nghỉ ngơi, thay vì một đối tượng vừa trải qua cuộc giao đấu trong tình trạng bị áp chế sức mạnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, không phải đòn tấn công nào vừa rồi cũng được nương tay. Tôi tự hỏi liệu khi bị thương trong tình trạng này, cảm giác của anh có khác gì so với bình thường hay không.",
+        },
+        {
+          "type": "narration",
+          "text": "Dù sao đi nữa, chúng tôi cũng đã nắm bắt được cơ hội hiếm hoi này để đạt được những tiến triển thực sự.",
+        },
+        {
+          "type": "narration",
+          "text": "Đó đáng lẽ phải là một chuyện đáng mừng.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng cứ phải giữ khoảng cách như thế này, đứng bên ngoài và nhìn anh bị giam cầm… Thật sự là một cảm giác chẳng dễ chịu chút nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus khẽ nhếch môi, lại là tiếng cười trầm thấp đầy tự tin ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "...Anh ấy đang cười sao?",
+        },
+        {
+          "type": "narration",
+          "text": "Anh cúi đầu, khiến tôi chẳng thể nhìn rõ biểu cảm trên gương mặt ấy. Tôi đưa mắt nhìn xuống bàn tay đang đặt trên đầu gối anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Những ngón tay khẽ cử động vài lần. Sau đó, ngón trỏ hơi nhấc lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Như thể đang nói. *Hẹn gặp em ngày mai.*",
+        },
+        {
+          "type": "narration",
+          "text": "Một tiếng cười bất giác thoát ra khỏi môi tôi. Đến khi nhận ra, tôi đã chẳng còn kịp thu lại nụ cười ấy. Tôi đành tùy cơ ứng biến, điểm thêm vào đó chút vẻ lạnh nhạt giả tạo của một quản trị viên vừa hoàn thành nhiệm vụ.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sáng mai, tôi sẽ đến kiểm tra ngay từ đầu giờ. Hy vọng anh vẫn sẽ ngoan ngoãn như sáng nay.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Tuân lệnh, thưa cô Quản trị viên.",
+          indent: 30,
+        },
+        {
+          "type": "banner", 
+          "src": "assets/Intercom_Center_Night_Sun_1.jpg", 
+          "alt": "Hành lang Sảnh 1", 
+          "position": "center",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ trong vòng hai ngày, mọi dấu vết của trận hỗn loạn dữ dội từng bao trùm Sảnh số Hai đã hoàn toàn biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hành lang dài của Lymbo lại chìm trong sắc xanh lạnh lẽo. Ánh đèn hình chữ nhật nối tiếp nhau trên trần, soi xuống những vách kim loại và các đường dây dẫn nằm sát mặt sàn. Mọi thứ đã trở về với trật tự vốn có, như thể sự cố ngày hôm ấy chưa từng xảy ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Đối với Lymbo, chẳng qua chỉ là mất đi một nhân viên. Còn đối với tôi, đó lại là có thêm một công việc.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhờ chủ động tình nguyện, tôi được phép kiêm nhiệm công việc kiểm tra hằng ngày tại Sảnh số Hai cho đến khi có nhân viên mới tiếp quản.",
+        },
+        {
+          "type": "italic",
+          "text": "- Công tác kiểm tra định kỳ hôm nay đã hoàn tất. Tôi muốn đề nghị tiến hành kiểm tra bổ sung, ưu tiên hai đối tượng cấp 2 là Semyon và Zavra.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói quen thuộc của Hệ thống Lymbo vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Dữ liệu kiểm tra đã được ghi nhận. Yêu cầu kiểm tra bổ sung đã được phê duyệt.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thành thạo mặc bộ đồ bảo hộ chuyên dụng, sau đó bước vào thang máy để di chuyển lên lối đi trên cao.",
+        },
+        {
+          "type": "banner", 
+          "src": "assets/Prison_Day_Sun_1.jpg", 
+          "alt": "Nhà tù", 
+          "position": "center",
+        },
+        {
+          "type": "narration",
+          "text": "Không gian rộng lớn của Sảnh số Hai dần hiện ra trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lối đi bằng thép đan xen giữa các tầng, những cầu thang hẹp nối liền các khu vực kiểm tra. Ánh sáng trắng từ phía trên cao xuyên qua từng lớp kết cấu kim loại, trong khi những đốm đèn đỏ vẫn âm thầm lập lòe bên các buồng giam.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tiến đến buồng giam của Semyon trước, nhanh chóng kiểm tra trạng thái của các hệ thống rồi mở một kênh liên lạc riêng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Semyon?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "...",
+        },
+        {
+          "type": "narration",
+          "text": "Không có lời hồi đáp. Vẫn là sự im lặng thường thấy. Tôi không nán lại lâu mà tiếp tục di chuyển đến mục tiêu thực sự của mình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Zavra?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lần này, đầu bên kia kênh liên lạc nhanh chóng truyền đến một giọng nói.",
+        },
+        {
+          "type": "italic",
+          "text": "- Quản trị viên, tôi nghĩ mình bị bệnh rồi.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cô có triệu chứng gì?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Tôi cứ liên tục gặp ảo giác. Tôi thấy một bát thức ăn thừa dẫn mình chạy bán sống bán chết xuống bên dưới. Thoáng cái đã chạy hết năm tầng lầu. Mệt chết đi được.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Zavra tiếp tục kể về ảo giác kỳ quặc của mình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sau đó, chúng tôi đến trước một cánh cửa. Hóa ra chìa khóa lại là một miếng kẹo cao su mà tôi đã nhai rồi dán lên giày của người phục vụ. Kỳ quái lắm, đúng không?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi vẫn giữ giọng điệu bình thản của một quản trị viên đang thực hiện công việc kiểm tra.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chỉ là ảo giác thôi. Đừng suy diễn quá nhiều.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Chính xác! Tôi bị bệnh rồi! Tôi nghĩ mình cần được ngắm biển, được hóng chút gió biển. Tốt nhất là gió từ phương Bắc thổi tới...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi chắc chắn Zavra đã truyền đạt hết những thông tin cần thiết, tôi nhanh chóng kết thúc buổi kiểm tra bổ sung.",
+        },
+        {
+          "type": "italic",
+          "text": "Giày của người phục vụ sao...",
+        },
+        {
+          "type": "narration",
+          "text": "Trở lại khu vực gần thiết bị đầu cuối dưới lòng đất, tôi bắt đầu cởi bỏ bộ đồ bảo hộ nặng nề. Đồng thời, những ngón tay nhanh chóng lần tìm dọc theo các rãnh trên đế đôi giày công tác.",
+        },
+        {
+          "type": "narration",
+          "text": "Chẳng bao lâu sau, đầu ngón tay tôi chạm phải một vật cứng.",
+        },
+        {
+          "type": "italic",
+          "text": "...Tìm thấy rồi!",
+        },
+        {
+          "type": "narration",
+          "text": "Một tấm thẻ tròn mỏng được giắt khéo léo giữa những rãnh chống trượt trên đế giày. Tôi cẩn thận cạy nó ra rồi giấu vào trong tay áo. ",
+        },
+        {
+          "type": "italic",
+          "text": "Vậy thì hôm nay sẽ đến Tầng ngầm số Năm.",
+        },
+        {
+          "type": "narration",
+          "text": "Đêm xuống.",
+        },
+        {
+          "type": "narration",
+          "text": "Bên trong nhà ăn của Lymbo, ánh sáng trắng từ hệ thống đèn hình vòng cung trên trần hắt xuống mặt sàn xám lạnh. Không gian rộng lớn vẫn mang vẻ trống trải và vô cảm đặc trưng của pháo đài này.",
+        },
+        {
+          "type": "banner", 
+          "src": "assets/Hầm 5.png", 
+          "alt": "Nhà tù", 
+          "position": "top",
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi dùng xong bữa ăn khuya, tôi để lại một ít thức ăn thừa. Ba bữa ăn trong ngày đã đủ khiến tôi no đến mức chẳng thể ăn thêm được bao nhiêu.",
+        },
+        {
+          "type": "narration",
+          "text": "Vật thể hình tròn mà Zavra để lại thực chất được cấu thành từ hai bộ phận hình bán nguyệt. Tôi đã tháo rời chúng từ trước. Một nửa được tôi kín đáo trộn vào phần thức ăn còn sót lại. Thiết bị robot thu gom thức ăn thừa, mang theo cả vật nhỏ được giấu bên trong.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không cần làm gì thêm.",
+        },
+        {
+          "type": "narration",
+          "text": "Kể từ sau khi tôi *“dạy dỗ”* Đối tượng số Một, sự giám sát của Lymbo đối với tôi đã dần được nới lỏng.",
+        },
+        {
+          "type": "narration",
+          "text": "Thậm chí, hệ thống còn trao cho tôi một mức độ tự do nhất định.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong hai ngày qua, tôi đã tận dụng đặc quyền ấy để khám phá mọi ngóc ngách có thể tiếp cận tại Lymbo. Những hành lang, những lối rẽ và vị trí của các khu vực chức năng dần được ghi nhớ trong đầu.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cũng đã nắm rõ đường đi đến Tầng ngầm số Năm.",
+        },
+        {
+          "type": "narration",
+          "text": "Không giống những tầng ngầm khác, lối vào nơi này nằm dưới đáy một trục giếng sâu. Muốn tiếp cận nó, trước tiên phải men theo cầu thang xoắn ốc dẫn xuống bên dưới, nơi một cánh cửa ngăn cách trường năng lượng với phần còn lại của pháo đài.",
+        },
+        {
+          "type": "italic",
+          "text": "Thao tác có độ rủi ro cao đầu tiên là một mình tiến vào Tầng ngầm số Năm.",
+        },
+        {
+          "type": "italic",
+          "text": "Dựa trên những thông tin thu thập được từ các quản trị viên khác và Hệ thống Lymbo, mối nguy hiểm có lẽ bắt nguồn từ cường độ từ trường của trường năng lượng.",
+        },
+        {
+          "type": "narration",
+          "text": "Việc cơ thể con người tiếp xúc trong thời gian dài với từ trường cường độ cao sẽ gây ra những tổn thương nghiêm trọng.",
+        },
+        {
+          "type": "narration",
+          "text": "Chính vì vậy, quy trình vận hành của Lymbo yêu cầu công suất đầu ra của trường năng lượng phải được hạ xuống mức thấp nhất trước khi có người tiến vào. Trong suốt quá trình ấy, một người phải túc trực tại bảng điều khiển, trong khi người còn lại thực hiện nhiệm vụ bên trong.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng lúc này, tôi chỉ có một mình.",
+        },
+        {
+          "type": "italic",
+          "text": "Hạ thấp công suất đầu ra sẽ khiến Hệ thống Lymbo phát hiện... Trước hết cứ xem thiết bị phát tín hiệu của Zavra có phát huy tác dụng hay không. Nếu không, tôi sẽ nghĩ cách khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Zavra đã đặc biệt nhấn mạnh rằng sau khi triển khai thiết bị phát tín hiệu, tôi phải đến Tầng ngầm số Năm càng sớm càng tốt.",
+        },
+        {
+          "type": "narration",
+          "text": "Thức ăn thừa cùng các loại rác thải sinh hoạt khác tại Lymbo đều nhanh chóng được vận chuyển ra bên ngoài pháo đài để xử lý phân hủy sinh học tập trung.",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu thiết bị ấy thực sự có tác dụng, nó sẽ phải phát huy hiệu quả trong vài phút ngắn ngủi trước khi bị ném vào bể phân hủy sinh học.",
+        },
+        {
+          "type": "italic",
+          "text": "Tôi có bảy phút. Nếu không có chuyện gì xảy ra, hôm nay sẽ tạm thời hủy bỏ kế hoạch.",
+        },
+        {
+          "type": "narration",
+          "text": "Bảy phút.",
+        },
+        {
+          "type": "narration",
+          "text": "Vừa đủ để đi bộ từ nhà ăn đến lối vào trục giếng, rồi men theo cầu thang xoắn ốc xuống đến cánh cửa của Tầng ngầm số Năm.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bước đi với nhịp độ thong thả, cố giữ dáng vẻ tự nhiên như mọi lần di chuyển bên trong pháo đài.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh sáng trắng lạnh từ những dải đèn trên cao phản chiếu xuống mặt sàn kim loại. Không gian rộng lớn chìm trong sắc xanh xám, tĩnh lặng đến mức chẳng có dấu hiệu nào báo trước những gì sắp xảy ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đi ngang qua ngã rẽ dẫn đến Sảnh số Hai. Khi biển chỉ dẫn của Sảnh số Một lọt vào tầm mắt, tôi thoáng liếc nhìn rồi tiếp tục tiến về phía trước.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ còn vài mét nữa là đến lối vào trục giếng. Đột nhiên, toàn bộ công trình bắt đầu rung chuyển.",
+        },
+        {
+          "type": "italic",
+          "text": "Động đất sao? Vùng biển này đáng lẽ không nằm trên đường đứt gãy địa chất… Là thiết bị phát tín hiệu của Zavra ư?!",
+        },
+        {
+          "type": "narration",
+          "text": "Những chấn động không có dấu hiệu dừng lại. Không còn lý do gì để duy trì bước chân thong thả nữa, tôi lập tức tăng tốc, lao xuống cầu thang xoắn ốc dẫn sâu vào lòng pháo đài.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi sử dụng quyền hạn của quản trị viên để truy cập bảng điều khiển trường năng lượng, những giao diện hologram màu xanh lam lần lượt hiện lên trước mắt tôi. Các khung dữ liệu lơ lửng giữa không trung, tỏa ra thứ ánh sáng lạnh nhạt trên nền kim loại tối màu. Những thông số kỹ thuật và mô hình mô phỏng được hiển thị trên từng bảng điều khiển.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhanh chóng rà soát các chức năng của hệ thống. Thế nhưng, giữa hàng loạt giao diện quen thuộc, một cái tên xa lạ bất chợt thu hút sự chú ý của tôi.",
+        },
+        {
+          "type": "bold",
+          "text": "[HỆ THỐNG HIỆU CHỈNH ĐIỂM NEO]",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Hệ thống này không tồn tại trên bất kỳ thiết bị đầu cuối điều khiển nào khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Đến lúc này, tôi mới nhận ra rằng kế hoạch của Sylus vốn không yêu cầu tôi phải tiến vào bên trong Tầng ngầm số Năm.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lời anh nói trong U Ảnh Thất chợt hiện lên trong tâm trí.",
+        },
+        {
+          "type": "italic",
+          "text": "- Lymbo đã đặc biệt chuẩn bị ba hệ thống mới dành riêng cho anh...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đây là những thiết bị vi mô dùng để truyền virus hiệu chỉnh...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một đợt chấn động dữ dội bất ngờ truyền đến, khiến cơ thể tôi hơi mất thăng bằng. Những giao diện hologram vẫn lơ lửng trước mắt, ánh sáng xanh phủ lên khoảng không đang không ngừng rung chuyển. Tôi nhanh chóng lấy lại sự tập trung, đưa tay mở Hệ thống Hiệu chỉnh Điểm Neo.",
+        },
+        {
+          "type": "narration",
+          "text": "Phía trên thiết bị đầu cuối, một tấm ốp có kích thước bằng lòng bàn tay từ từ trượt mở, để lộ một bộ phận trông giống như cổng truyền dữ liệu.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lấy ra thiết bị chứa virus mà Sylus đã giao cho mình. Không chần chừ thêm nữa, tôi đưa thiết bị vào bên trong. Ngay khoảnh khắc ấy, tai nghe đột nhiên truyền đến một giọng nói khiến da đầu tôi bất giác tê rần.",
+        },
+        {
+          "type": "narration",
+          "text": "Là Phó giám ngục.",
+        },
+        {
+          "type": "italic",
+          "text": "- Quản trị viên Z, lập tức hỗ trợ hệ thống áp giải Đối tượng số Một đến phòng điều khiển trung tâm tại tầng Bảy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tầng Bảy.",
+        },
+        {
+          "type": "narration",
+          "text": "Nơi đặt hệ thống thứ hai mà Sylus đã nhắc đến.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi giữ giọng nói bình tĩnh nhất có thể.",
+        },
+        {
+          "type": "italic",
+          "text": "- ...Đã rõ.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, lần đầu tiên kể từ khi đặt chân đến Lymbo, thứ truyền qua tai nghe không chỉ là giọng nói lạnh lùng, vô cảm quen thuộc ấy. Phía bên kia kênh liên lạc là một mớ âm thanh hỗn loạn đến mức khó lòng diễn tả.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng nổ.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng sóng biển gầm vang.",
+        },
+        {
+          "type": "narration",
+          "text": "Tất cả đan xen vào nhau, vọng đến bên tai tôi giữa những chấn động vẫn chưa ngừng lại của pháo đài Lymbo.",
+        },
 
 
       ],
