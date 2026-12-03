@@ -4377,7 +4377,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tôi lấy ra thiết bị chứa virus mà Sylus đã giao cho mình. Không chần chừ thêm nữa, tôi đưa thiết bị vào bên trong. Ngay khoảnh khắc ấy, tai nghe đột nhiên truyền đến một giọng nói khiến da đầu tôi bất giác tê rần.",
+          "text": "Tôi lấy ra thiết bị chứa virus mà Sylus đã giao cho mình. Không chần chừ thêm nữa, tôi đưa thiết bị vào bên trong. Ngay khoảnh khắc ấy, tai nghe đột nhiên truyền đến một giọng nói khiến da đầu em bất giác tê rần.",
         },
         {
           "type": "narration",
@@ -4398,7 +4398,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tôi giữ giọng nói bình tĩnh nhất có thể.",
+          "text": "em giữ giọng nói bình tĩnh nhất có thể.",
         },
         {
           "type": "italic",
@@ -4419,7 +4419,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tất cả đan xen vào nhau, vọng đến bên tai tôi giữa những chấn động vẫn chưa ngừng lại của pháo đài Lymbo.",
+          "text": "Tất cả đan xen vào nhau, vọng đến bên tai em giữa những chấn động vẫn chưa ngừng lại của pháo đài Lymbo.",
         },
 
 
