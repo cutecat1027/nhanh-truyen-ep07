@@ -1,17 +1,29 @@
 /* Thông số chỉnh sửa giao diện */
 
+
 :root {
     --width: 760px;
     --gap: 12px;
     --hover-scale: 1.025;
     --title-color: #fff1e6;
-    --paper: #000000;
+
+    /* Tùy chỉnh nền nội dung truyện */
+    --paper-color: #000000;
+    --paper-transparency: 30%;
+
+    --paper: color-mix(
+        in srgb,
+        var(--paper-color),
+        transparent var(--paper-transparency)
+    );
+
     --ink: #fff6e9;
     --wine: #9d342f;
     --chapter-bg: #200000;
     --chapter-logo-size: 60px;
     --reading-size: 16px;
 }
+
 
 * {
     box-sizing: border-box;
