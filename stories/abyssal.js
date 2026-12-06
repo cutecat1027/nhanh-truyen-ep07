@@ -521,7 +521,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*- Sảnh số Một?* Tôi nhìn những dòng thông tin trên màn hình. *- Còn Lymbo là gì?*",
+          "text": "*- khu số Một?* Tôi nhìn những dòng thông tin trên màn hình. *- Còn Lymbo là gì?*",
           indent: 30,
         },
         {
@@ -734,7 +734,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "*- ...Cho nên, Sylus ở Sảnh số Một của Lymbo đang cần một quản trị viên.*",
+          "text": "*- ...Cho nên, Sylus ở Khu số Một của Lymbo đang cần một quản trị viên.*",
           indent: 30,
         },  
       ]
@@ -744,7 +744,7 @@ window.STORIES.push({
     {
       "title": "Câu truyện 02: Ngày Đầu Nhậm Chức",
       "logo": "assets/abyssalrecall-02.png",
-      "subtitle": "[Trong vai trò Quản trị viên Z mới, tôi tìm được Sylus tại Sảnh số Một. Thế nhưng, cuộc hội ngộ ngắn ngủi của chúng tôi lại diễn ra dưới sự giám sát vô cùng nghiêm ngặt từ đầu đến cuối…]",
+      "subtitle": "[Trong vai trò Quản trị viên Z mới, tôi tìm được Sylus tại Khu số Một. Thế nhưng, cuộc hội ngộ ngắn ngủi của chúng tôi lại diễn ra dưới sự giám sát vô cùng nghiêm ngặt từ đầu đến cuối…]",
       "blocks": [
         {"type": "banner", "src": "assets/Sea_Rough_Night_Light_1.jpg", "alt": "Bien_dong_dem", "position": "center"},
         {
@@ -1323,12 +1323,12 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "- Bạn đang tiến vào Sảnh số Một. Cấp độ quyền truy cập của khu vực hiện tại: Cao nhất.",
+          "text": "- Bạn đang tiến vào Khu số Một. Cấp độ quyền truy cập của khu vực hiện tại: Cao nhất.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "Sảnh số Một...",
+          "text": "Khu số Một...",
           indent: 30,
         },
         {
@@ -1374,7 +1374,7 @@ window.STORIES.push({
         {"type": "banner", "src": "assets/lymbo_hall_one.png", "alt": "Sanh-mot-Lymbo", "position": "center"},
         {
           "type": "narration",
-          "text": "Trước mắt tôi là một đại sảnh rộng lớn, chìm trong những gam màu xám lạnh. Ánh sáng từ trần nhà phản chiếu trên mặt sàn, làm nổi bật những đường nét hình học sắc cạnh của công trình.",
+          "text": "Trước mắt tôi là một đại Khu rộng lớn, chìm trong những gam màu xám lạnh. Ánh sáng từ trần nhà phản chiếu trên mặt sàn, làm nổi bật những đường nét hình học sắc cạnh của công trình.",
         },
         {
           "type": "narration",
@@ -1382,7 +1382,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "Ngay giữa đại sảnh sừng sững một khối lăng trụ tam giác khổng lồ, đen tuyền. Bề mặt liền mạch của nó không có cửa, cũng chẳng để lộ bất kỳ đường nối nào.",
+          "text": "Ngay giữa đại Khu sừng sững một khối lăng trụ tam giác khổng lồ, đen tuyền. Bề mặt liền mạch của nó không có cửa, cũng chẳng để lộ bất kỳ đường nối nào.",
         },
         {
           "type": "narration",
@@ -1398,7 +1398,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "- Quản trị viên Z, nhiệm vụ của bạn tại Sảnh số Một đã được xác nhận.",
+          "text": "- Quản trị viên Z, nhiệm vụ của bạn tại Khu số Một đã được xác nhận.",
           indent: 30,
         },
         {
@@ -1503,7 +1503,7 @@ window.STORIES.push({
         },
         {
           "type": "italic",
-          "text": "- Hoàn tất xác nhận ban đầu. Lập tức rời khỏi Sảnh số Một.",
+          "text": "- Hoàn tất xác nhận ban đầu. Lập tức rời khỏi Khu số Một.",
           indent: 30,
         },
         {
@@ -1529,7 +1529,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "Chẳng bao lâu sau, trước mắt tôi lại chỉ còn một khối kiến trúc đen tuyền, im lìm giữa đại sảnh lạnh lẽo.",
+          "text": "Chẳng bao lâu sau, trước mắt tôi lại chỉ còn một khối kiến trúc đen tuyền, im lìm giữa đại Khu lạnh lẽo.",
         },
         {
           "type": "narration",
@@ -1537,7 +1537,6 @@ window.STORIES.push({
         },
       ]
     },
-
 
 
     {
@@ -1553,12 +1552,12 @@ window.STORIES.push({
           "text": `**Sổ tay nghiệp vụ quản trị viên: Công việc thường ngày – Kiểm tra**
 
 1. Công tác kiểm tra hằng ngày bắt đầu vào lúc 9 giờ sáng.
-2. Đối với các khu vực bên ngoài các sảnh, hai quản trị viên phải cùng tiến hành kiểm tra và luân phiên đảm nhiệm vai trò xác minh dữ liệu và giám sát.
-3. Không được tiến vào các sảnh thuộc phạm vi quản lý của mình ngoài giờ làm việc, trừ trường hợp thực sự cần thiết.
-4. Không được tiến vào các sảnh nằm ngoài phạm vi quản lý của mình trong giờ làm việc, trừ trường hợp thực sự cần thiết.
+2. Đối với các khu vực bên ngoài các Khu, hai quản trị viên phải cùng tiến hành kiểm tra và luân phiên đảm nhiệm vai trò xác minh dữ liệu và giám sát.
+3. Không được tiến vào các Khu thuộc phạm vi quản lý của mình ngoài giờ làm việc, trừ trường hợp thực sự cần thiết.
+4. Không được tiến vào các Khu nằm ngoài phạm vi quản lý của mình trong giờ làm việc, trừ trường hợp thực sự cần thiết.
 12. ...
 
-36. Quản trị viên Sảnh số Một không được tiết lộ tình trạng cơ sở vật chất cho những người không có thẩm quyền, chuyển giao hoặc cho mượn quyền truy cập của quản trị viên, hay mang những vật dụng không liên quan đến công việc vào Sảnh số Một. Các đối tượng thuộc những sảnh khác không được phép tiến vào. Nghiêm cấm tiến vào khi không có sự giám sát của Hệ thống Lymbo hoặc Phó giám ngục.
+36. Quản trị viên Khu số Một không được tiết lộ tình trạng cơ sở vật chất cho những người không có thẩm quyền, chuyển giao hoặc cho mượn quyền truy cập của quản trị viên, hay mang những vật dụng không liên quan đến công việc vào Khu số Một. Các đối tượng thuộc những Khu khác không được phép tiến vào. Nghiêm cấm tiến vào khi không có sự giám sát của Hệ thống Lymbo hoặc Phó giám ngục.
 `,
           "height": 220,
           "overlay": 0.45,
@@ -1582,7 +1581,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "Mỗi điều khoản đều được quy định vô cùng chi tiết, nhưng những điều khoản liên quan đến Sảnh số Một lại dài dòng đến mức bất thường. Hơn nữa, tất cả đều được đặt ở cuối sổ tay.",
+          "text": "Mỗi điều khoản đều được quy định vô cùng chi tiết, nhưng những điều khoản liên quan đến Khu số Một lại dài dòng đến mức bất thường. Hơn nữa, tất cả đều được đặt ở cuối sổ tay.",
         },
         {
           "type": "italic",
@@ -1628,7 +1627,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "Thế nhưng, khi chúng tôi đến Sảnh số Một, người đồng nghiệp ấy lại quay đầu rời đi mà không nói một lời, như thể phần công việc nguy hiểm nhất vốn dĩ chỉ thuộc về trách nhiệm của riêng tôi.",
+          "text": "Thế nhưng, khi chúng tôi đến Khu số Một, người đồng nghiệp ấy lại quay đầu rời đi mà không nói một lời, như thể phần công việc nguy hiểm nhất vốn dĩ chỉ thuộc về trách nhiệm của riêng tôi.",
         },
         {
           "type": "narration",
@@ -1644,7 +1643,7 @@ window.STORIES.push({
         },
         {
           "type": "narration",
-          "text": "Trước mắt tôi lại là khối lăng trụ tam giác quen thuộc. Lớp kính đen bao phủ bên ngoài che khuất hoàn toàn không gian bên trong. Ánh sáng từ trần sảnh hắt xuống những đường viền sắc nét của buồng giam, càng làm nổi bật sự tĩnh lặng của nó.",
+          "text": "Trước mắt tôi lại là khối lăng trụ tam giác quen thuộc. Lớp kính đen bao phủ bên ngoài che khuất hoàn toàn không gian bên trong. Ánh sáng từ trần Khu hắt xuống những đường viền sắc nét của buồng giam, càng làm nổi bật sự tĩnh lặng của nó.",
         },
         {
           "type": "hologram",
@@ -1664,7 +1663,8 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
     "buttonX": "75%",
     "buttonY": "55%",
 
-    "options": [
+    "options": 
+    [
         {
             "label": "Xác nhận.",
 
@@ -1710,7 +1710,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Lớp màu đen bao phủ vách kính hình lăng trụ tam giác dần rút đi, tựa như bóng tối đang tan biến dưới ánh sáng. Không gian bên trong U Ảnh Thất từng chút một hiện ra. Ánh đèn trắng từ trần sảnh chiếu xuống chiếc giường lơ lửng giữa buồng giam.",
+          "text": "Lớp màu đen bao phủ vách kính hình lăng trụ tam giác dần rút đi, tựa như bóng tối đang tan biến dưới ánh sáng. Không gian bên trong U Ảnh Thất từng chút một hiện ra. Ánh đèn trắng từ trần Khu chiếu xuống chiếc giường lơ lửng giữa buồng giam.",
         },
         {
           "type": "narration",
@@ -2072,7 +2072,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Các thao tác có mức độ rủi ro cao bao gồm tiếp xúc với đối tượng thuộc Sảnh số Hai mà không có biện pháp bảo hộ, rời khỏi Lymbo mà không có người đi cùng…",
+          "text": "- Các thao tác có mức độ rủi ro cao bao gồm tiếp xúc với đối tượng thuộc Khu số Hai mà không có biện pháp bảo hộ, rời khỏi Lymbo mà không có người đi cùng…",
           indent: 30,
         },
         {
@@ -2295,7 +2295,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Ở đâu đó, phía sau những ống kính giám sát lạnh lẽo kia, có kẻ đang âm thầm quan sát từng hành động của tôi. Chúng đang chờ xem liệu Quản trị viên Z có đủ năng lực để đảm nhiệm công việc tại Sảnh số Một hay không.",
+          "text": "Ở đâu đó, phía sau những ống kính giám sát lạnh lẽo kia, có kẻ đang âm thầm quan sát từng hành động của tôi. Chúng đang chờ xem liệu Quản trị viên Z có đủ năng lực để đảm nhiệm công việc tại Khu số Một hay không.",
         },
         {
           "type": "italic",
@@ -2480,7 +2480,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Trước mắt tôi giờ chỉ còn khối lăng trụ tam giác lạnh lẽo, im lìm dưới ánh đèn trắng từ trần sảnh. Những đường viền sắc nét của nó vẫn sáng lên như trước, tựa như tất cả những gì vừa xảy ra chưa từng tồn tại.",
+          "text": "Trước mắt tôi giờ chỉ còn khối lăng trụ tam giác lạnh lẽo, im lìm dưới ánh đèn trắng từ trần Khu. Những đường viền sắc nét của nó vẫn sáng lên như trước, tựa như tất cả những gì vừa xảy ra chưa từng tồn tại.",
         },
         {
           "type": "narration",
@@ -2517,14 +2517,14 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
     {
       "title": "Câu truyện 04: Những Kẻ Gây Rối",
       "logo": "assets/abyssalrecall-04.png",
-      "subtitle": "[Nhờ sự giúp đỡ của Quản trị viên F, tôi đã liên lạc được với Zavra. Ngay khi cô ấy đề xuất - lẻn xuống Tầng ngầm số Năm trong lúc Sảnh số Hai đang hỗn loạn, một người tên Semyon bất chợt lên tiếng…]",
+      "subtitle": "[Nhờ sự giúp đỡ của Quản trị viên F, tôi đã liên lạc được với Zavra. Ngay khi cô ấy đề xuất - lẻn xuống Tầng ngầm số Năm trong lúc Khu số Hai đang hỗn loạn, một người tên Semyon bất chợt lên tiếng…]",
       "blocks": [
         /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
         
-        {"type": "banner", "src": "assets/21.jpg", "alt": "Sảnh trắng", "position": "center"},
+        {"type": "banner", "src": "assets/21.jpg", "alt": "Khu trắng", "position": "center"},
         {
           "type": "narration",
-          "text": "Rời khỏi Sảnh số Một, tôi bất ngờ nhận được lời mời dùng bữa từ nữ quản trị viên đã dứt khoát bỏ đi vào sáng nay.",
+          "text": "Rời khỏi Khu số Một, tôi bất ngờ nhận được lời mời dùng bữa từ nữ quản trị viên đã dứt khoát bỏ đi vào sáng nay.",
         },
         {
           "type": "narration",
@@ -2540,7 +2540,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Khi tôi đến ngã rẽ dẫn vào nhà ăn, Quản trị viên F đã đứng chờ sẵn. Có vẻ cô ấy vừa trở về từ Sảnh số Hai.",
+          "text": "Khi tôi đến ngã rẽ dẫn vào nhà ăn, Quản trị viên F đã đứng chờ sẵn. Có vẻ cô ấy vừa trở về từ Khu số Hai.",
         },
         {
           "type": "narration",
@@ -2589,7 +2589,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- À, người đó là Quản trị viên F tiền nhiệm. Do tiếp xúc với những đối tượng được lưu giữ trong sảnh mà không có biện pháp bảo hộ nên đã bị xâm nhiễm.",
+          "text": "- À, người đó là Quản trị viên F tiền nhiệm. Do tiếp xúc với những đối tượng được lưu giữ trong Khu mà không có biện pháp bảo hộ nên đã bị xâm nhiễm.",
           indent: 30,
         },
         {
@@ -2602,7 +2602,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Đừng lo. Những chuyện như thế này chủ yếu chỉ xảy ra ở Sảnh số Hai thôi.",
+          "text": "- Đừng lo. Những chuyện như thế này chủ yếu chỉ xảy ra ở Khu số Hai thôi.",
           indent: 30,
         },
         {
@@ -2611,7 +2611,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Cô vừa mới đến nên có lẽ vẫn chưa biết. Rất nhiều đối tượng ở Sảnh số Hai là những Evolver thuộc hệ Tâm trí. Chỉ cần một chút sơ suất, tâm trí của cô cũng có thể bị xâm phạm.",
+          "text": "- Cô vừa mới đến nên có lẽ vẫn chưa biết. Rất nhiều đối tượng ở Khu số Hai là những Evolver thuộc hệ Tâm trí. Chỉ cần một chút sơ suất, tâm trí của cô cũng có thể bị xâm phạm.",
           indent: 30,
         },
         {
@@ -2628,7 +2628,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Quản trị viên ở Sảnh số Một thường chết rất nhanh gọn, chẳng phải chịu đau đớn gì. Cô may mắn đấy.",
+          "text": "- Quản trị viên ở Khu số Một thường chết rất nhanh gọn, chẳng phải chịu đau đớn gì. Cô may mắn đấy.",
           indent: 30,
         },
         {
@@ -2646,7 +2646,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Mỗi sảnh đều có những đối tượng sở hữu năng lực khác thường. Lymbo sử dụng đủ mọi phương thức để khống chế chúng, nhưng khó tránh khỏi những kẽ hở.",
+          "text": "- Mỗi Khu đều có những đối tượng sở hữu năng lực khác thường. Lymbo sử dụng đủ mọi phương thức để khống chế chúng, nhưng khó tránh khỏi những kẽ hở.",
           indent: 30,
         },
         {
@@ -2655,7 +2655,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Quy định khuyến cáo không nên tiến vào các sảnh nằm ngoài khu vực được phân công. Khi đối mặt với một Evolver mà cô không hiểu rõ năng lực, cô sẽ dễ rơi vào thế bị động hơn.",
+          "text": "- Quy định khuyến cáo không nên tiến vào các Khu nằm ngoài khu vực được phân công. Khi đối mặt với một Evolver mà cô không hiểu rõ năng lực, cô sẽ dễ rơi vào thế bị động hơn.",
           indent: 30,
         },
         {
@@ -2684,7 +2684,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Sảnh số Hai nằm gần Sảnh số Một, vì vậy từ nay chúng ta sẽ là cộng sự cố định trong các đợt kiểm tra.",
+          "text": "- Khu số Hai nằm gần Khu số Một, vì vậy từ nay chúng ta sẽ là cộng sự cố định trong các đợt kiểm tra.",
           indent: 30,
         },
         {
@@ -2693,12 +2693,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Để đề phòng những tình huống khẩn cấp, tôi sẽ đưa cô đến Sảnh số Hai để tìm hiểu sơ qua.",
+          "text": "- Để đề phòng những tình huống khẩn cấp, tôi sẽ đưa cô đến Khu số Hai để tìm hiểu sơ qua.",
           indent: 30,
         },
         {
           "type": "italic",
-          "text": "- Có thể làm vậy sao? Thế tôi có thể đưa cô đến Sảnh số Một không?",
+          "text": "- Có thể làm vậy sao? Thế tôi có thể đưa cô đến Khu số Một không?",
           indent: 30,
         },
         {
@@ -2712,7 +2712,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Câu trả lời dứt khoát đến mức chẳng để lại chút dư địa nào cho cuộc trò chuyện. Nhìn vào ánh mắt kiên định không chút dao động của cô ấy, tôi không khỏi tự hỏi liệu người trước mặt mình có phải đã bị các đối tượng ở Sảnh số Hai xâm nhiễm rồi không.",
+          "text": "Câu trả lời dứt khoát đến mức chẳng để lại chút dư địa nào cho cuộc trò chuyện. Nhìn vào ánh mắt kiên định không chút dao động của cô ấy, tôi không khỏi tự hỏi liệu người trước mặt mình có phải đã bị các đối tượng ở Khu số Hai xâm nhiễm rồi không.",
         },
         {
           "type": "narration",
@@ -2733,7 +2733,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Những đối tượng ở Sảnh số Hai đều là đối tượng cấp 2 sao?",
+          "text": "- Những đối tượng ở Khu số Hai đều là đối tượng cấp 2 sao?",
           indent: 30,
         },
         {
@@ -2761,11 +2761,11 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         {"type": "banner", "src": "assets/Prison_Day_Sun_1.jpg", "alt": "Phòng giam lớn", "position": "center"},
         {
           "type": "narration",
-          "text": "Khi bước qua cánh cổng dẫn vào Sảnh số Hai, một không gian hoàn toàn khác biệt so với Sảnh số Một hiện ra trước mắt tôi.",
+          "text": "Khi bước qua cánh cổng dẫn vào Khu số Hai, một không gian hoàn toàn khác biệt so với Khu số Một hiện ra trước mắt tôi.",
         },
         {
           "type": "narration",
-          "text": "Nếu Sảnh số Một là một không gian được thiết kế để giam giữ một đối tượng duy nhất, thì nơi này lại giống như phần thân của một con tàu khổng lồ đã bị khoét rỗng. Những vách kim loại màu xám đậm vươn cao, bao quanh một khoảng không rộng lớn theo chiều thẳng đứng.",
+          "text": "Nếu Khu số Một là một không gian được thiết kế để giam giữ một đối tượng duy nhất, thì nơi này lại giống như phần thân của một con tàu khổng lồ đã bị khoét rỗng. Những vách kim loại màu xám đậm vươn cao, bao quanh một khoảng không rộng lớn theo chiều thẳng đứng.",
         },
         {
           "type": "narration",
@@ -2777,7 +2777,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Đưa mắt quan sát xung quanh, tôi nhanh chóng nhận ra những khoang hình vuông với kích thước khác nhau, nằm rải rác khắp sảnh, chính là các buồng giam riêng biệt dành cho những đối tượng được lưu giữ tại đây.",
+          "text": "Đưa mắt quan sát xung quanh, tôi nhanh chóng nhận ra những khoang hình vuông với kích thước khác nhau, nằm rải rác khắp Khu, chính là các buồng giam riêng biệt dành cho những đối tượng được lưu giữ tại đây.",
         },
         {
           "type": "narration",
@@ -2793,7 +2793,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "Tất cả đối tượng ở Sảnh số Hai đều thuộc cấp 2, nhưng khu vực phía trên nguy hiểm hơn khu vực phía dưới rất nhiều. Nếu không có nhiệm vụ được giao, không ai được phép tiếp cận.",
+          "text": "Tất cả đối tượng ở Khu số Hai đều thuộc cấp 2, nhưng khu vực phía trên nguy hiểm hơn khu vực phía dưới rất nhiều. Nếu không có nhiệm vụ được giao, không ai được phép tiếp cận.",
         },
         {
           "type": "narration",
@@ -2819,7 +2819,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Điều đáng chú ý là kể từ khi bước vào Sảnh số Hai, thái độ của Quản trị viên F đã trở nên thoải mái hơn hẳn. Sự dè dặt ban đầu dường như cũng dần biến mất khi cô ấy trở về khu vực thuộc quyền quản lý của mình.",
+          "text": "Điều đáng chú ý là kể từ khi bước vào Khu số Hai, thái độ của Quản trị viên F đã trở nên thoải mái hơn hẳn. Sự dè dặt ban đầu dường như cũng dần biến mất khi cô ấy trở về khu vực thuộc quyền quản lý của mình.",
         },
         {
           "type": "narration",
@@ -2827,7 +2827,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Tôi đã làm việc ở Sảnh số Hai một thời gian dài. Thành tích công tác của tôi khá tốt, vì vậy tôi có được một mức độ tự do nhất định trong phạm vi quyền hạn quản trị.",
+          "text": "- Tôi đã làm việc ở Khu số Hai một thời gian dài. Thành tích công tác của tôi khá tốt, vì vậy tôi có được một mức độ tự do nhất định trong phạm vi quyền hạn quản trị.",
           indent: 30,
         },
         {
@@ -2837,7 +2837,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Sau khi giải thích về quyền hạn của mình tại Sảnh số Hai, Quản trị viên F bất ngờ đi thẳng vào vấn đề.",
+          "text": "Sau khi giải thích về quyền hạn của mình tại Khu số Hai, Quản trị viên F bất ngờ đi thẳng vào vấn đề.",
         },
         {
           "type": "italic",
@@ -2846,7 +2846,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Hóa ra, từ lời mời dùng bữa cho đến chuyến tham quan Sảnh số Hai này, tất cả đều không đơn thuần xuất phát từ lòng hiếu khách.",
+          "text": "Hóa ra, từ lời mời dùng bữa cho đến chuyến tham quan Khu số Hai này, tất cả đều không đơn thuần xuất phát từ lòng hiếu khách.",
         },
         {
           "type": "narration",
@@ -2877,7 +2877,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Giữa không gian rộng lớn của Sảnh số Hai, những lối đi bằng thép chồng chéo lên nhau, nối liền các tầng giam giữ. Ánh sáng lạnh lẽo phủ lên những bậc cầu thang và lan can kim loại, trong khi những đốm sáng đỏ thấp thoáng phía sau các kết cấu thép.",
+          "text": "Giữa không gian rộng lớn của Khu số Hai, những lối đi bằng thép chồng chéo lên nhau, nối liền các tầng giam giữ. Ánh sáng lạnh lẽo phủ lên những bậc cầu thang và lan can kim loại, trong khi những đốm sáng đỏ thấp thoáng phía sau các kết cấu thép.",
         },
         {
           "type": "narration",
@@ -2930,7 +2930,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "Sảnh số Một chỉ cho phép ra vào khi có nhiệm vụ được giao. Tôi không thể tự do đi lại như Quản trị viên F.",
+          "text": "Khu số Một chỉ cho phép ra vào khi có nhiệm vụ được giao. Tôi không thể tự do đi lại như Quản trị viên F.",
         },
         {
           "type": "italic",
@@ -2994,7 +2994,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Khi Sảnh số Hai xảy ra náo loạn, hãy lấy thiết bị phát tín hiệu mà tôi gửi chỗ F, trộn nó vào thức ăn thừa của cô rồi gửi trả về nhà ăn.",
+          "text": "- Khi Khu số Hai xảy ra náo loạn, hãy lấy thiết bị phát tín hiệu mà tôi gửi chỗ F, trộn nó vào thức ăn thừa của cô rồi gửi trả về nhà ăn.",
           indent: 30,
         },
         {
@@ -3034,7 +3034,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Hắn quá nhát gan, bị đối tượng ở Sảnh số Một dọa cho khiếp vía. Thế là hắn bỏ chạy, cuối cùng lại trở thành mục tiêu của Phó giám ngục.",
+          "text": "- Hắn quá nhát gan, bị đối tượng ở Khu số Một dọa cho khiếp vía. Thế là hắn bỏ chạy, cuối cùng lại trở thành mục tiêu của Phó giám ngục.",
           indent: 30,
         },
         {
@@ -3056,11 +3056,11 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Trong thoáng chốc, một cơn choáng váng bất ngờ ập đến. Những đường nét của Sảnh số Hai trước mắt tôi dường như trở nên thiếu chân thực.",
+          "text": "Trong thoáng chốc, một cơn choáng váng bất ngờ ập đến. Những đường nét của Khu số Hai trước mắt tôi dường như trở nên thiếu chân thực.",
         },
         {
           "type": "narration",
-          "text": "Còn chưa kịp lấy lại tỉnh táo để đề phòng, tiếng còi báo động chói tai đã đột ngột vang lên, phá vỡ sự tĩnh lặng của toàn bộ sảnh.",
+          "text": "Còn chưa kịp lấy lại tỉnh táo để đề phòng, tiếng còi báo động chói tai đã đột ngột vang lên, phá vỡ sự tĩnh lặng của toàn bộ Khu.",
         },
         {
           "type": "narration",
@@ -3068,7 +3068,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Báo động một chiều được kích hoạt tại Sảnh số Hai. Nguồn phát: Semyon, đối tượng cấp 2.",
+          "text": "- Báo động một chiều được kích hoạt tại Khu số Hai. Nguồn phát: Semyon, đối tượng cấp 2.",
           indent: 30,
         },
         {
@@ -3276,12 +3276,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "italic",
-          "text": "- Quản trị viên Sảnh số Ba và Sảnh số Năm, lập tức đóng các van ngăn chặn Evol tại khu vực phụ trách!",
+          "text": "- Quản trị viên Khu số Ba và Khu số Năm, lập tức đóng các van ngăn chặn Evol tại khu vực phụ trách!",
           indent: 30,
         },
         {
           "type": "narration",
-          "text": "Tiếng còi báo động dồn dập vang vọng khắp không gian rộng lớn của Sảnh số Hai.",
+          "text": "Tiếng còi báo động dồn dập vang vọng khắp không gian rộng lớn của Khu số Hai.",
         },
         {
           "type": "narration",
@@ -3301,11 +3301,11 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tất cả thiết bị ngăn chặn Evol trong Sảnh số Hai đã đồng loạt ngừng hoạt động.",
+          "text": "Tất cả thiết bị ngăn chặn Evol trong Khu số Hai đã đồng loạt ngừng hoạt động.",
         },
         {
           "type": "narration",
-          "text": "Những buồng giam vốn được cô lập cẩn mật giờ đây không còn khả năng ngăn chặn năng lượng của các đối tượng bên trong. Vô số luồng Evol đan xen, chồng chéo lên nhau, biến cả sảnh thành một vùng năng lượng hỗn loạn.",
+          "text": "Những buồng giam vốn được cô lập cẩn mật giờ đây không còn khả năng ngăn chặn năng lượng của các đối tượng bên trong. Vô số luồng Evol đan xen, chồng chéo lên nhau, biến cả Khu thành một vùng năng lượng hỗn loạn.",
         },
         {
           "type": "narration",
@@ -3350,14 +3350,13 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "text": "- Một con quái vật có vô số giọng nói bên trong đầu...!",
           indent: 30,
         },
-
-
-
       ],
     },
+
+
     {
       "title": "Câu truyện 05: Hành Động Trong Bóng Tối",
-      "logo": "assets/abyssalrecall-04.png",
+      "logo": "assets/abyssalrecall-05.png",
       "subtitle": "[Khi Hệ thống Lymbo sụp đổ, Sylus tiết lộ với tôi rằng toàn bộ cơ sở này đang được cải tạo thành một - Mảng Neo Ranh Giới, có khả năng tước bỏ tọa độ hiện thực của một người. Tại nơi sâu thẳm bên dưới trục giếng, tôi mở hệ thống hiệu chỉnh và đưa thiết bị chứa virus của Sylus vào bên trong...]",
       "blocks": [
         /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
@@ -3365,17 +3364,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         {
           "type": "banner", 
           "src": "assets/Intercom_Center_Night_Sun_1.jpg", 
-          "alt": "Hành lang Sảnh 1", 
+          "alt": "Hành lang Khu 1", 
           "position": "center",
           "effect": "alarm"
         },
         {
           "type": "narration",
-          "text": "Ánh đèn xanh lạnh lẽo trải dài trên những hành lang kim loại của pháo đài Lymbo. Hai bên vách tường, những dãy thiết bị điện tử vẫn lặng lẽ vận hành, hoàn toàn tương phản với tình trạng hỗn loạn vừa xảy ra tại Sảnh số Hai.",
+          "text": "Ánh đèn xanh lạnh lẽo trải dài trên những hành lang kim loại của pháo đài Lymbo. Hai bên vách tường, những dãy thiết bị điện tử vẫn lặng lẽ vận hành, hoàn toàn tương phản với tình trạng hỗn loạn vừa xảy ra tại Khu số Hai.",
         },
         {
           "type": "narration",
-          "text": "Tôi không biết Quản trị viên F đã làm gì. Chỉ biết rằng sau khi toàn bộ thiết bị ngăn chặn Evol tại Sảnh số Hai ngừng hoạt động, Hệ thống Lymbo cũng theo đó mà sụp đổ.",
+          "text": "Tôi không biết Quản trị viên F đã làm gì. Chỉ biết rằng sau khi toàn bộ thiết bị ngăn chặn Evol tại Khu số Hai ngừng hoạt động, Hệ thống Lymbo cũng theo đó mà sụp đổ.",
         },
         {
           "type": "narration",
@@ -3391,17 +3390,17 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Với thân phận quản trị viên phụ trách Sảnh số Một, tôi thậm chí chẳng cần tìm cho mình một lý do chính đáng. Cúi thấp đầu, tôi vội vã băng qua hành lang, tiến thẳng về phía nơi giam giữ Sylus.",
+          "text": "Với thân phận quản trị viên phụ trách Khu số Một, tôi thậm chí chẳng cần tìm cho mình một lý do chính đáng. Cúi thấp đầu, tôi vội vã băng qua hành lang, tiến thẳng về phía nơi giam giữ Sylus.",
         },
         {
           "type": "banner", 
           "src": "assets/lymbo_hall_one.png", 
-          "alt": "Sảnh 1", 
+          "alt": "Khu 1", 
           "position": "center"
         },
         {
           "type": "narration",
-          "text": "Cánh cửa dẫn vào Sảnh số Một mở ra. Khối lăng trụ đen tuyền quen thuộc dần hiện lên trước mắt, những đường viền sáng lạnh chạy dọc theo các cạnh kính. Trên mặt sàn kim loại, vạch giới hạn an toàn màu đỏ vẫn còn nguyên vẹn.",
+          "text": "Cánh cửa dẫn vào Khu số Một mở ra. Khối lăng trụ đen tuyền quen thuộc dần hiện lên trước mắt, những đường viền sáng lạnh chạy dọc theo các cạnh kính. Trên mặt sàn kim loại, vạch giới hạn an toàn màu đỏ vẫn còn nguyên vẹn.",
         },
         {
           "type": "italic",
@@ -3554,7 +3553,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "- Phó giám ngục đã huy động toàn bộ lực lượng hiện có để phong tỏa Sảnh số Hai. Mọi chuyện sẽ sớm kết thúc thôi.",
+          "text": "- Phó giám ngục đã huy động toàn bộ lực lượng hiện có để phong tỏa Khu số Hai. Mọi chuyện sẽ sớm kết thúc thôi.",
           indent: 30,
         },
         {
@@ -3600,7 +3599,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         {
           "type": "banner", 
           "src": "assets/lymbo_hall_one.png", 
-          "alt": "Sảnh 1", 
+          "alt": "Khu 1", 
           "position": "center",
           "effect":"alarm"
         },
@@ -3622,7 +3621,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tiếng còi báo động chói tai vang lên từ khắp mọi hướng trong Sảnh số Hai. Gần như cùng lúc, tín hiệu cảnh báo bên trong U Ảnh Thất cũng được kích hoạt. Mạch áp chế đã bị hư hỏng nghiêm trọng.",
+          "text": "Tiếng còi báo động chói tai vang lên từ khắp mọi hướng trong Khu số Hai. Gần như cùng lúc, tín hiệu cảnh báo bên trong U Ảnh Thất cũng được kích hoạt. Mạch áp chế đã bị hư hỏng nghiêm trọng.",
         },
         {
           "type": "narration",
@@ -3930,7 +3929,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tiếng còi báo động tại Sảnh số Hai đã im bặt.",
+          "text": "Tiếng còi báo động tại Khu số Hai đã im bặt.",
         },
         {
           "type": "narration",
@@ -3996,7 +3995,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Phía trên đầu, Hệ thống Lymbo quen thuộc đã khởi động trở lại, bắt đầu đồng bộ dữ liệu với tình trạng hiện tại của Sảnh số Hai.",
+          "text": "Phía trên đầu, Hệ thống Lymbo quen thuộc đã khởi động trở lại, bắt đầu đồng bộ dữ liệu với tình trạng hiện tại của Khu số Hai.",
         },
         {
           "type": "narration",
@@ -4071,12 +4070,12 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         {
           "type": "banner", 
           "src": "assets/Intercom_Center_Night_Sun_1.jpg", 
-          "alt": "Hành lang Sảnh 1", 
+          "alt": "Hành lang Khu 1", 
           "position": "center",
         },
         {
           "type": "narration",
-          "text": "Chỉ trong vòng hai ngày, mọi dấu vết của trận hỗn loạn dữ dội từng bao trùm Sảnh số Hai đã hoàn toàn biến mất.",
+          "text": "Chỉ trong vòng hai ngày, mọi dấu vết của trận hỗn loạn dữ dội từng bao trùm Khu số Hai đã hoàn toàn biến mất.",
         },
         {
           "type": "narration",
@@ -4088,7 +4087,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Nhờ chủ động tình nguyện, tôi được phép kiêm nhiệm công việc kiểm tra hằng ngày tại Sảnh số Hai cho đến khi có nhân viên mới tiếp quản.",
+          "text": "Nhờ chủ động tình nguyện, tôi được phép kiêm nhiệm công việc kiểm tra hằng ngày tại Khu số Hai cho đến khi có nhân viên mới tiếp quản.",
         },
         {
           "type": "italic",
@@ -4116,7 +4115,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Không gian rộng lớn của Sảnh số Hai dần hiện ra trước mắt.",
+          "text": "Không gian rộng lớn của Khu số Hai dần hiện ra trước mắt.",
         },
         {
           "type": "narration",
@@ -4318,7 +4317,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tôi đi ngang qua ngã rẽ dẫn đến Sảnh số Hai. Khi biển chỉ dẫn của Sảnh số Một lọt vào tầm mắt, tôi thoáng liếc nhìn rồi tiếp tục tiến về phía trước.",
+          "text": "Tôi đi ngang qua ngã rẽ dẫn đến Khu số Hai. Khi biển chỉ dẫn của Khu số Một lọt vào tầm mắt, tôi thoáng liếc nhìn rồi tiếp tục tiến về phía trước.",
         },
         {
           "type": "narration",
@@ -4377,7 +4376,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Tôi lấy ra thiết bị chứa virus mà Sylus đã giao cho mình. Không chần chừ thêm nữa, tôi đưa thiết bị vào bên trong. Ngay khoảnh khắc ấy, tai nghe đột nhiên truyền đến một giọng nói khiến da đầu em bất giác tê rần.",
+          "text": "Tôi lấy ra thiết bị chứa virus mà Sylus đã giao cho mình. Không chần chừ thêm nữa, tôi đưa thiết bị vào bên trong. Ngay khoảnh khắc ấy, tai nghe đột nhiên truyền đến một giọng nói khiến da đầu tôi bất giác tê rần.",
         },
         {
           "type": "narration",
@@ -4421,7 +4420,965 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "type": "narration",
           "text": "Tất cả đan xen vào nhau, vọng đến bên tai em giữa những chấn động vẫn chưa ngừng lại của pháo đài Lymbo.",
         },
+      ],
+    },
 
+
+    {
+      "title": "Câu truyện 06: Vết Nứt Thực Tại",
+      "logo": "assets/abyssalrecall-06.png",
+      "subtitle": "[Đặc vụ Liên tinh “Myer”, người đang bị thao túng tâm trí, đã kích hoạt Mảng Neo Ranh Giới, nhằm tước bỏ tọa độ hiện thực của Sylus. Tôi sử dụng virus để gây nhiễu các điểm neo, nhưng ngay khi Myer quay sang tấn công tôi, tác động của điểm neo khiến Protocore của Sylus rơi vào trạng thái mất kiểm soát. Trong khoảnh khắc nguy cấp ấy, tôi cộng hưởng với anh, và cả hai cùng lao vào miền bên ngoài hiện thực...]",
+      "blocks": [
+        /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
+        
+        { "type": "banner",
+          "src": "assets/00.mp4",
+          "position": "center",
+          "width": "100%",
+          "height": "250px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa chống nổ từ từ tách sang hai bên, để lộ không gian rộng lớn của tầng điều khiển trung tâm.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay khi tôi áp giải Sylus bước qua ngưỡng cửa, ánh sáng đỏ chói của những tín hiệu cảnh báo lập tức tràn ngập tầm mắt.",
+        },
+        {
+          "type": "banner", 
+          "src": "assets/sublevel05.png", 
+          "alt": "Hành lang Khu 1", 
+          "position": "center",
+          "effect": "alarm",
+        },
+        {
+          "type": "narration",
+          "text": "Khác với những khu vực mà tôi từng đặt chân đến tại Lymbo, nơi này sở hữu một cấu trúc cao và rộng đến choáng ngợp. Những màn hình hologram cong khổng lồ nối tiếp nhau, bao quanh bảng điều khiển đặt trên một bục tròn giữa phòng. Ánh sáng xanh lạnh lẽo từ các giao diện dữ liệu liên tục bị lấn át bởi sắc đỏ của hệ thống cảnh báo.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên màn hình, những cụm thiết bị thuộc hệ thống mảng neo dọc theo vành đai Lymbo đang hứng chịu hàng loạt vụ nổ liên tiếp.",
+        },
+        {
+          "type": "narration",
+          "text": "Từng điểm sáng bùng lên dọc theo rạn đá ngầm. Nhìn từ trên cao, ánh lửa của những vụ nổ nối liền với nhau, vẽ nên một vòng tròn gần như khép kín quanh hòn đảo.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói máy móc của Hệ thống Lymbo vang lên giữa những tín hiệu cảnh báo dồn dập.",
+        },
+        {
+          "type": "italic",
+          "text": "- Cảnh báo! Mảng thiết bị vành đai đang liên tục bị tấn công. Tính toàn vẹn của hệ thống đang suy giảm.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn những điểm sáng lần lượt biến mất trên màn hình.",
+        },
+        {
+          "type": "italic",
+          "text": "Đúng là Luke và Kieran.",
+        },
+        {
+          "type": "narration",
+          "text": "Không biết trong khoảng thời gian này, hai cậu ấy đã thu thập được những thông tin tình báo mới nào. Thế nhưng, chỉ cần nhìn vào phương thức tấn công ấy, tôi cũng đủ nhận ra phong cách hành động quen thuộc của Onychinus.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai cậu ấy đã học được không ít từ sếp của mình.",
+        },
+        {
+          "type": "italic",
+          "text": "Đánh trúng ngay điểm trọng yếu.",
+        },
+        {
+          "type": "narration",
+          "text": "Bên cạnh tôi, Sylus cũng đang quan sát những gì diễn ra trên màn hình. Ánh sáng đỏ lướt qua mái tóc bạc, nhuộm lên gương mặt anh một sắc màu nhàn nhạt.",
+        },
+        {
+          "type": "narration",
+          "text": "Trái ngược với tình trạng hỗn loạn của tầng điều khiển trung tâm, vẻ mặt anh vẫn bình thản.",
+        },
+        {
+          "type": "italic",
+          "text": "- Có vẻ như ngoài kia đang có người nhớ anh rồi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những sợi cáp kết nối phía sau Sylus dần căng lên. Vòng khóa quanh cổ tay anh phát ra một tiếng cạch sắc gọn khi cố định vào vị trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Một giọng nói quen thuộc vang lên từ phía sau những màn hình hologram.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vốn dĩ chúng ta định đợi đến khi mảng neo ổn định, để cuộc tiễn đưa ngươi diễn ra thuận lợi hơn.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Xem ra chút yếu đuối còn sót lại của Myer đã khiến phán đoán của chúng ta trở nên sai lệch.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bất giác sững người.",
+        },
+        {
+          "type": "italic",
+          "text": "...Giọng nói của hắn?!",
+        },
+        {
+          "type": "narration",
+          "text": "Đó vẫn là giọng nói trẻ tuổi của Phó giám ngục mà tôi từng nghe qua tai nghe. Thế nhưng lần này, ẩn bên dưới giọng nói ấy còn có một âm giọng khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Xa lạ.",
+        },
+        {
+          "type": "narration",
+          "text": "Những âm sắc chồng chéo lên nhau, tạo thành một tiếng vọng bất thường, như thể có nhiều kẻ đang cùng cất tiếng từ một cổ họng.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi kinh hãi quay đầu lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Phó giám ngục bước ra từ phía sau màn hình hologram, tiến về phía bảng điều khiển trung tâm. Ánh sáng đỏ của tín hiệu cảnh báo quét qua bảng tên trước ngực hắn.",
+        },
+        {
+          "type": "narration",
+          "text": "Một cái tên hiện rõ trước mắt tôi.",
+        },
+        {
+          "type": "bold",
+          "text": "Myer.",
+        },
+        {
+          "type": "italic",
+          "text": "Myer... Chính là hắn. Vậy tại sao hắn lại nhắc đến bản thân như thể đang nói về một người khác?",
+        },
+        {
+          "type": "narration",
+          "text": "Trong khoảnh khắc ấy, ký ức về lần kiểm tra tại Sảnh số Hai bất chợt hiện lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Từ phía sau những vách kim loại lạnh lẽo của buồng giam, giọng nói run rẩy của Semyon một lần nữa vang vọng trong tâm trí tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Phó giám ngục là... một con quái vật... Một con quái vật có vô số giọng nói bên trong đầu...!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Khi ấy, tôi vẫn chưa thể hiểu được ý nghĩa thực sự đằng sau những lời nói đầy sợ hãi ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus khẽ quay đầu về phía Phó giám ngục. Trong đôi mắt đỏ thẫm của anh chẳng hề có lấy một tia kinh ngạc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Diễn đủ chưa?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh lạnh nhạt nhìn kẻ đứng trước mặt mình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đặc vụ Liên tinh duy nhất từng đặt chân lên Trái Đất, suy cho cùng cũng chỉ là một con rối bị giật dây.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Đặc vụ Liên tinh?",
+        },
+        {
+          "type": "narration",
+          "text": "Cơ thể Phó giám ngục đột nhiên cứng đờ. Ánh mắt hắn mất đi tiêu điểm, như thể trong khoảnh khắc ngắn ngủi ấy, sợi dây vô hình đang điều khiển cơ thể hắn đã bị nới lỏng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Không...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một tiếng phản kháng yếu ớt vừa thoát khỏi môi, cơ mặt hắn đã bất giác co giật.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng sự phản kháng ấy chỉ tồn tại trong thoáng chốc.",
+        },
+        {
+          "type": "narration",
+          "text": "Tia sáng vừa lóe lên trong mắt hắn nhanh chóng biến mất. Một bóng đen lại chìm sâu vào đáy đồng tử, nuốt chửng dấu vết cuối cùng của ý thức vừa cố gắng giành lại quyền kiểm soát.",
+        },
+        {
+          "type": "italic",
+          "text": "- Myer không còn đủ tư cách đưa ra quyết định nữa. Không cần phải tiếp tục chờ đợi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một cảm giác lạnh buốt chạy dọc sống lưng tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "...Ý thức của hắn đã bị thay thế!",
+        },
+        {
+          "type": "narration",
+          "text": "Kẻ đang đứng trước mặt chúng tôi vẫn mang gương mặt của Myer, vẫn sử dụng cơ thể của hắn, nhưng thứ đang cất tiếng từ bên trong cơ thể ấy đã không còn là chính hắn nữa.",
+        },
+        {
+          "type": "narration",
+          "text": "Phó giám ngục đưa tay về phía bảng điều khiển, động tác trở nên khẩn trương hơn trước.",
+        },
+        {
+          "type": "italic",
+          "text": "- Lập tức kích hoạt Mảng Neo Ranh Giới, trích xuất tọa độ hiện thực của Sylus.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Toàn bộ những vách màn hình hologram xung quanh đồng loạt tối sầm.",
+        },
+        { "type": "banner",
+          "src": "assets/01.mp4",
+          "position": "center",
+          "width": "100%",
+          "height": "400px",
+          "fit": "cover",
+          "effect": "alarm",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false
+        },
+        {
+          "type": "narration",
+          "text": "Trong không gian vừa mất đi nguồn sáng, các luồng dữ liệu đang tuôn chảy bất ngờ đảo ngược chiều, hội tụ về cùng một điểm. Phía trên tầng điều khiển trung tâm, hình chiếu của mảng neo hình vành khuyên từ từ triển khai.",
+        },
+        {
+          "type": "narration",
+          "text": "Tại tâm của vành khuyên, một khối hình chữ nhật màu đen dần hiện hữu.",
+        },
+        { "type": "banner",
+          "src": "assets/03.mp4",
+          "position": "center",
+          "width": "100%",
+          "height": "400px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false
+        },
+        {
+          "type": "narration",
+          "text": "Trông nó tựa như một cánh cửa vẫn chưa hoàn toàn mở ra.",
+        },
+        {
+          "type": "italic",
+          "text": "Hóa ra những mảng thiết bị bên ngoài đều được dùng để mở thứ này...",
+        },
+        {
+          "type": "narration",
+          "text": "Những dải sáng xanh thẫm bắt đầu xoay quanh khe nứt, từng lớp cuộn vào nhau, tạo thành một vòng xoáy khổng lồ giữa không trung. Càng tiến gần đến tâm vòng xoáy, ánh sáng càng trở nên mờ nhạt, cho đến khi hoàn toàn biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Bên trong khe nứt không hề có ánh sáng. Chỉ tồn tại một màn đen không thể định hình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Tái phân bổ các mảng thiết bị bị hư hại. Cưỡng chế mở khe hở hiện thực.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Myer ra lệnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Toàn bộ sự chú ý của hắn lúc này đều đổ dồn vào cánh cửa đang dần thành hình phía trên.",
+        },
+        {
+          "type": "narration",
+          "text": "Các mảng thiết bị bên ngoài vẫn tiếp tục lần lượt mất chức năng dưới sự tấn công của Luke và Kieran. Những thông báo lỗi liên tục xuất hiện, chồng chéo lên nhau trên giao diện điều khiển.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đưa mắt nhìn về phía cổng bảo trì.",
+        },
+        {
+          "type": "italic",
+          "text": "Mình chỉ có một cơ hội duy nhất.",
+        },
+        {
+          "type": "narration",
+          "text": "Lợi dụng lúc Myer đang tập trung xử lý dữ liệu cảnh báo, tôi di chuyển sang phía bên kia bảng điều khiển. Dưới danh nghĩa kiểm tra những bất thường của hệ thống, tôi áp chiếc vòng tay của mình vào cổng bảo trì.",
+        },
+        {
+          "type": "narration",
+          "text": "Tấm ốp lặng lẽ trượt mở. Thiết bị vi mô cuối cùng trượt vào bên trong cổng kết nối, nhanh chóng biến mất giữa hệ thống mạch điện.",
+        },
+        {
+          "type": "narration",
+          "text": "Cùng lúc ấy, từ sâu bên trong cánh cửa đen, một giọng nói xa lạ bất chợt vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Mảng Neo Ranh Giới đã được kích hoạt. Ba điểm neo hiện thực bắt đầu tiến trình hiệu chỉnh cuối cùng.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không giống giọng nói của Hệ thống Lymbo, âm thanh ấy mang một sắc thái máy móc và lạnh lẽo đến kỳ lạ, tựa như được truyền đến từ một thế giới khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa đen dần mở rộng về hai phía.",
+        },
+        {
+          "type": "narration",
+          "text": "Những vòng xoáy xanh thẫm bao quanh nó cũng không ngừng chuyển động. Ánh sáng bên trong tầng điều khiển trung tâm bắt đầu xuất hiện những biến đổi tinh vi, khiến cảnh vật trước mắt tôi trở nên khác thường.",
+        },
+        {
+          "type": "italic",
+          "text": "- Tọa độ của điểm neo thứ nhất đã bị dịch chuyển.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Vector năng lượng của điểm neo thứ hai đã bị dịch chuyển.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Dữ liệu phía trên bảng điều khiển bắt đầu mất đồng bộ. Những đường tọa độ vốn chồng khít lên nhau nhanh chóng tách rời, mỗi đường dịch chuyển theo một hướng khác nhau. Các mạch dẫn năng lượng dọc theo mặt sàn cũng rung chuyển theo. Những luồng sáng vốn đang cuồn cuộn đổ về phía cánh cửa đen đột nhiên đảo ngược hướng lưu chuyển.",
+        },
+        {
+          "type": "italic",
+          "text": "Thiết bị có tác dụng rồi!",
+        },
+        {
+          "type": "narration",
+          "text": "Hai thiết bị vi mô được đưa vào hệ thống trước đó đã bắt đầu phát huy hiệu quả.",
+        },
+        {
+          "type": "narration",
+          "text": "Myer lập tức đưa ra mệnh lệnh thúc đẩy.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ghi đè dữ liệu sai lệch! Tiếp tục mở khe hở!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, giọng nói lạnh lẽo từ bên kia cánh cửa vẫn tiếp tục vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Điểm neo thứ ba đã được kết nối.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giữa lúc ấy, Sylus bất chợt lên tiếng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chưa từng có ai cảnh báo ngươi sao? Nếu cứ mải miết truy đuổi...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh chuyển ánh mắt về phía bảng điều khiển. Khóe môi khẽ nhếch lên, để lộ một nụ cười đầy giễu cợt.",
+        },
+        {
+          "type": "italic",
+          "text": "- ...ngươi sẽ bị kéo xuống vực thẳm đấy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ngay khi lời anh vừa dứt, cổng bảo trì mà tôi vừa đưa thiết bị vi mô vào đột nhiên phát sáng.",
+        },
+        {
+          "type": "narration",
+          "text": "Các đường biên của cánh cửa đen lập tức dịch chuyển theo những hướng khác nhau.",
+        },
+        {
+          "type": "italic",
+          "text": "- Phát hiện sai lệch hiệu chỉnh tại điểm neo xác thực quyền hạn.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Ba điểm neo không thể hội tụ. Quá trình ổn định khe hở hiện thực thất bại.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa đen tưởng chừng sắp mở ra bỗng khựng lại giữa không trung.",
+        },
+        {
+          "type": "narration",
+          "text": "Đường viền của nó vặn vẹo như thể đang bị những lực đối nghịch giằng xé. Những vòng sáng bao quanh tâm xoáy liên tục biến dạng, kéo theo từng đợt chấn động lan khắp tầng điều khiển trung tâm.",
+        },
+        {
+          "type": "narration",
+          "text": "Vẻ mặt cứng đờ của Myer dần trở nên méo mó.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus, Lymbo không phải Tartarus. Lần này ngươi không thể thoát được đâu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus khoanh tay trước ngực. Lời đe dọa ấy chẳng đủ khiến anh bận tâm.",
+        },
+        {
+          "type": "italic",
+          "text": "- Tiếc là phải khiến ngươi thất vọng, nhưng Lymbo còn lâu mới sánh được với Tartarus.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh bình thản nhìn Myer.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ở đây, chẳng có ai đủ tư cách để bàn về chuyện đó hơn ta.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Phía sau anh, vòng xoáy xanh thẫm vẫn không ngừng chuyển động.",
+        },
+        { "type": "banner",
+          "src": "assets/03.mp4",
+          "position": "center",
+          "width": "100%",
+          "height": "400px",
+          "fit": "cover",
+          "effect": "alarm",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false
+        },
+        {
+          "type": "italic",
+          "text": "- Tín hiệu giáng nhập ranh giới đã được kết nối... Quá trình giáng nhập vật chất chưa hoàn tất... Độ ổn định của tín hiệu đang suy giảm...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Phó giám ngục nhanh chóng rà soát những dữ liệu sai lệch trên màn hình.",
+        },
+        {
+          "type": "narration",
+          "text": "Rồi ánh mắt hắn lập tức dừng lại tại cổng bảo trì vẫn còn mở.",
+        },
+        {
+          "type": "italic",
+          "text": "- Cả ba điểm neo đồng thời xảy ra sai lệch...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những ngón tay hắn lướt nhanh trên giao diện điều khiển.",
+        },
+        {
+          "type": "narration",
+          "text": "Chiếc vòng tay của tôi đột nhiên rung lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Trước khi tôi kịp phản ứng, thông tin nhận dạng của Quản trị viên Z cùng một loạt dữ liệu dao động đã xuất hiện trên màn hình.",
+        },
+        {
+          "type": "narration",
+          "text": "- Phát hiện tương quan pha ổn định giữa Quản trị viên Z và Đối tượng số Một.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi sững người nhìn những thông số đang hiển thị trước mắt.",
+        },
+        {
+          "type": "italic",
+          "text": "...Dữ liệu này được ghi nhận từ khi nào?",
+        },
+        {
+          "type": "italic",
+          "text": "- Nếu điểm neo mất tác dụng, chúng ta chỉ cần thay thế bằng một hệ quy chiếu khác.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Myer chậm rãi chuyển ánh mắt từ Sylus sang tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong ánh nhìn lạnh lẽo ấy không tồn tại bất kỳ cảm xúc nào. Hắn quan sát tôi như thể đang đánh giá một linh kiện có thể tùy ý tháo lắp và thay thế trong hệ thống khổng lồ này.",
+        },
+        {
+          "type": "italic",
+          "text": "- Liên kết pha giữa ngươi và Sylus đã quá đủ để hiệu chỉnh lại cánh cửa này.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hai lính gác cơ giới đồng thời áp sát từ hai phía. Những vòng khóa màu đen bật ra từ cổ tay chúng.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi giật mình, lập tức lùi về phía sau.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, ngay sau lưng đã vang lên một tiếng động khẽ.",
+        },
+        {
+          "type": "narration",
+          "text": "Một màn chắn trong suốt bất ngờ hiện ra, chặn đứng đường lui của tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đã khởi động quy trình khóa mục tiêu cho điểm neo dự phòng. Mục tiêu được xác định là Quản trị viên Z.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Chiếc vòng tay đột ngột siết chặt.",
+        },
+        {
+          "type": "narration",
+          "text": "Những luồng sáng vốn hướng về phía cánh cửa đen bất ngờ chuyển hướng, men theo các mạch dẫn năng lượng trên mặt sàn rồi đồng loạt hội tụ ngay dưới chân tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đã kết nối hệ quy chiếu hiện thực. Tín hiệu giáng nhập ranh giới đã được khôi phục. Đang tái khởi tạo quá trình ánh xạ thực thể...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một âm thanh ma sát trầm đục đến khó tin bao trùm không gian. Tựa như hai miền không gian cách nhau vô cùng xa xôi đang bị một sức mạnh nào đó cưỡng ép chồng khít lên nhau.",
+        },
+        {
+          "type": "narration",
+          "text": "Những chuỗi ký hiệu không thể lý giải liên tục lóe lên trên các màn hình hologram. Các cột sáng dày đặc từ mọi phương đồng loạt hội tụ về trung tâm.",
+        },
+        {
+          "type": "narration",
+          "text": "Phía trên cao, vòng xoáy quanh cánh cửa đen càng lúc càng trở nên dữ dội.",
+        },
+        {
+          "type": "narration",
+          "text": "Một ý nghĩ đáng sợ chợt hiện lên trong đầu tôi...",
+        },
+        {
+          "type": "italic",
+          "text": "Có thứ gì đó ở bên kia cánh cửa... đang cố tiến vào đây sao?!",
+        },
+        {
+          "type": "narration",
+          "text": "Không để tôi có thêm thời gian suy nghĩ, những lính gác cơ giới bao quanh tầng điều khiển đồng loạt xoay người. Nòng súng của chúng nhất loạt khóa chặt vào tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Những tia sáng lao thẳng tới. Tôi lập tức lăn người sang một bên để né tránh, đồng thời giương súng bắn vào thiết bị neo gần chân mình.",
+        },
+        {
+          "type": "banner",
+          "src": "assets/03.mp4",
+          "position": "center",
+          "effect": "explosion",
+          "autoplay": true,
+          "loop": true,
+          "muted": true
+        },
+        {
+          "type": "narration",
+          "text": "Một tiếng nổ vang lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh lửa đỏ cam bùng phát, che khuất tầm nhìn trong chốc lát. Thế nhưng, ngay phía sau màn tia lửa ấy, ngày càng nhiều lính gác cơ giới đang tiến đến bao vây.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói trầm thấp của Sylus vang lên giữa những âm thanh hỗn loạn.",
+        },
+        {
+          "type": "italic",
+          "text": "- Muốn bắt giữ ta, vậy mà vẫn phải nhờ đến cô ấy dẫn đường.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Myer không hề dao động.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chỉ cần đạt được kết quả mong muốn, sử dụng hệ quy chiếu nào cũng không quan trọng.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn hắn.",
+        },
+        {
+          "type": "narration",
+          "text": "Dưới ánh sáng đỏ của những tín hiệu cảnh báo, vẻ giễu cợt trên gương mặt anh dần nhường chỗ cho sự lạnh lùng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy thì để xem trong số các ngươi, liệu có kẻ nào sống được đến lúc chứng kiến kết cục hay không.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Hai sợi cáp kết nối phía sau Sylus đột nhiên tóe ra những tia lửa chói mắt. Tôi lập tức nhận ra vị trí phát ra chúng. Chính là hai cổng kết nối mà tôi đã âm thầm can thiệp trong quá trình lắp đặt lại thiết bị tại Sảnh số Một.",
+        },
+        {
+          "type": "italic",
+          "text": "Có tác dụng rồi!",
+        },
+        {
+          "type": "narration",
+          "text": "Hiệu lực áp chế nhanh chóng suy yếu. Sylus đưa tay ra sau lưng, nắm lấy những sợi cáp còn lại rồi giật phăng chúng khỏi cơ thể chỉ trong một động tác dứt khoát.",
+        },
+        {
+          "type": "narration",
+          "text": "Máu lập tức thấm qua lớp áo sơ mi xám. Chỉ trong vài giây, phần vải phủ trên vai và lưng anh đã nhuộm thành một màu đỏ sẫm. Cùng lúc đó, một luồng sương đen đỏ dữ dội bùng phát.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lính gác cơ giới đang lao về phía anh lập tức bị hất tung. Từng khối kim loại nặng nề lần lượt đâm sầm vào bảng điều khiển, kéo theo những tiếng va chạm chát chúa.",
+        },
+        {
+          "type": "narration",
+          "text": "Mượn phản lực từ vụ nổ, Sylus bật người lên cao.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh lao qua những dải sáng đứt gãy của mảng neo, tung mình về phía cánh cửa đen đang lơ lửng phía trên tầng điều khiển trung tâm.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Bàn tay anh áp lên vành sáng đang rung chuyển dọc theo đường biên của cánh cửa.",
+        },
+        {
+          "type": "narration",
+          "text": "Gần như ngay lập tức, thiết bị áp chế trên mắt phải phát ra ánh sáng chói lòa do quá tải.",
+        },
+        {
+          "type": "italic",
+          "text": "- Phát hiện dao động năng lượng cực lớn. Mục tiêu ban đầu đã tái kết nối.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cảnh báo! Phát hiện xung đột giữa hai hệ quy chiếu hiện thực.",
+          indent: 30, 
+        },
+        {
+          "type": "narration",
+          "text": "Luồng sương đen đỏ không ngừng tuôn ra từ bàn tay Sylus, cuồn cuộn trào ngược theo những dải sáng của mảng neo. Những vòng sáng xanh thẫm bắt đầu rung chuyển mất kiểm soát.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai nguồn năng lượng đối nghịch giằng co ngay trên đường biên của cánh cửa, khiến hình dạng của vòng xoáy liên tục biến đổi.",
+        },
+        {
+          "type": "narration",
+          "text": "Myer lập tức ra lệnh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Trích xuất Quản trị viên Z, giữ lại tọa độ của Sylus!",
+          indent: 30, 
+        },
+        {
+          "type": "narration",
+          "text": "*- Hướng đường hầm không ổn định... Nguy cơ xé rách tọa độ không gian đang gia tăng…* - Giọng máy móc vẫn đều đều vang lên.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Toàn bộ tầng điều khiển trung tâm bắt đầu rung chuyển dữ dội. Những vách cong xung quanh vặn vẹo, biến dạng vào bên trong. Các luồng dữ liệu vốn đang lưu chuyển trên màn hình đột ngột cuồn cuộn chảy ngược lên phía trên.",
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa đen bất ngờ mở rộng. Vòng xoáy chiếm lấy một phần ngày càng lớn trong tầm mắt tôi. Những dải sáng xanh thẫm xoay tròn quanh một khoảng không đen đặc, nơi mà ngay cả ánh sáng cũng dường như không thể thoát ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Và rồi, sâu bên kia cánh cửa, một bóng đen khổng lồ, mơ hồ dần hiện hữu.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngước nhìn nó.",
+        },
+        {
+          "type": "italic",
+          "text": "- Những thứ đó... là gì vậy?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Không có câu trả lời. Hơi thở của Sylus bắt đầu trở nên nặng nhọc và đứt quãng. Luồng sương đen đỏ quanh anh ngày càng dữ dội. Nó không còn đơn thuần chuyển động theo sự điều khiển của anh nữa, mà cuộn xoáy mất kiểm soát, như thể đang khao khát nuốt chửng từng chút năng lượng trong phạm vi có thể chạm tới.",
+        },
+        {
+          "type": "italic",
+          "text": "Protocore của Sylus... Chắc chắn sự kích thích từ mảng neo đã khiến nó rơi vào trạng thái quá tải!",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không thể tiếp tục đứng nhìn, giương súng về phía một điểm phát màn chắn vẫn còn hoạt động bên cạnh mình, tôi bóp cò. Màn chắn trong suốt nứt toác dưới tác động của phát đạn. Ngay khi một khe hở xuất hiện, tôi lập tức lao qua.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus, cộng hưởng với em đi!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Bóng lưng anh hiện ra trước mắt tôi. Bên dưới những sợi đai đen vắt ngang vai, lớp áo sơ mi đã loang lổ những vệt máu. Phía trước anh là cánh cửa đen đang không ngừng xoay chuyển, còn xung quanh là những luồng năng lượng dữ dội đến mức không thể tiếp cận.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đừng lại gần.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh trầm xuống. Nhưng tôi không dừng bước.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi vươn tay, nắm lấy bàn tay anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay khi hai bàn tay chạm vào nhau, luồng cộng hưởng quen thuộc lập tức dâng trào, bùng phát giữa chúng tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong khoảnh khắc ấy, màn sương đen đỏ đang cuộn xoáy bỗng chững lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, sự yên lặng ngắn ngủi ấy nhanh chóng bị phá vỡ.",
+        },
+        {
+          "type": "italic",
+          "text": "- Phát hiện dao động cực lớn. Bắt đầu mở rộng phạm vi khóa mục tiêu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những dải sáng đang trói buộc Sylus đột nhiên uốn lượn về phía chân tôi. Mọi chuyện xảy ra quá nhanh. Mặt đất dưới chân bỗng biến mất. Một lực vô hình hất tung cơ thể tôi về phía cánh cửa đen trên cao.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thậm chí không kịp thốt lên thành tiếng. Bóng tối kéo tôi ngày càng sâu vào bên trong.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong tầm mắt đang dần bị nuốt chửng bởi những vòng xoáy xanh thẫm, bóng lưng Sylus mỗi lúc một xa.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố vươn tay về phía anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ một chút nữa thôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, đầu ngón tay tôi vẫn cách anh một khoảng ngắn ngủi.",
+        },
+        {
+          "type": "narration",
+          "text": "Và ngay lúc ấy, bàn tay đang giữ lấy đường biên của cánh cửa của Sylus buông ra không một chút do dự.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lính gác cơ giới lập tức phản kích.",
+        },
+        {
+          "type": "narration",
+          "text": "Vô số xiềng xích năng lượng xuyên thẳng qua lưng anh.",
+        },
+        {
+          "type": "italic",
+          "text": "- …",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng gầm gừ đau đớn bật ra vô thức. Cơ thể Sylus vẫn còn nằm giữa những luồng năng lượng đang giằng xé.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh gắng gượng xoay người lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa vòng xoáy hỗn loạn, đôi mắt đỏ thẫm ấy tìm thấy tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Rồi anh mỉm cười.",
+        },
+        {
+          "type": "italic",
+          "text": "- Bám chắc nhé.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Luồng sương đen đỏ bùng lên, xé toạc một nửa tầng điều khiển trung tâm. Nó lao xuyên qua khoảng không đang biến dạng, vươn về phía tôi, quấn chặt lấy cổ tay tôi rồi kéo tôi trở về bên cạnh anh. Khoảng cách giữa hai chúng tôi nhanh chóng thu hẹp.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Gương mặt anh hiện ra ngay trước mắt tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh không có ý định nói lời từ biệt với em ở nơi này.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus che chắn cho tôi bên cạnh mình. Rồi anh đưa tay lên mắt phải, giật phăng thiết bị áp chế.",
+        },
+        {
+          "type": "narration",
+          "text": "Những đầu nối thần kinh dày đặc của thiết bị bị cưỡng ép kéo bật khỏi vùng da quanh mắt. Máu từ khóe mắt anh chảy xuống, để lại một vệt đỏ trên gương mặt tái nhợt.",
+        },
+        {
+          "type": "narration",
+          "text": "Aether Core hoàn toàn lộ ra. Bên dưới vệt máu, sắc đỏ rực cháy trong mắt phải của anh trở nên rõ ràng hơn bao giờ hết.",
+        },
+        {
+          "type": "narration",
+          "text": "Sâu trong ánh đỏ ấy, một thứ gì đó còn tăm tối hơn đang cuộn trào, không ngừng quằn quại.",
+        },
+        {
+          "type": "narration",
+          "text": "Nó khao khát nuốt chửng mọi nguồn năng lượng, khao khát phá vỡ tất cả những xiềng xích đang trói buộc mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dải sáng bao quanh cánh cửa bắt đầu biến dạng dữ dội.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói máy móc từ bên kia khe nứt liên tục vang lên, từng thông báo lỗi chồng chéo lên nhau.",
+        },
+        {
+          "type": "italic",
+          "text": "- Cảnh báo! Xung đột tọa độ! Xung đột phương hướng! Xung đột quyền hạn...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Tọa độ không gian đang bị xé rách…",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói đột ngột bị cắt ngang. Cánh cửa đen mở rộng một cách dữ dội. Ánh sáng, âm thanh, dữ liệu, tiếng còi cảnh báo - tất cả bị kéo giãn, hòa thành một tiếng rít chói tai.",
+        },
+        {
+          "type": "narration",
+          "text": "Những đường nét của tầng điều khiển trung tâm dần mất đi hình dạng vốn có. Không gian trước mắt tôi như một bức tranh đang bị kéo căng đến giới hạn, rồi từng chút một vỡ vụn.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi siết chặt bàn tay anh hơn nữa.",
+        },
+        {
+          "type": "narration",
+          "text": "Những ngón tay Sylus cũng khép lại, nắm chặt lấy tay tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đừng buông tay.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thế giới phía trên vỡ toạc. Trời và đất nhòa vào nhau. Mọi phương hướng đều đảo lộn trên chính trục của chúng.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dải sáng xanh thẫm kéo dài thành vô số vệt sáng giữa màn đen. Cảm giác về phương hướng, khoảng cách và cả không gian xung quanh dần biến mất.",
+        },
+        {
+          "type": "banner",
+          "src": "assets/04.mp4",
+          "position": "center",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus và tôi cùng lao vào màn đêm vô tận.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng còi cảnh báo từ tầng điều khiển trung tâm bị khe nứt nuốt chửng.",
+        },
+        {
+          "type": "narration",
+          "text": "Lymbo vẫn đang rung chuyển giữa hiện thực.",
+        },
+        {
+          "type": "bold",
+          "text": "Nhưng chúng tôi đã rơi đến một nơi nằm ngoài hiện thực ấy.",
+        },
 
       ],
     },

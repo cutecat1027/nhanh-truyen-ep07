@@ -5,11 +5,11 @@
     --gap: 12px;
     --hover-scale: 1.025;
     --title-color: #fff1e6;
-    --paper: transparent;
+    --paper: #000000;
     --ink: #fff6e9;
     --wine: #9d342f;
     --chapter-bg: #200000;
-    --chapter-logo-size: 40px;
+    --chapter-logo-size: 60px;
     --reading-size: 16px;
 }
 
@@ -111,7 +111,7 @@ summary:focus-visible, button:focus-visible {
     gap: 12px;
     background: linear-gradient(110deg,var(--chapter-bg),#000000);
     color: #f5f0e9;
-    border: 1px solid #91a9be;
+    border: 1px solid #490505;
     border-radius: 5px;
     padding: 10px 14px;
 }
@@ -1034,10 +1034,10 @@ details[open]>.chapters,details[open]>.reader {
 
 :root {
 
-    --alarm-color: #b90000;
+    --alarm-color: #770000;
     --alarm-duration: 3s;
-    --alarm-intensity: 0.45;
-    --alarm-glow: 15px;
+    --alarm-intensity: 0.5;
+    --alarm-glow: 20px;
 }
 
 /* Hiệu ứng đèn cảnh báo */
@@ -1064,8 +1064,8 @@ details[open]>.chapters,details[open]>.reader {
 
         filter:
             sepia(var(--alarm-intensity))
-            saturate(2.5)
-            hue-rotate(-45deg);
+            saturate(3.5)
+            hue-rotate(-0deg);
 
         box-shadow:
             0 0 var(--alarm-glow)
@@ -1080,5 +1080,114 @@ details[open]>.chapters,details[open]>.reader {
         animation: none;
         filter: none;
         box-shadow: none;
+    }
+}
+
+/* VIDEO BANNER */
+
+video.story-image {
+    display: block;
+    max-width: 100%;
+}
+
+video.story-banner {
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    video.story-banner {
+        animation: none !important;
+    }
+}
+
+
+/* =================================
+   CINEMATIC EXPLOSION EFFECT
+   ================================= */
+
+:root {
+    --explosion-duration: 1.6s;
+    --explosion-delay: 0.5s;
+    --explosion-shake: 5px;
+    --explosion-brightness: 2.2;
+    --explosion-blur: 3px;
+    --explosion-zoom: 1.06;
+}
+
+.story-image.story-banner.explosion-banner {
+
+    animation:
+        cinematic-explosion
+        var(--explosion-duration)
+        ease-out
+        var(--explosion-delay)
+        1;
+}
+
+@keyframes cinematic-explosion {
+
+    0% {
+        filter: none;
+        transform: none;
+    }
+
+    10% {
+        filter:
+            brightness(var(--explosion-brightness))
+            sepia(0.8)
+            saturate(2)
+            blur(var(--explosion-blur));
+
+        transform:
+            scale(var(--explosion-zoom))
+            translateX(var(--explosion-shake));
+
+        box-shadow: 0 0 35px #ff9b45;
+    }
+
+    20% {
+        transform:
+            scale(var(--explosion-zoom))
+            translateX(calc(-1 * var(--explosion-shake)));
+
+        filter:
+            brightness(1.5)
+            sepia(0.6)
+            blur(2px);
+    }
+
+    30% {
+        transform: translate(4px, -3px) scale(1.04);
+        filter: brightness(1.3) blur(1.5px);
+    }
+
+    40% {
+        transform: translate(-3px, 2px) scale(1.03);
+        filter: brightness(1.15) blur(1px);
+    }
+
+    55% {
+        transform: translate(2px, -1px);
+        filter: blur(0.5px);
+    }
+
+    75% {
+        transform: translateX(-1px);
+        filter: none;
+        box-shadow: 0 0 5px #ff9b4533;
+    }
+
+    100% {
+        transform: none;
+        filter: none;
+        box-shadow: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .story-image.story-banner.explosion-banner {
+        animation: none !important;
     }
 }

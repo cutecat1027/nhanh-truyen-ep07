@@ -240,32 +240,107 @@ case 'imageText': {
             }
 
             
-            // Hình ảnh và banner minh họa
-            case 'image':
-            case 'banner':
+            
+// Hình ảnh và video banner minh họa
+case 'image':
+case 'banner': {
 
-                n = el(
-                    'img',
-                    b.type === 'banner'
-                        ? 'story-image story-banner'
-                        : 'story-image'
-                );
+    // Tự động nhận diện video
+    const isVideo = /\.(mp4|webm|ogg)(?:[?#].*)?$/i
+        .test(b.src || '');
 
-                n.src = b.src;
-                n.alt = b.alt || '';
-                n.loading = 'lazy';
+    // Tạo phần tử ảnh hoặc video
+    n = el(
+        isVideo ? 'video' : 'img',
+        b.type === 'banner'
+            ? 'story-image story-banner'
+            : 'story-image'
+    );
 
-                // Hiệu ứng đèn đỏ cảnh báo
-                if (b.type === 'banner' && b.effect === 'alarm') {
-                    n.classList.add('alarm-banner');
+    n.src = b.src;
+
+    if (isVideo) {
+
+        n.autoplay = b.autoplay ?? true;
+        n.loop = b.loop ?? true;
+        n.muted = b.muted ?? true;
+        n.playsInline = true;
+        n.controls = b.controls ?? false;
+        n.preload = 'metadata';
+
+        if (b.poster) {
+            n.poster = b.poster;
+        }
+
+    } else {
+
+        n.alt = b.alt || '';
+        n.loading = 'lazy';
+    }
+
+    // Hiệu ứng đèn đỏ cảnh báo
+    if (b.type === 'banner' && b.effect === 'alarm') {
+        n.classList.add('alarm-banner');
+    }
+
+// Hiệu ứng vụ nổ khi người đọc nhìn thấy banner
+
+if (b.type === 'banner' && b.effect === 'explosion') {
+
+    if ('IntersectionObserver' in window) {
+
+        const observer = new IntersectionObserver(entries => {
+
+            for (const entry of entries) {
+
+                if (entry.isIntersecting) {
+
+                    n.classList.add('explosion-banner');
+
+                    observer.disconnect();
                 }
+            }
 
-                // Điều chỉnh vị trí ảnh
-                if (b.type === 'banner' && b.position) {
-                    n.style.objectPosition = b.position;
-                }
+        }, {
+            threshold: 0.3
+        });
 
-                break;
+        observer.observe(n);
+
+    } else {
+
+        n.classList.add('explosion-banner');
+    }
+}
+
+
+    // Vị trí ảnh hoặc video
+    if (b.position) {
+        n.style.objectPosition = b.position;
+    }
+
+    // Tùy chỉnh chiều rộng
+    if (b.width != null) {
+        n.style.width = typeof b.width === 'number'
+            ? b.width + 'px'
+            : b.width;
+    }
+
+    // Tùy chỉnh chiều cao
+    if (b.height != null) {
+        n.style.height = typeof b.height === 'number'
+            ? b.height + 'px'
+            : b.height;
+    }
+
+    // Tùy chỉnh cách hiển thị
+    if (b.fit) {
+        n.style.objectFit = b.fit;
+    }
+
+    break;
+}
+
 
 
             // Âm thanh
