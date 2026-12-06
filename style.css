@@ -9,7 +9,7 @@
 
     /* Tùy chỉnh nền nội dung truyện */
     --paper-color: #000000;
-    --paper-transparency: 30%;
+    --paper-transparency: 100%;
 
     --paper: color-mix(
         in srgb,
