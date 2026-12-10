@@ -2358,13 +2358,13 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "type": "dizzy",
           "src": "assets/sylus-dizzy.png",
           "width": "100%",
-          "height": "600px",
+          "height": "100%",
           "duration": "4s",
           "blur": "3px",
           "zoom": 1,
           "radius": "0px",
           "position": "center",
-          "fit": "contain"
+          "fit": "cover"
         },
         {
           "type": "italic",
@@ -4440,7 +4440,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "autoplay": true,
           "loop": true,
           "muted": true,
-          "controls": false
+          "controls": false,
         },
         {
           "type": "narration",
@@ -5380,6 +5380,1334 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "text": "Nhưng chúng tôi đã rơi đến một nơi nằm ngoài hiện thực ấy.",
         },
 
+      ],
+    },
+
+
+    {
+      "title": "Câu truyện 07: Vết Nứt Thực Tại",
+      "logo": "assets/abyssalrecall-07.png",
+      "subtitle": "[Sylus và tôi trôi dạt qua một khe nứt không-thời gian. Lần theo bản năng, chúng tôi tìm đến một khoang y tế bị bỏ hoang giữa tàn tích của Đấu trường Liên tinh. Khi tôi nằm bên trong khoang hồi phục, một dòng dữ liệu khổng lồ ập đến, nhấn chìm ý thức của tôi. Số hiệu, mức độ tổn hại, chi phí sửa chữa... Giữa màn sương mơ hồ của cơn mê man, tôi nhìn thấy hai dãy số liên tục xuất hiện cùng nhau.]",
+      "blocks": [
+        /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
+        
+        { "type": "banner",
+          "src": "assets/04.mp4",
+          "position": "center",
+          "width": "100%",
+          "height": "500px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Vô số vệt sáng méo mó lao vụt qua hai bên, kéo dài rồi tan biến vào khoảng không vô tận.",
+        },
+        {
+          "type": "narration",
+          "text": "Kể từ khoảnh khắc rơi qua cánh cửa đen tại Lymbo, tôi đã hoàn toàn mất đi cảm nhận về phương hướng. Không còn trên dưới, không còn trước sau, thậm chí tôi cũng chẳng thể xác định được mình đang rơi hay đang bị cuốn về phía nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa khoảng không ấy, điều duy nhất tôi có thể cảm nhận được là sức mạnh và hơi ấm từ vòng tay Sylus đang ôm chặt lấy mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Một cảm giác chân thực đến lạ giữa bóng tối vô tận.",
+        },
+        {
+          "type": "banner",
+          "src": "assets/nebula.mp4",
+          "position": "center",
+          "width": "100%",
+          "height": "500px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Không biết đã bao lâu trôi qua.",
+        },
+        {
+          "type": "narration",
+          "text": "Tưởng chừng như đã trải qua cả một cõi vĩnh hằng, những đốm sáng le lói tựa ánh sao dần hiện ra trước mắt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Ban đầu chỉ là vài điểm sáng mơ hồ. Rồi từng dải ánh sáng xanh tím nối tiếp nhau xuất hiện, hé lộ một khoảng không gian rộng lớn đến mức không thể nhìn thấy điểm tận cùng.",
+        },
+        {
+          "type": "italic",
+          "text": "Không... Đây không phải một bầu trời bình thường...",
+        },
+        {
+          "type": "narration",
+          "text": "Những đám tinh vân, mảnh vỡ thiên thể và khe nứt không gian đan xen vào nhau, tạo thành một đường hầm khổng lồ trải dài xuyên suốt vùng Không gian Sâu thẳm.",
+        },
+        {
+          "type": "narration",
+          "text": "Ở phía xa, ánh sáng trắng từ một vùng tinh vân lan tỏa giữa những tầng mây xanh tím. Vô số mảnh vỡ lớn nhỏ trôi nổi bên trong, chậm rãi bị những dòng ánh sáng méo mó cuốn về phía xa.",
+        },
+        {
+          "type": "narration",
+          "text": "Và chúng tôi đang lao thẳng về phía một trong những mảnh vỡ ấy với tốc độ kinh hoàng.",
+        },
+        {
+          "type": "narration",
+          "text": "Cảm giác mất trọng lực nhanh chóng lấn át cả ý thức. Cơ thể tôi như bị giằng kéo về mọi hướng cùng một lúc. Màng nhĩ đau nhói, cảnh vật trước mắt vỡ vụn thành muôn vàn mảnh sáng tựa như bên trong một chiếc kính vạn hoa.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không còn đủ sức để nhìn rõ bất cứ thứ gì.",
+        },
+        {
+          "type": "italic",
+          "text": "Sylus...",
+        },
+        {
+          "type": "narration",
+          "text": "Ngay trước khi ý thức hoàn toàn biến mất, một màn sương đen đỏ tràn ngập tầm mắt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa những luồng sáng đang xé toạc không gian, sắc màu quen thuộc ấy tựa như sự cứu rỗi đầu tiên và cũng là cuối cùng của tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Sau đó...",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ còn lại sự tĩnh lặng chết chóc.",
+        },
+        {
+          "type": "dizzy",
+          "src": "assets/05.png",
+          "width": "100%",
+          "height": "800px",
+          "duration": "4s",
+          "blur": "3px",
+          "zoom": 1,
+          "radius": "0px",
+          "position": "center",
+          "fit": "cover"
+        },
+        {
+          "type": "narration",
+          "text": "Khi ý thức dần trở về, điều đầu tiên tôi cảm nhận được là sự lạnh lẽo và thô ráp của mặt đất bên dưới cơ thể.",
+        },
+        {
+          "type": "narration",
+          "text": "Và một bàn tay đang vững vàng nâng đỡ sau đầu tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Em tỉnh rồi à?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói trầm thấp quen thuộc vang lên ngay bên cạnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chậm rãi mở mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Gương mặt Sylus dần hiện rõ trong tầm nhìn còn mơ hồ. Những lọn tóc bạc rủ xuống trước trán, đôi mắt đỏ thẫm đang chăm chú nhìn tôi. Phía sau anh, ánh sáng xanh tím của những đám tinh vân trải rộng giữa khoảng không tĩnh mịch.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh đang tựa người vào một vách ngăn hợp kim đã nứt vỡ. Cánh tay vẫn giữ nguyên vị trí giữa cơ thể tôi và mặt đất, ngăn đầu tôi tiếp xúc với bề mặt kim loại cứng lạnh bên dưới.",
+        },
+        {
+          "type": "narration",
+          "text": "Vết thương quanh mắt phải của anh đã lành. Chỉ còn sót lại vài vệt máu khô.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh vẫn mặc chiếc áo sơ mi xám xanh cùng những sợi đai đen của bộ trang phục trong buồng giam. Một vài sợi cáp đứt lìa buông thõng phía sau vai, những đầu dây bị đứt thỉnh thoảng lại lóe lên vài tia điện yếu ớt.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn cánh tay đang nâng đỡ mình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh cứ giữ nguyên tư thế này suốt từ nãy đến giờ sao?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Thế nào, chẳng lẽ anh phải để em đập vỡ đầu mình sao, mèo con?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đáp bằng giọng thản nhiên, khóe môi khẽ cong lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn là vẻ ung dung quen thuộc ấy, như thể việc vừa cùng tôi rơi qua một khe nứt không gian chẳng có gì đáng để bận tâm. Thế nhưng, cánh tay đang chống xuống mặt đất của anh lại khẽ gồng lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Bên cạnh cơ thể anh, màn sương đen đỏ lúc ẩn lúc hiện. Những luồng năng lượng vừa cuộn trào đã lập tức tan tác, chuyển động bất thường như thể không còn hoàn toàn nằm dưới sự kiểm soát của anh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Cơ thể anh thế nào rồi? Anh có bị thương không?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đến giờ mà em vẫn chưa biết anh có khả năng gì sao? Anh chưa chết được đâu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh rút bàn tay đang bảo vệ tôi về, chống tay lên đầu gối để đứng dậy. Nhưng ngay khi vừa đứng lên, cơ thể anh lại khẽ loạng choạng.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức đứng dậy đỡ lấy anh, vòng cánh tay anh qua vai mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus cúi mắt nhìn tôi. Vẻ mặt anh thoáng hiện nét thích thú.",
+        },
+        {
+          "type": "italic",
+          "text": "- Cô Quản trị viên thật chu đáo.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Vẫn còn sức nói đùa cơ đấy. Xem ra anh cũng chưa chết ngay được đâu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Miệng thì nói vậy, nhưng ngay khi chạm vào cơ thể anh, lòng tôi chợt chùng xuống.",
+        },
+        {
+          "type": "narration",
+          "text": "Nguồn năng lượng bên trong cơ thể Sylus đang dao động dữ dội.",
+        },
+        {
+          "type": "narration",
+          "text": "Những luồng năng lượng hỗn loạn không ngừng va chạm vào nhau, hoàn toàn khác với cảm giác mà tôi từng biết khi cộng hưởng với anh.",
+        },
+        {
+          "type": "italic",
+          "text": "Đây là năng lượng còn sót lại từ mảng neo sao? Nó đang không ngừng xung đột với năng lượng của Aether Core trong cơ thể anh...",
+        },
+        {
+          "type": "narration",
+          "text": "Màn sương đen đỏ lại rỉ ra từ bên cạnh Sylus. Anh siết chặt bàn tay, cưỡng ép áp chế nguồn năng lượng đang tìm cách thoát ra ngoài.",
+        },
+        {
+          "type": "italic",
+          "text": "- Protocore của anh vẫn chưa ổn định. Nếu cứ tiếp tục như thế này...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Vẫn chưa đến lúc em phải thay anh đưa ra kết luận đâu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "- Vậy thì bây giờ cũng chẳng phải lúc để anh cứng đầu.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi giữ chặt cánh tay anh, giúp anh đứng vững rồi mới có thời gian quan sát nơi chúng tôi vừa rơi xuống. Đó là một bệ đỡ nứt vỡ nằm dọc theo lớp vỏ ngoài của một công trình khổng lồ. Phần phía trước của bệ đỡ đã hoàn toàn sụp đổ. Bên kia khoảng trống ấy không phải là mặt đất, mà là một vùng tinh vân xanh tím trải dài giữa hư không. Những mảnh vỡ thiên thể lặng lẽ trôi dạt, được chiếu sáng bởi những nguồn sáng xa xôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn xuống bên dưới qua phần lan can hợp kim đã vỡ nát. Giữa trung tâm của một mảnh vỡ hành tinh là một đấu trường hình tròn khổng lồ. Những khoang khán đài phân tầng xòe rộng ra ngoài như hình nan quạt, phần lớn đã sụp đổ. Các khung kết cấu trơ trụi cùng những hành lang trên không đứt gãy lơ lửng giữa vùng Không gian Sâu.",
+        },
+        {
+          "type": "narration",
+          "text": "Một vài tòa tháp vẫn còn đứng sừng sững quanh khu vực vành đai. Những cánh cửa chống nổ khổng lồ nằm vùi lấp giữa đống đổ nát. Mặt sàn đấu trường cháy sém, chằng chịt những hố sâu và vết cày xới. Tất cả đều mang dấu tích của những cuộc giao tranh đã kết thúc từ rất lâu.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, khi nhìn vào công trình xa lạ ấy, một cái tên lại bất chợt hiện lên trong tâm trí tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đấu trường Liên tinh...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những lời ấy bật ra khỏi môi tôi gần như theo bản năng.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus quay đầu lại. Ánh sáng từ những đám tinh vân phác họa đường nét nghiêng trên gương mặt anh. Đôi mắt đỏ thẫm hướng về phía tôi, nhưng tôi không thể đọc được cảm xúc ẩn chứa bên trong.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em nhận ra nơi này nhanh thật đấy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh nhìn tôi thêm một lúc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em nhớ được bao nhiêu rồi?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Không nhiều lắm. Em chỉ biết đây chính là nơi đó.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một đấu trường hình tròn rộng lớn. Những cánh cổng xuất chiến đóng kín. Một thiếu niên và một thiếu nữ toàn thân đẫm máu, đứng kề vai nhau giữa trung tâm đấu trường...",
+        },
+        {
+          "type": "narration",
+          "text": "Những hình ảnh rời rạc, hỗn độn từng ám ảnh tâm trí tôi cuối cùng cũng tìm được một hình hài chân thực. Chúng không còn là những mảnh ký ức mơ hồ, không biết bắt nguồn từ đâu nữa. Nơi ấy đang hiện hữu ngay trước mắt tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Làm sao chúng ta lại từ Lymbo đến được nơi này...?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố nhớ lại những gì đã xảy ra trước khi mọi thứ chìm vào bóng tối.",
+        },
+        {
+          "type": "narration",
+          "text": "Ba thiết bị vi mô lần lượt được kích hoạt.",
+        },
+        {
+          "type": "narration",
+          "text": "Một cánh cửa đen mở ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Và có thứ gì đó ở phía bên kia đang cố gắng phá vỡ ranh giới để tiến vào hiện thực...",
+        },
+        {
+          "type": "italic",
+          "text": "Sau đó, Protocore trong mắt phải của Sylus bắt đầu mất kiểm soát, rồi xảy ra một vụ va chạm năng lượng cực lớn...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngước nhìn những dòng ánh sáng đang uốn lượn giữa các mảnh vỡ thiên thể.",
+        },
+        {
+          "type": "italic",
+          "text": "- Khe nứt không-thời gian...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cụm từ ấy bất chợt hiện lên trong tâm trí, và tôi đã vô thức thốt ra trước khi kịp suy nghĩ.",
+        },
+        {
+          "type": "narration",
+          "text": "Dựa trên tất cả những gì đã trải qua, tôi thử đưa ra một giả thuyết về khung cảnh trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hướng ánh mắt về phía những tàn tích đang trôi nổi giữa hư không.",
+        },
+        {
+          "type": "italic",
+          "text": "- Có lẽ nơi này cũng là một nhà tù.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Một nhà tù giam giữ những tàn tích hành tinh này.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Không thể phân biệt được Sylus đang nghiêm túc hay chỉ nói đùa. Thế nhưng, anh dường như chẳng hề ngạc nhiên trước suy đoán của tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "Ít nhất thì tọa độ hiện thực của Sylus vẫn chưa bị trích xuất.",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu đây thực sự là một khe nứt không-thời gian, vậy chúng tôi phải làm thế nào để thoát ra ngoài?",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi một lần nữa hướng mắt về trung tâm đấu trường.",
+        },
+        {
+          "type": "narration",
+          "text": "Nơi ấy giờ đây chỉ còn lại sự hoang tàn và tĩnh mịch.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, trong một thoáng, những tiếng gào thét cuồng loạn của đám đông dường như vượt qua khoảng cách thời gian đằng đẵng, một lần nữa vang vọng bên tai tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Chúng đang thúc giục hai người sống sót cuối cùng kết thúc trận quyết đấu.",
+        },
+        {
+          "type": "narration",
+          "text": "Những âm thanh ấy chân thực đến mức tôi gần như có thể tưởng tượng ra khung cảnh của đấu trường khi những khán đài vẫn còn chật kín người.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy ra đây chính là nơi chúng ta từng trốn thoát.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Ừ.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đáp lại bằng một tiếng ngắn gọn.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy chắc anh biết chúng ta đang ở tầng nào nhỉ?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Anh biết.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh vẫn bình ổn, nhưng sức nặng đè lên vai tôi mỗi lúc một tăng.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không thể để anh tiếp tục gắng gượng như thế này.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy anh cũng biết có thể tìm thấy thiết bị chữa trị cho mình ở đâu chứ?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn thẳng vào mắt anh.",
+        },
+       {
+          "type": "italic",
+          "text": "- Anh không lừa được em đâu. Tình trạng của anh lần này không đơn thuần chỉ là một vết thương bình thường.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Những thứ ở đây chưa chắc đã phù hợp với anh của hiện tại.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Lời anh vừa dứt, màn sương đen đỏ lại bất ngờ cuộn trào.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus cúi đầu, đưa bàn tay đeo găng lên gần trán. Đôi mày anh khẽ nhíu lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi siết chặt tay đỡ lấy anh. Một luồng năng lượng dữ dội lập tức dội vào lòng bàn tay tôi. Nhưng giữa những dao động hỗn loạn ấy, tôi chợt nhận ra điều gì đó.",
+        },
+        {
+          "type": "italic",
+          "text": "Khoan đã, có một dao động...",
+        },
+        {
+          "type": "narration",
+          "text": "Một nguồn năng lượng khác. Rất yếu ớt, nhưng lại vô cùng ổn định.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi quay đầu nhìn về phía ba hành lang tối tăm nằm sau bệ đỡ. Hai trong số đó đã hoàn toàn sụp đổ. Những mảng kim loại biến dạng cùng các khối kết cấu đổ nát bịt kín lối vào.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ từ sâu bên trong hành lang ngoài cùng bên phải vẫn truyền đến một dao động năng lượng gần như không thể cảm nhận được.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hình như vẫn còn thiết bị đang hoạt động... Chúng ta qua đó xem thử đi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi bằng ánh mắt trầm tư.",
+        },
+        {
+          "type": "narration",
+          "text": "Thấy vậy, tôi nói thêm.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em không nhớ đường, nhưng em có thể cảm nhận được.",
+          indent: 30,
+        },
+        { "type": "banner",
+          "src": "assets/hành_lang.png",
+          "position": "center",
+          "width": "100%",
+          "height": "500px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi dìu anh tiến vào hành lang.",
+        },
+        {
+          "type": "narration",
+          "text": "Ánh sáng xanh tím của những đám tinh vân dần bị bỏ lại phía sau, nhường chỗ cho bóng tối bên trong công trình.",
+        },
+        {
+          "type": "narration",
+          "text": "Hệ thống đèn chỉ dẫn đã tắt từ lâu. Những đường ống đổ sập cùng các mảnh kim loại vỡ chắn ngang phần lớn lối đi chật hẹp.",
+        },
+        {
+          "type": "narration",
+          "text": "Chúng tôi men theo phần hành lang còn có thể đi qua, tiến sâu vào bên trong.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi đến ngã rẽ đầu tiên, bước chân tôi chợt dừng lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Không một ký ức nào hiện lên trong tâm trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, trước cả khi tôi kịp cân nhắc nên đi về hướng nào, cơ thể đã tự động dìu Sylus rẽ sang bên trái.",
+        },
+        {
+          "type": "italic",
+          "text": "- Thế mà em bảo mình không nhớ đường?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Trong giọng nói của anh thoáng hiện chút trêu chọc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em cũng không giải thích được.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đưa tay chạm vào vách tường lạnh lẽo. Dao động năng lượng đang truyền đến từ phía sau bức tường này.",
+        },
+        {
+          "type": "italic",
+          "text": "- Là trực giác.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những ngón tay tôi lần theo bề mặt kim loại, dừng lại bên dưới một tấm ốp tường đã hư hại. Ở đó có một công tắc điều khiển thủ công được giấu kín. Tôi tìm thấy nó một cách tự nhiên đến mức chính bản thân cũng cảm thấy khó hiểu. Cánh cửa kim loại đang đóng kín từ từ trượt sang hai bên, để lộ một lối đi khẩn cấp dẫn xuống tầng sâu hơn.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn khoảng không vừa xuất hiện trước mặt chúng tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Xem ra nơi này vẫn còn nhớ em.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Một nơi đã trở thành tàn tích, một công trình tưởng chừng đã bị thời gian lãng quên, vậy mà những lối đi bên trong nó vẫn mang đến cho tôi cảm giác quen thuộc đến khó lý giải.",
+        },
+        {
+          "type": "narration",
+          "text": "Càng đi sâu vào bên trong, dao động năng lượng yếu ớt nhưng ổn định ấy càng trở nên rõ ràng. Cuối lối đi là một cánh cửa hợp kim đang mở hé, nằm lệch khỏi đường ray.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên bề mặt cửa vẫn còn sót lại một biểu tượng quét cơ thể đã phai màu. Bên cạnh là một dòng chữ cũ kỹ.",
+        },
+        {
+          "type": "bold",
+          "text": "Khu Hồi phục Nhanh.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đưa mắt nhìn dòng chữ ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "- Trực giác của em đáng tin đấy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi dùng sức giữ cánh cửa mở ra, rồi cùng anh lách người qua khe hở.",
+        },
+        {
+          "type": "bold",
+          "text": "PHÒNG PHỤC HỒI",
+        },
+        { "type": "banner",
+          "src": "assets/03.png",
+          "position": "center",
+          "width": "100%",
+          "height": "600px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Một không gian mang sắc xanh xám lạnh lẽo hiện ra trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dải đèn trắng trên trần vẫn còn hoạt động, chiếu xuống các vách kim loại và những thiết bị y tế đã cũ. Phía xa, một vài điểm sáng đỏ nhỏ bé le lói giữa những cụm máy móc.",
+        },
+        {
+          "type": "narration",
+          "text": "Hàng chục khoang hồi phục màu trắng được xếp dọc theo các vách tường.",
+        },
+        {
+          "type": "narration",
+          "text": "Phần lớn đã nứt vỡ. Dung dịch hồi phục khô lại thành từng mảng bám trên lớp vỏ trong suốt. Chỉ còn một vài khoang vẫn phát ra ánh sáng yếu ớt.",
+        },
+        {
+          "type": "narration",
+          "text": "Những chiếc giường trị liệu, các thiết bị đầu cuối cùng hệ thống máy móc bao quanh chúng vẫn giữ được hình dạng ban đầu, dù đã trải qua một khoảng thời gian không thể xác định.",
+        },
+        {
+          "type": "italic",
+          "text": "- Có vẻ đây là khoang y tế của đấu trường.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Khoang y tế?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus lặp lại lời tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh liếc nhìn những thiết bị cố định bằng kim loại bên trong khoang hồi phục. Khóe môi thoáng hiện một nụ cười lạnh lẽo.",
+        },
+        {
+          "type": "italic",
+          "text": "- Những kẻ còn sống sót sau khi rời khỏi đấu trường đều bị ném vào đây. Vá víu qua loa một chút, rồi ngày hôm sau lại bị tống trở vào đấu trường.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn những chiếc khung cố định nằm bên trong khoang.",
+        },
+        {
+          "type": "narration",
+          "text": "Nơi này có đầy đủ những thiết bị cần thiết để chữa trị một cơ thể bị thương. Thế nhưng, qua lời kể của Sylus, ý nghĩa của sự chữa trị ấy lại trở nên hoàn toàn khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Lời anh vừa dứt, một trong những khoang hồi phục đột nhiên sáng lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói máy móc vang vọng giữa căn phòng đã bị bỏ hoang từ lâu.",
+        },
+        {
+          "type": "italic",
+          "text": "- Phát hiện sinh thể... Hiện có bốn khoang khả dụng.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Một chùm sáng chập chờn quét qua cơ thể chúng tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên màn hình, kết quả kiểm tra thương tích, rối loạn năng lượng và mức độ căng thẳng thần kinh lần lượt xuất hiện.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đối tượng số Một có tổn thương mô nhẹ, phát hiện lượng lớn tàn dư xung kích năng lượng cao. Tình trạng mất cân bằng năng lượng nội tại đang trở nên nghiêm trọng hơn.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Biết ngay mà...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lập tức quay sang Sylus.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vào trong đi. Ngay lập tức.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh nhìn tôi, vẻ mặt thoáng hiện nét bất đắc dĩ pha lẫn thích thú.",
+        },
+        {
+          "type": "italic",
+          "text": "- Tuân lệnh, cô Quản trị viên hung dữ.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, Hệ thống trị liệu vẫn chưa kết thúc quá trình kiểm tra.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đối tượng số Hai có tổn thương mô mức độ trung bình. Phát hiện tàn dư xung kích không gian.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im bặt.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus chỉ về phía một khoang hồi phục khác vừa sáng lên bên cạnh anh.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em cũng không thoát được đâu, Đối tượng số Hai.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cười khổ, rồi quay sang thiết bị đầu cuối, truy xuất những quy trình trị liệu ít ỏi còn sót lại trong hệ thống.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đã xác nhận quy trình hồi phục. Thời gian dự kiến là năm mươi phút.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Chu đáo thật. Còn cho chúng ta cả thời gian nghỉ giữa hiệp cơ đấy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus vẫn không quên buông lời giễu cợt.",
+        },
+        {
+          "type": "italic",
+          "text": "- Trong quá trình trị liệu, nếu cảm thấy có gì bất thường thì gọi em ngay.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Xem ra Quản trị viên của anh lo anh chết lắm nhỉ.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Người bị thương không được phép đánh trống lảng.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bước vào khoang hồi phục còn lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Những khung cố định từ hai bên khép vào cơ thể. Phía trên, nắp khoang trong suốt từ từ hạ xuống, ngăn cách tôi với không gian bên ngoài.",
+        },
+        {
+          "type": "dizzy",
+          "src": "assets/03.png",
+          "width": "100%",
+          "height": "800px",
+          "duration": "4s",
+          "blur": "3px",
+          "zoom": 1,
+          "radius": "3px",
+          "position": "center",
+          "fit": "cover"
+        },
+        {
+          "type": "narration",
+          "text": "Dung dịch hồi phục lạnh buốt dần bao phủ lấy cơ thể tôi. Một cảm giác tê nhẹ lan từ bề mặt da đến khắp tứ chi.",
+        },
+        {
+          "type": "narration",
+          "text": "Qua lớp vỏ trong suốt của khoang, tôi vẫn có thể nhìn thấy Sylus. Anh đã khép mắt. Màn sương đen đỏ không ngừng cuộn trào quanh cơ thể anh cuối cùng cũng bắt đầu lắng xuống.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhìn thấy cảnh ấy, tôi mới có thể yên tâm nhắm mắt lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dây thần kinh căng thẳng suốt từ khi còn ở Lymbo cuối cùng cũng dần được thả lỏng.",
+        },
+        {
+          "type": "narration",
+          "text": "Bóng tối nhẹ nhàng bao phủ lấy ý thức.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, ngay khi tôi tưởng mình có thể nghỉ ngơi trong chốc lát, giọng nói của Hệ thống trị liệu bất chợt vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Dữ liệu trị liệu trùng khớp với nhật ký trước đây. Đang kết nối với hồ sơ hiện có...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "Gì cơ?",
+        },
+        {
+          "type": "floatingHologram",
+          "src": "assets/01.PNG",
+          "alt": "Không gian dữ liệu",
+          "width": "80%",
+          "height": "1000px",
+          "radius": "8px",
+          "distance": "12px",
+          "duration": "6s",
+          "brightness": 1.15
+        },     
+        {
+          "type": "narration",
+          "text": "Màn đêm trước mắt đột nhiên bị xé toạc.",
+        },
+        {
+          "type": "narration",
+          "text": "Vô số bảng dữ liệu trong suốt mang sắc xanh lam xuất hiện giữa bóng tối. Chúng lao vụt qua từ mọi hướng, chồng chéo lên nhau, tạo thành một dòng thông tin khổng lồ không có điểm dừng.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hồ sơ sửa chữa liên tiếp hiện ra.",
+        },
+        {
+          "type": "italic",
+          "text": "Chuyện gì... đang xảy ra với mình vậy...?",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố vùng thoát ra, nhưng ý thức như bị ghim chặt tại chỗ, buộc phải dõi theo những hồ sơ đang liên tục lóe sáng trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Trên từng bảng dữ liệu là những dòng thông tin được trình bày một cách lạnh lùng và máy móc.",
+        },
+        {
+          "type": "narration",
+          "text": "Số hiệu.",
+        },
+        {
+          "type": "narration",
+          "text": "Mức độ tổn hại.",
+        },
+        {
+          "type": "narration",
+          "text": "Chi phí sửa chữa.",
+        },
+        {
+          "type": "narration",
+          "text": "Kết quả trị liệu.",
+        },
+        {
+          "type": "italic",
+          "text": "Không có tên...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không tìm thấy bất kỳ cái tên nào trong những hồ sơ ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Mỗi người chỉ được định danh bằng một dãy số.",
+        },
+        
+{
+    "type": "analogFilm",
+    "src": "assets/02.png",
+    "overlay": "assets/old-film.mp4",
+    "alt": "Dữ liệu điều trị bị hư hỏng",
+    "width": "100%",
+    "height": "auto",
+    "radius": "8px",
+    "opacity": 0.65,
+    "sepia": 0.15,
+    "saturation": 0.85,
+    "contrast": 1.1,
+    "brightness": 1,
+    "vignette": 0.65,
+    "blend": "multiply",
+    "fit": "contain"
+},
+        {
+          "type": "narration",
+          "text": "Những tập tin xa lạ liên tục lướt qua với tốc độ chóng mặt.",
+        },
+        {
+          "type": "narration",
+          "text": "Bất chợt, một bóng người mơ hồ hiện ra trước mắt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Những cánh tay cơ giới lôi người đó ra khỏi khoang hồi phục, rồi tùy tiện ném vào bóng tối.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi còn chưa kịp nhìn rõ, tập tin tiếp theo đã ghi đè lên hình ảnh ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dòng dữ liệu lại tiếp tục tuôn chảy.",
+        },
+        {
+          "type": "italic",
+          "text": "Tất cả những người này... đều từng ở trong đấu trường...",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa vô số tập tin đang liên tục lóe lên, hai dãy số hiệu bắt đầu xuất hiện với tần suất ngày càng dày đặc.",
+        },
+        {
+          "type": "narration",
+          "text": "Một hồ sơ vừa lướt qua, hồ sơ còn lại lập tức xuất hiện.",
+        },
+        {
+          "type": "narration",
+          "text": "Chúng luôn nối tiếp nhau.",
+        },
+        {
+          "type": "narration",
+          "text": "Cùng thời gian trị liệu.",
+        },
+        {
+          "type": "narration",
+          "text": "Ngày bị đưa trở lại đấu trường cũng gần như trùng khớp.",
+        },
+        {
+          "type": "narration",
+          "text": "Những bảng dữ liệu xanh lam dần nhường chỗ cho một vùng ánh sáng trắng mờ đục. Từ sâu trong tiềm thức, những hình ảnh mơ hồ dường như đang thấm qua từng lớp hồ sơ, chậm rãi hiện lên trước mắt tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Khung cảnh lại chập chờn biến đổi.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai bóng người.",
+        },
+        {
+          "type": "narration",
+          "text": "Họ kề vai nhau bước vào khu hồi phục, rồi cũng kề vai nhau rời đi.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hồ sơ tiếp theo lần lượt hiện ra.",
+        },
+        {
+          "type": "narration",
+          "text": "Thương tích ngày càng nghiêm trọng.",
+        },
+        {
+          "type": "narration",
+          "text": "Hồ sơ xuất hiện ngày càng thường xuyên.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, hai dãy số ấy vẫn luôn đi cùng nhau.",
+        },
+        {
+          "type": "italic",
+          "text": "Họ là...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố tiến lại gần những tập tin ấy, khao khát được nhìn rõ những gương mặt ẩn sau các dòng dữ liệu.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ cần nhìn rõ thêm một chút nữa thôi...",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng trước khi tôi có thể chạm đến chúng, những mảnh ký ức hỗn loạn khác lại tràn vào tâm trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lối đi bên trong đấu trường.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hình ảnh kỳ lạ về các thứ được chế biến thành thức ăn.",
+        },
+        {
+          "type": "narration",
+          "text": "Tất cả đều rời rạc, mơ hồ, không thể kết nối thành một ký ức hoàn chỉnh.",
+        },
+        {
+          "type": "italic",
+          "text": "Cảm giác này thật quen thuộc…",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không biết mình đã từng nhìn thấy những hình ảnh ấy ở đâu, cũng không thể xác định được chúng thuộc về khoảng thời gian nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, cảm giác quen thuộc mà chúng mang lại lại chân thực đến khó tin.",
+        },
+        {
+          "type": "narration",
+          "text": "Những mảnh ký ức không ngừng sinh sôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Các bảng dữ liệu liên tục xuất hiện, ánh sáng trắng càng lúc càng trở nên chói lòa. Ý thức của tôi dần bị cuốn vào giữa những hình ảnh chồng chéo ấy, không thể tìm được lối thoát.",
+        },
+        {
+          "type": "narration",
+          "text": "Và rồi, một giọng nói quen thuộc bất chợt xuyên qua màn hỗn loạn.",
+        },
+        {
+          "type": "italic",
+          "text": "- Tỉnh lại.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói trầm thấp ấy vang lên rõ ràng ngay bên tai tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nhìn anh này.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Trong khoảnh khắc ấy, những mảnh ký ức đang xoay vần trước mắt tôi đồng loạt vỡ tan.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi choàng mở mắt.",
+        },
+        { "type": "banner",
+          "src": "assets/03.png",
+          "position": "center",
+          "width": "100%",
+          "height": "600px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Ánh sáng trắng lạnh lẽo của khoang y tế một lần nữa hiện ra. Nắp khoang trong suốt đang từ từ nâng lên.",
+        },
+        {
+          "type": "narration",
+          "text": "Khoang hồi phục của Sylus đã mở từ lúc nào. Anh đứng ngay bên ngoài khoang của tôi, một tay vẫn đặt trên nút ngắt khẩn cấp.",
+        },
+        {
+          "type": "narration",
+          "text": "Sắc mặt anh vẫn chưa hoàn toàn hồi phục. Thế nhưng, đôi mắt đỏ thẫm ấy lại chăm chú nhìn tôi, không hề rời đi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh dừng trị liệu giữa chừng sao? Anh đang làm gì vậy... Mau quay vào trong đi!",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chống tay vào thành khoang, gượng người ngồi dậy.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Một khoang hồi phục bị bỏ không suốt bao nhiêu năm mà hiệu quả cũng không tệ nhỉ. Em đã khỏe đến mức nhảy nhót được rồi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhất thời không biết nên đáp lại thế nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Khi hoàn toàn tỉnh táo, tôi mới nhận ra cơn đau trên cơ thể mình đã biến mất.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, những mảnh dữ liệu rời rạc vẫn không ngừng chập chờn trong tâm trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dãy số.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hồ sơ ‘sửa chữa’.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai bóng người luôn xuất hiện cùng nhau.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngẩng đầu nhìn Sylus.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hình như em đã nhìn thấy những hồ sơ trị liệu ở nơi này...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh lặng lẽ lắng nghe.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em không biết chúng được ghi lại từ khi nào, nhưng chắc hẳn đã rất lâu rồi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố sắp xếp lại những gì mình vừa nhìn thấy.",
+        },
+        {
+          "type": "italic",
+          "text": "- Trong hồ sơ không có tên. Mỗi người chỉ được định danh bằng một dãy số.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Thương tích của họ được ghi chép lại, chi phí sửa chữa cũng được tính toán. Thậm chí cả số lần một cơ thể còn có thể bị đưa trở lại đấu trường...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus không nói gì.",
+        },
+        {
+          "type": "narration",
+          "text": "Dưới ánh đèn trắng của khoang y tế, gương mặt anh vẫn giữ vẻ bình thản. Sự im lặng ấy khiến tôi càng muốn biết câu trả lời.",
+        },
+        {
+          "type": "italic",
+          "text": "- Và có hai dãy số luôn xuất hiện cùng nhau...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ánh mắt anh thoáng dao động. Chỉ trong một khoảnh khắc rất ngắn. Nhưng tôi đã nhìn thấy.",
+        },
+        {
+          "type": "italic",
+          "text": "- ...Đó là chúng ta, đúng không?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hơi nghiêng đầu, ánh mắt anh tránh đi ánh nhìn của tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em không cần phải nhớ lại quá khứ theo cách đó.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh không phủ nhận.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus, anh biết em đã nhìn thấy những gì.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Ừ.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Trong hai hồ sơ đó còn có những gì nữa?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus rũ mắt. Anh đưa tay tháo khung cố định đang khóa quanh cổ tay tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chỉ là những bản ghi của một hệ thống đã ngừng vận hành từ lâu.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Anh biết đó không phải điều em muốn hỏi mà.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thiết bị cố định cuối cùng bật mở với một tiếng cạch.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nắm lấy tay tôi, kéo tôi ra khỏi khoang hồi phục.",
+        },
+        {
+          "type": "narration",
+          "text": "Khoảng cách giữa hai chúng tôi thu hẹp lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn vào đôi mắt anh, cố tìm kiếm một lời giải đáp cho những hình ảnh vẫn còn vương vấn trong tâm trí mình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Không phải mọi mảnh ghép của quá khứ đều nên được tìm hiểu qua những tập hồ sơ.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh trầm thấp, không còn mang theo vẻ trêu chọc như trước.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy là anh sẽ không kể cho em.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Khi nào em thực sự nhớ lại, hãy hỏi anh lần nữa.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đến lúc đó, anh sẽ cho em câu trả lời chứ?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh sẽ không phủ nhận bất cứ điều gì mà em tự mình nhớ lại.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Nói rồi, anh dời ánh mắt sang nơi khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Không một lời giải thích nào nữa.",
+        },
+        {
+          "type": "narration",
+          "text": "Những dãy số ấy, những hồ sơ trị liệu ấy, những ngày tháng mà hai bóng người luôn kề vai nhau bước vào rồi rời khỏi khu hồi phục...",
+        },
+        {
+          "type": "narration",
+          "text": "Tất cả vẫn còn là những mảnh ghép chưa hoàn chỉnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Phía sau chúng tôi, màn hình thiết bị đầu cuối của hệ thống trị liệu vẫn chập chờn sáng.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói máy móc lại một lần nữa phá vỡ sự im lặng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Quá trình hồi phục đã bị gián đoạn. Đang đánh giá lại khả năng chịu đựng của cơ thể...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những dòng dữ liệu tiếp tục xuất hiện trên màn hình.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ước tính số trận đấu còn có thể tham gia-",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus tắt thiết bị đầu cuối. Giọng thông báo lạnh lùng, vô cảm ấy đột ngột bị cắt ngang.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh quay lại nhìn tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đi thôi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Đôi mắt đỏ thẫm của anh không còn chút dao động nào.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nơi này không còn quyền quyết định chúng ta còn có thể sống sót qua bao nhiêu trận đấu nữa.",
+          indent: 30,
+        },
       ],
     },
   ],

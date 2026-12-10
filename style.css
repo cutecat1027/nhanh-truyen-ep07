@@ -1203,3 +1203,262 @@ video.story-banner {
         animation: none !important;
     }
 }
+
+
+/* =================================
+   FLOATING HOLOGRAM EFFECT
+   ================================= */
+
+:root {
+
+    /* Kích thước khung ảnh */
+    --floating-width: 100%;
+    --floating-height: 800px;
+    --floating-radius: 8px;
+
+    /* Thông số chuyển động */
+    --floating-distance: 12px;
+    --floating-duration: 6s;
+
+    /* Cường độ ánh sáng */
+    --floating-brightness: 1.15;
+}
+
+/* Khung chứa ảnh */
+
+.floating-hologram {
+    position: relative;
+    isolation: isolate;
+
+    width: var(--floating-width);
+    height: var(--floating-height);
+
+    margin: 10px auto;
+
+    overflow: hidden;
+    border-radius: var(--floating-radius);
+
+    background: #000;
+}
+
+/* Ảnh nền và các lớp hologram */
+
+.floating-background,
+.floating-panel {
+    position: absolute;
+    inset: 0;
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    pointer-events: none;
+}
+
+/* Che vị trí hologram ban đầu */
+
+.floating-cover {
+    position: absolute;
+    inset: 0;
+    background: #000;
+    pointer-events: none;
+}
+
+/* Vùng màn hình phía trên bên trái */
+
+.floating-panel-1 {
+    clip-path: inset(0% 73% 82% 0%);
+}
+
+/* Vùng màn hình phía trên bên phải */
+
+.floating-panel-2 {
+    clip-path: inset(7% 0% 67% 70%);
+}
+
+/* Vùng màn hình phía dưới bên trái */
+
+.floating-panel-3 {
+    clip-path: inset(34% 61% 29% 0%);
+}
+
+/* Vùng màn hình phía dưới bên phải */
+
+.floating-panel-4 {
+    clip-path: inset(54% 0% 8% 57%);
+}
+
+/* Chuyển động từng màn hình */
+
+.floating-panel {
+    animation: hologram-float
+        var(--floating-duration)
+        ease-in-out infinite;
+}
+
+.floating-panel.floating-panel-1 {
+    animation-delay: -1s;
+}
+
+.floating-panel.floating-panel-2 {
+    animation-delay: -3s;
+    animation-direction: reverse;
+}
+
+.floating-panel.floating-panel-3 {
+    animation-duration: calc(
+        var(--floating-duration) * 1.3
+    );
+}
+
+.floating-panel.floating-panel-4 {
+    animation-delay: -2s;
+    animation-duration: calc(
+        var(--floating-duration) * 1.2
+    );
+}
+
+/* Hiệu ứng dao động và ánh sáng */
+
+@keyframes hologram-float {
+
+    0%, 100% {
+        transform: translateY(0);
+        filter: brightness(1);
+    }
+
+    50% {
+        transform: translateY(
+            calc(-1 * var(--floating-distance))
+        );
+
+        filter: brightness(
+            var(--floating-brightness)
+        );
+    }
+}
+
+/* Giao diện điện thoại */
+
+@media (max-width: 480px) {
+
+    .floating-hologram {
+        max-height: 85vh;
+    }
+}
+
+/* Hỗ trợ người nhạy cảm với chuyển động */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .floating-panel {
+        animation: none !important;
+        filter: none;
+        transform: none;
+    }
+}
+
+/* =================================
+   VINTAGE ANALOG FILM EFFECT
+   ================================= */
+
+:root {
+
+    --film-width: 100%;
+    --film-height: auto;
+    --film-radius: 8px;
+
+    /* Độ đậm của lớp hiệu ứng */
+    --film-opacity: 0.65;
+
+    /* Mức độ ám màu phim cũ */
+    --film-sepia: 0.15;
+    --film-saturation: 0.85;
+    --film-contrast: 1.1;
+    --film-brightness: 1;
+
+    /* Độ tối ở các cạnh */
+    --film-vignette: 0.65;
+
+    /* Chế độ hòa trộn */
+    --film-blend: multiply;
+
+    /* Cách hiển thị ảnh */
+    --film-fit: contain;
+    --film-position: center;
+}
+
+/* Khung chứa ảnh */
+
+.analog-film {
+    position: relative;
+    isolation: isolate;
+
+    width: var(--film-width);
+    max-width: 100%;
+    height: var(--film-height);
+
+    margin: 12px auto;
+
+    overflow: hidden;
+    border-radius: var(--film-radius);
+    background: #000;
+}
+
+/* Ảnh gốc */
+
+.analog-film-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: var(--film-fit);
+    object-position: var(--film-position);
+
+    filter:
+        sepia(var(--film-sepia))
+        saturate(var(--film-saturation))
+        contrast(var(--film-contrast))
+        brightness(var(--film-brightness));
+}
+
+/* Video hiệu ứng phủ lên ảnh */
+
+.analog-film-overlay {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: fill;
+
+    opacity: var(--film-opacity);
+    mix-blend-mode: var(--film-blend);
+
+    pointer-events: none;
+}
+
+/* Viền tối của màn hình phim cũ */
+
+.analog-film::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    box-shadow: inset 0 0 30px 8px
+        rgba(0, 0, 0, var(--film-vignette));
+
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+/* Hỗ trợ giảm chuyển động */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .analog-film-overlay {
+        display: none;
+    }
+}

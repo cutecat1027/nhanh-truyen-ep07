@@ -195,9 +195,9 @@ case 'imageText': {
     n.append(content);
     break;
 }
-            // Hình ảnh và banner minh họa
-            // DIZZY VISION — tự động lặp khi xuất hiện
-            case 'dizzy': {
+// Hình ảnh và banner minh họa
+// // DIZZY VISION — tự động lặp khi xuất hiện
+case 'dizzy': {
                 n = el('div', 'dizzy-block');
                 const scene = el('div', 'dizzy-scene');
                 const img = el('img', 'dizzy-main');
@@ -242,6 +242,200 @@ case 'imageText': {
             
             
 // Hình ảnh và video banner minh họa
+
+case 'floatingHologram': {
+
+    n = el('div', 'floating-hologram');
+
+    // Thông số tùy chỉnh riêng cho từng ảnh
+
+    const settings = {
+        width: '--floating-width',
+        height: '--floating-height',
+        radius: '--floating-radius',
+        distance: '--floating-distance',
+        duration: '--floating-duration',
+        brightness: '--floating-brightness'
+    };
+
+    for (const [key, variable] of Object.entries(settings)) {
+
+        if (b[key] != null) {
+
+            let value = String(b[key]);
+
+            if (typeof b[key] === 'number') {
+
+                if (['width', 'height', 'radius', 'distance'].includes(key)) {
+                    value += 'px';
+                }
+
+                if (key === 'duration') {
+                    value += 's';
+                }
+            }
+
+            n.style.setProperty(variable, value);
+        }
+    }
+
+    // Tạo ảnh nền cố định
+
+    const background = el(
+        'div',
+        'floating-background'
+    );
+
+    background.style.backgroundImage =
+        `url("${b.src}")`;
+
+    n.append(background);
+
+    // Tạo các lớp che vị trí màn hình gốc
+
+    for (let i = 1; i <= 4; i++) {
+
+        const cover = el(
+            'div',
+            `floating-cover floating-panel-${i}`
+        );
+
+        n.append(cover);
+    }
+
+    // Tạo 4 màn hình hologram chuyển động
+
+    for (let i = 1; i <= 4; i++) {
+
+        const panel = el(
+            'div',
+            `floating-panel floating-panel-${i}`
+        );
+
+        panel.style.backgroundImage =
+            `url("${b.src}")`;
+
+        n.append(panel);
+    }
+
+    n.setAttribute('role', 'img');
+
+    n.setAttribute(
+        'aria-label',
+        b.alt || 'Floating hologram'
+    );
+
+    break;
+}
+
+case 'analogFilm': {
+
+    n = el('div', 'analog-film');
+
+    // Thông số tùy chỉnh
+
+    const settings = {
+        width: '--film-width',
+        height: '--film-height',
+        radius: '--film-radius',
+        opacity: '--film-opacity',
+        sepia: '--film-sepia',
+        saturation: '--film-saturation',
+        contrast: '--film-contrast',
+        brightness: '--film-brightness',
+        vignette: '--film-vignette',
+        blend: '--film-blend',
+        fit: '--film-fit',
+        position: '--film-position'
+    };
+
+    for (const [key, variable] of Object.entries(settings)) {
+
+        if (b[key] == null) continue;
+
+        let value = String(b[key]);
+
+        if (
+            typeof b[key] === 'number' &&
+            ['width', 'height', 'radius'].includes(key)
+        ) {
+            value += 'px';
+        }
+
+        n.style.setProperty(variable, value);
+    }
+
+    // Ảnh gốc
+
+    const img = el('img', 'analog-film-image');
+
+    img.src = b.src;
+    img.alt = b.alt || '';
+    img.loading = 'lazy';
+
+    // Video hiệu ứng phim cũ
+
+    const overlay = el(
+        'video',
+        'analog-film-overlay'
+    );
+
+    overlay.src = b.overlay;
+    overlay.loop = true;
+    overlay.muted = true;
+    overlay.playsInline = true;
+    overlay.controls = false;
+    overlay.preload = 'metadata';
+
+    overlay.setAttribute('aria-hidden', 'true');
+
+    n.append(img, overlay);
+
+    // Chỉ phát video khi ảnh xuất hiện
+
+    const reducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+    );
+
+    if ('IntersectionObserver' in window) {
+
+        const observer = new IntersectionObserver(
+            entries => {
+
+                for (const entry of entries) {
+
+                    if (
+                        entry.isIntersecting &&
+                        !reducedMotion.matches
+                    ) {
+
+                        overlay.play().catch(() => {});
+
+                    } else {
+
+                        overlay.pause();
+                    }
+                }
+            },
+            { threshold: 0 }
+        );
+
+        observer.observe(n);
+
+    } else if (!reducedMotion.matches) {
+
+        overlay.play().catch(() => {});
+    }
+
+    reducedMotion.addEventListener('change', () => {
+        if (reducedMotion.matches) {
+            overlay.pause();
+        }
+    });
+
+    break;
+}
+
 case 'image':
 case 'banner': {
 
