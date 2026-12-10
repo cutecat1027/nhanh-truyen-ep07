@@ -5385,7 +5385,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
 
 
     {
-      "title": "Câu truyện 07: Vết Nứt Thực Tại",
+      "title": "Câu truyện 07: Khi Quá Khứ Tìm Về",
       "logo": "assets/abyssalrecall-07.png",
       "subtitle": "[Sylus và tôi trôi dạt qua một khe nứt không-thời gian. Lần theo bản năng, chúng tôi tìm đến một khoang y tế bị bỏ hoang giữa tàn tích của Đấu trường Liên tinh. Khi tôi nằm bên trong khoang hồi phục, một dòng dữ liệu khổng lồ ập đến, nhấn chìm ý thức của tôi. Số hiệu, mức độ tổn hại, chi phí sửa chữa... Giữa màn sương mơ hồ của cơn mê man, tôi nhìn thấy hai dãy số liên tục xuất hiện cùng nhau.]",
       "blocks": [
