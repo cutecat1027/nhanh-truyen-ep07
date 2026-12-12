@@ -6207,17 +6207,19 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
           "type": "italic",
           "text": "Gì cơ?",
         },
-        {
-          "type": "floatingHologram",
-          "src": "assets/01.PNG",
-          "alt": "Không gian dữ liệu",
-          "width": "100%",
-          "height": "600px",
-          "radius": "8px",
-          "distance": "12px",
-          "duration": "6s",
-          "brightness": 1.15
-        },     
+        
+{
+    "type": "floatingHologram",
+    "src": "assets/01.png",
+    "alt": "Không gian dữ liệu",
+    "width": "100%",
+    "height": "800px",
+    "radius": "8px",
+    "distance": "12px",
+    "duration": "6s",
+    "brightness": 1.15
+},
+ 
         {
           "type": "narration",
           "text": "Màn đêm trước mắt đột nhiên bị xé toạc.",
@@ -6286,7 +6288,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
     "brightness": 1,
     "vignette": 0.65,
     "blend": "multiply",
-    "fit": "contain"
+    "fit": "cover",
 },
         {
           "type": "narration",
@@ -6714,7 +6716,7 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
     {
       "title": "Câu truyện 08: Dư Âm Quá Khứ",
       "logo": "assets/abyssalrecall-08.png",
-      "subtitle": "[Sylus và tôi trôi dạt qua một khe nứt không-thời gian. Lần theo bản năng, chúng tôi tìm đến một khoang y tế bị bỏ hoang giữa tàn tích của Đấu trường Liên tinh. Khi tôi nằm bên trong khoang hồi phục, một dòng dữ liệu khổng lồ ập đến, nhấn chìm ý thức của tôi. Số hiệu, mức độ tổn hại, chi phí sửa chữa... Giữa màn sương mơ hồ của cơn mê man, tôi nhìn thấy hai dãy số liên tục xuất hiện cùng nhau.]",
+      "subtitle": "[Lần theo những ký ức để tìm kiếm thức ăn, tìm về khu ký túc xá, cùng nhau đếm những vì sao... Tất cả những gì từng xảy ra giữa tôi và Sylus ùa về trong tâm trí.]",
       "blocks": [
         /* \n để xuống dòng. \n\n để ngắt đoạn văn. *nội dung* để in nghiêng. **nội dung** để in đậm. */
         
@@ -6731,7 +6733,1281 @@ Quyền hạn kiểm tra: Hỗ trợ cấp 1`,
         },
         {
           "type": "narration",
-          "text": "Vô số vệt sáng méo mó lao vụt qua hai bên, kéo dài rồi tan biến vào khoảng không vô tận.",
+          "text": "Rời khỏi khoang hồi phục, nguồn năng lượng hỗn loạn bên trong cơ thể Sylus đã phần nào ổn định. Tuy nhiên, trận chiến tại Lymbo rõ ràng đã tiêu hao phần lớn thể lực của anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Dọc theo hành lang khu sửa chữa, những dải đèn trắng trên trần hắt xuống nền kim loại xám lạnh. Các vách tường cũ kỹ nối tiếp nhau, kéo dài đến tận những góc khuất phía xa.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lục tìm trong những tủ chứa đồ còn sót lại, hy vọng có thể tìm được thứ gì đó giúp anh bổ sung thể lực. Đáng tiếc, tất cả những gì tìm thấy chỉ là vài gói thực phẩm dường như đã phân hủy từ lâu.",
+        },
+        {
+          "type": "italic",
+          "text": "Chẳng còn thứ gì dùng được. Nhưng trong những mảnh ký ức mình đã “nhìn thấy”, hình như có cả cách chế biến thức ăn...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố gắng nhớ lại những hình ảnh từng lướt qua tâm trí khi nằm trong khoang hồi phục.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa vô số những hồ sơ trị liệu lạnh lẽo và những dãy số vô danh, có một vài hình ảnh tưởng chừng chẳng liên quan gì đến chúng.",
+        },
+        {
+          "type": "italic",
+          "text": "Những cụm nấm màu trắng xám mọc quanh đường ống dẫn nước... Bóc lớp màng bán trong suốt bên ngoài, sau đó nướng trên lửa cho đến khi phần bên trong chuyển sang màu vàng nhạt...",
+        },
+        {
+          "type": "narration",
+          "text": "Những chi tiết ấy hiện lên rõ ràng đến mức tôi gần như có thể hình dung được mình phải làm gì tiếp theo.",
+        },
+        {
+          "type": "narration",
+          "text": "Lần theo những hình ảnh trong tâm trí, tôi quay người về một phía của hành lang.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh nghỉ ngơi ở đây đi. Em sẽ đi quanh đây tìm chút gì đó để ăn.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, tôi vừa đi được một đoạn, tiếng bước chân đã nhanh chóng vang lên phía sau.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vừa mới đứng vững được mà em đã định bỏ mặc người bị thương rồi sao?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngoảnh đầu lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đang đứng phía sau tôi. Chiếc áo sơ mi xám xanh cùng những sợi đai đen ôm lấy thân hình cao lớn của anh. Dưới ánh đèn lạnh lẽo của hành lang, mái tóc bạc càng trở nên nổi bật.",
+        },
+        {
+          "type": "narration",
+          "text": "Đôi mắt anh khẽ nheo lại, vẻ mặt vẫn ung dung như thể người vừa phải trải qua quá trình trị liệu khẩn cấp không phải là mình.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không nhịn được mà buông lời trêu chọc.",
+        },
+        {
+          "type": "italic",
+          "text": "- Thì ra chỉ cần đổi sang một không-thời gian khác là em lại mọc thêm một cái đuôi tên Sylus.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Anh không tin tưởng lắm vào khả năng kiếm thức ăn của em.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh bình thản nhìn tôi, chẳng có chút ý định nào sẽ quay trở lại nghỉ ngơi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hừ. Vậy thì em khuyên anh nên theo cho kịp đấy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi quay người, tiếp tục bước về phía trước.",
+        },
+        {
+          "type": "narration",
+          "text": "Tiếng bước chân của anh vẫn theo sát bên cạnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Cảm giác ngột ngạt và bất an tại Lymbo, những lo lắng và hỗn loạn sau cú rơi xuống nơi này — tất cả dường như đang dần lùi xa.",
+        },
+        {
+          "type": "narration",
+          "text": "Rõ ràng chúng tôi vẫn đang mắc kẹt giữa một khe nứt không-thời gian, trong tàn tích của một đấu trường từng giam giữ cả hai.",
+        },
+        {
+          "type": "narration",
+          "text": "Vậy mà chỉ bằng vài câu đối đáp qua lại với Sylus, lần đầu tiên sau một khoảng thời gian tưởng chừng dài vô tận, tôi lại cảm nhận được sự nhẹ nhõm khó diễn tả thành lời.",
+        },
+        {
+          "type": "narration",
+          "text": "Chúng tôi men theo hành lang nằm ở rìa ngoài của khu bảo trì.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhiệt độ ở đây ổn định hơn so với những khu vực bên ngoài. Ánh sáng từ những dải đèn trên trần chiếu lên các đường ống chạy dọc theo kết cấu kim loại.",
+        },
+        {
+          "type": "narration",
+          "text": "Quả nhiên, quanh những đường ống dẫn nước nứt vỡ có những cụm nấm màu trắng xám đang sinh trưởng.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi dừng bước.",
+        },
+        {
+          "type": "italic",
+          "text": "Thật sự giống hệt những gì mình đã “nhìn thấy”.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngồi xổm xuống, khẽ lướt những ngón tay trên bề mặt mềm mại của một cụm nấm.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đứng bên cạnh, cúi mắt nhìn xuống thứ tôi vừa tìm được. Đôi mày anh hơi nhíu lại.",
+        },
+        {
+          "type": "italic",
+          "text": "- ...Em chắc chứ?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cái này ăn được. Em nhớ ra rồi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh nhìn tôi, rồi lại nhìn những cụm nấm.",
+        },
+        {
+          "type": "italic",
+          "text": "- Giống như lúc em nhớ ra hai số hiệu kia à? Hay là kiểu ký ức xuất hiện khi em đói đến mức nhìn thứ gì cũng thấy ăn được?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi mỉm cười, đưa tay chỉ về phía cuối hành lang sau lưng chúng tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hay là chúng ta quay lại mở mấy gói thức ăn thối rữa kia nhé?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hơi nghiêng đầu. Vẻ hoài nghi trên gương mặt anh nhanh chóng nhường chỗ cho sự thích thú.",
+        },
+        {
+          "type": "italic",
+          "text": "- Giờ thì mấy cây nấm này trông hấp dẫn hơn hẳn rồi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bẻ lấy vài cụm nấm còn nguyên vẹn rồi tiếp tục tìm kiếm.",
+        },
+        {
+          "type": "narration",
+          "text": "Những ký ức dẫn tôi đến một vài mẩu khoáng vật màu đen có kết cấu xốp. Giữa những tấm ốp tường, tôi còn tìm được một búi sợi khô mắc kẹt bên trong.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus quan sát những thứ tôi lần lượt thu gom.",
+        },
+        {
+          "type": "italic",
+          "text": "- Đó là món ăn kèm à?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Sau khi dùng chúng để nhóm lửa, anh định ăn nấm hay ăn “món ăn kèm” đây?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh hơi cúi người về phía tôi. Đôi mắt đỏ chăm chú quan sát những thứ nằm trong tay tôi, khóe môi khẽ nhếch lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Xem ra những gì em nhớ được không chỉ có đường đi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn những mẩu khoáng vật và cụm nấm mình vừa tìm được.",
+        },
+        {
+          "type": "narration",
+          "text": "Từ việc xác định nơi chúng sinh trưởng cho đến cách thu gom vật liệu nhóm lửa, mọi thứ đều diễn ra một cách tự nhiên. Tôi thậm chí chẳng cần phải suy nghĩ quá lâu trước khi thực hiện chúng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus, trước đây... em luôn là người phụ trách tìm thức ăn sao?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Ừ.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy anh phụ trách việc gì?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Đảm bảo rằng sau khi ăn đồ em làm, chúng ta vẫn còn sống để tham gia trận đấu ngày hôm sau.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn anh đầy bất mãn.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nghe có vẻ anh đảm nhận công việc vô dụng nhất nhỉ.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Ít nhất thì anh chưa từng thất bại lần nào.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh mang theo vẻ bông đùa, nhưng ánh mắt lại dừng khá lâu trên những thứ tôi đang cầm.",
+        },
+        {
+          "type": "narration",
+          "text": "Nụ cười nơi khóe môi anh vẫn còn đó, song dường như tâm trí đã hướng về một nơi nào khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hình ảnh trong đầu tôi cũng bất chợt chập chờn theo dòng hồi tưởng của anh-",
+        },
+        {
+          "type": "italic",
+          "text": "Trong một hành lang cũng tối tăm như thế này, một cô bé ôm chặt những vật liệu nhóm lửa vừa thu gom được, bước đi phía trước.",
+        },
+        {
+          "type": "italic",
+          "text": "Một cậu bé lặng lẽ theo sau, trên tay cầm phần thực phẩm bổ sung dinh dưỡng duy nhất của cả hai.",
+        },
+        {
+          "type": "narration",
+          "text": "Khung cảnh ấy chỉ hiện lên trong thoáng chốc.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi không nhìn rõ gương mặt của họ, cũng chẳng biết con đường trước mặt sẽ dẫn họ đến đâu.",
+        },
+        {
+          "type": "italic",
+          "text": "Họ đang đi đâu vậy...",
+        },
+        {
+          "type": "narration",
+          "text": "Bất giác, ánh mắt tôi hướng về phía sâu hơn của hành lang.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sao thế?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng Sylus kéo tôi trở về hiện tại.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hồi đó, chắc chúng ta cũng có một nơi để ăn uống, đúng không?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Lần này lại là kiểu “nhớ ra” nào đây?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi mỉm cười.",
+        },
+        {
+          "type": "italic",
+          "text": "- Một nơi mà chúng ta có thể ngồi xuống thật thoải mái.",
+          indent: 30,
+        },
+        { "type": "banner",
+          "src": "assets/phongnghi.png",
+          "position": "center",
+          "width": "100%",
+          "height": "500px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Cuối hành lang là một khu ký túc xá trông chẳng khác nào một chiếc lồng giam.",
+        },
+        {
+          "type": "narration",
+          "text": "Không gian bên trong phủ một màu xám lạnh lẽo. Những vách kim loại cũ kỹ đã mất đi vẻ sáng bóng ban đầu, trên nền sàn còn lưu lại những vết mài mòn và dấu tích của thời gian.",
+        },
+        {
+          "type": "narration",
+          "text": "Những khoang ngủ bằng kim loại chật hẹp được bố trí thành từng hàng, âm sâu vào vách tường. Bên ngoài vẫn còn sót lại những song chắn từng được khóa kín.",
+        },
+        {
+          "type": "narration",
+          "text": "Mỗi khoang chỉ vừa đủ chỗ cho một người nằm xuống.",
+        },
+        {
+          "type": "narration",
+          "text": "Không có nhiều không gian để cử động, càng chẳng có thứ gì khiến người ta liên tưởng đến một nơi nghỉ ngơi thoải mái.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, nơi này lại mang đến cho tôi một cảm giác thân thuộc kỳ lạ.",
+        },
+        {
+          "type": "narration",
+          "text": "Phía trên, một ô cửa sổ trong suốt khổng lồ từng bao phủ trần nhà, giờ đây đã vỡ nát.",
+        },
+        {
+          "type": "narration",
+          "text": "Qua những đường nứt trên mặt kính, tôi có thể nhìn thấy các đám tinh vân và những mảnh vỡ thiên thể đang trôi nổi giữa vùng Không gian Sâu thẳm.",
+        },
+        {
+          "type": "narration",
+          "text": "Khung cảnh ấy tựa như một tấm bản đồ sao từng bị xé vụn rồi được chắp vá lại.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi tìm thấy một chỗ lõm nông trên sàn ký túc xá, đặt những mẩu khoáng vật màu đen và búi sợi khô vào bên trong.",
+        },
+        {
+          "type": "narration",
+          "text": "Chẳng bao lâu sau, một ngọn lửa xanh trắng bùng lên trên bề mặt khoáng vật, cháy đều đặn.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa căn phòng lạnh lẽo, ánh lửa nhỏ bé ấy dường như khiến mọi thứ trở nên dễ chịu hơn đôi chút.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus và tôi cùng bóc lớp màng bên ngoài của những cụm nấm, xiên chúng vào những thanh kim loại mảnh nhặt được rồi đưa lên nướng trên ngọn lửa.",
+        },
+        {
+          "type": "narration",
+          "text": "Dưới sức nóng, bề mặt nấm dần săn lại. Những giọt nước trong suốt bắt đầu rịn ra, đọng trên lớp thịt nấm đang chuyển màu.",
+        },
+        {
+          "type": "narration",
+          "text": "Một mùi thơm vừa xa lạ vừa quen thuộc, đậm đà pha chút ngọt dịu, chậm rãi lan tỏa khắp không gian.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đưa một xiên nấm vừa nướng xong về phía Sylus.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ưu tiên người bị thương chọn trước. Lúc này, anh là người cần bổ sung thể lực hơn bất kỳ ai.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh đưa mắt nhìn xiên nấm, rồi lại nhìn tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Lý lẽ thuyết phục đấy, nhưng cũng chẳng thay đổi được sự thật là em đang lấy anh ra thử đồ ăn.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Dù nói vậy, Sylus vẫn nhận lấy xiên nấm tôi đưa rồi cắn một miếng.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chăm chú quan sát vẻ mặt anh, chờ đợi một lời nhận xét.",
+        },
+        {
+          "type": "italic",
+          "text": "- Thế nào?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Có độc.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi sững người.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus vẫn giữ nguyên vẻ mặt bình thản, chẳng có chút biểu hiện nào cho thấy anh đang nói đùa.",
+        },
+        {
+          "type": "italic",
+          "text": "- Anh đoán mình còn sống được khoảng ba phút nữa.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Có độc.",
+          indent: 30,
+        },
+
+{
+    "type": "choices",
+    "options": [
+        {
+            "label": "Để em xem thử.",
+            "blocks": [
+                {
+                    "type": "italic",
+                    "text": "- Anh đứng yên nào. Để em xem thử.",
+                    indent: 30,
+                },
+                {
+                    "type": "narration",
+                    "text": "Tôi vô thức nghiêng người về phía anh, vội vàng quan sát sắc mặt anh để tìm kiếm bất kỳ dấu hiệu bất thường nào."
+                },
+                {
+                    "type": "narration",
+                    "text": "Thế nhưng, trước ánh mắt lo lắng của tôi, Sylus lại thản nhiên cắn thêm một miếng nấm."
+                },
+                {
+                    "type": "italic",
+                    "text": "- Em đang túc trực, sẵn sàng cứu anh bất cứ lúc nào đấy à?",
+                    indent: 30,
+                },
+                {
+                    "type": "italic",
+                    "text": "- Anh đang bị thương mà. Em vẫn muốn chắc chắn thì hơn.",
+                    indent: 30,
+                },
+                {
+                    "type": "narration",
+                    "text": "Nhìn vẻ nghiêm túc của tôi, anh cuối cùng cũng không nhịn được mà khẽ bật cười."
+                },
+                {
+                    "type": "narration",
+                    "text": "Đôi mắt đỏ hơi nheo lại, nét thích thú hiện rõ trên gương mặt."
+                },
+                {
+                    "type": "narration",
+                    "text": "Anh đưa xiên nấm nướng còn lại về phía tôi."
+                },
+                {
+                    "type": "italic",
+                    "text": "- Không trêu em nữa. Ngon lắm.",
+                    indent: 30,
+                },
+            ]
+        },
+        {
+            "label": "Vậy chỗ còn lại là của em nhé.",
+            "blocks": [
+                {
+                    "type": "italic",
+                    "text": "- Tốt quá. Vậy chỗ còn lại là của em nhé.",
+                    indent: 30,
+                },
+                {
+                    "type": "narration",
+                    "text": "Tôi đưa tay định lấy, nhưng anh lại giơ xiên nấm lên cao, ngoài tầm với của tôi.",
+                },
+                {
+                    "type": "italic",
+                    "text": "- Em định giành thức ăn của người bị thương sao? Chất lượng phục vụ của em đang xuống cấp trầm trọng đấy, cô Quản trị viên.",
+                    indent: 30,
+                },
+                {
+                    "type": "italic",
+                    "text": "- Xem ra độc tính vẫn chưa đủ mạnh nhỉ.",
+                    indent: 30,
+                },
+                {
+                    "type": "narration",
+                    "text": "Sylus khẽ bật cười rồi đưa cho tôi xiên nấm nướng còn lại.",
+                },
+            ]
+        }
+    ]
+},
+
+        {
+          "type": "narration",
+          "text": "Tôi cắn thử một miếng.",
+        },
+        {
+          "type": "narration",
+          "text": "Lớp ngoài hơi giòn, phần bên trong mềm hơn, mang theo vị đậm đà xen lẫn chút ngọt dịu.",
+        },
+        {
+          "type": "narration",
+          "text": "Giống hệt hương vị trong ký ức của tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chậm rãi nhấm nháp cảm giác quen thuộc ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Không phải những hồ sơ trị liệu, không phải những trận chiến đẫm máu, cũng chẳng phải những dãy số lạnh lẽo từng xuất hiện trong tâm trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ là hương vị của một món ăn đơn giản.",
+        },
+        {
+          "type": "narration",
+          "text": "Vậy mà qua hương vị ấy, tôi dường như cũng đang thưởng thức những mảnh thời gian dần thành hình sau màn sương ký ức.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngẩng đầu, ngắm nhìn bầu trời đầy sao bên ngoài ô cửa sổ.",
+        },
+        {
+          "type": "narration",
+          "text": "Những đường nứt trên mặt kính chia khoảng trời thành nhiều mảnh nhỏ. Ánh mắt tôi lần theo chúng, chậm rãi di chuyển từ đốm sáng này sang đốm sáng khác.",
+        },
+        {
+          "type": "narration",
+          "text": "Một nhịp điệu quen thuộc dần vang lên trong tâm trí.",
+        },
+        {
+          "type": "italic",
+          "text": "Một, hai, ba...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chẳng nhớ mình đã bắt đầu đếm từ khi nào.",
+        },
+        {
+          "type": "narration",
+          "text": "Đến khi định thần lại, những con số đã vô thức bật ra khỏi môi.",
+        },
+        {
+          "type": "italic",
+          "text": "- 102... 103... 104...",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Một trăm lẻ một.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi quay sang Sylus.",
+        },
+        {
+          "type": "italic",
+          "text": "- Gì cơ?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Em đếm ba ngôi sao bên phải hai lần rồi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi im lặng nhìn anh.",
+        },
+        {
+    "type": "analogFilm",
+    "src": "assets/phongnghi.png",
+    "overlay": "assets/old-film.mp4",
+    "alt": "Hồi ức phòng nghỉ",
+    "width": "100%",
+    "height": "auto",
+    "radius": "8px",
+    "opacity": 0.2,
+    "sepia": 0.15,
+    "saturation": 0.85,
+    "contrast": 1.1,
+    "brightness": 1,
+    "vignette": 0.65,
+    "blend": "multiply",
+    "fit": "cover",
+},
+        {
+          "type": "narration",
+          "text": "Và rồi, không một lời báo trước, bóng dáng của một cậu bé và một cô bé bất chợt chồng lên khung cảnh trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Không gian xung quanh dường như nhuốm một sắc màu cũ kỹ.",
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn là căn phòng ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn là những khoang ngủ bằng kim loại ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Cô bé nằm trong một khoang ngủ chật hẹp, ngước nhìn những vì sao qua ô cửa sổ có song chắn phía trên.",
+        },
+        {
+          "type": "italic",
+          "text": "- 102, 103, 104...",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng cậu bé bên cạnh lập tức vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sai rồi.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Sai chỗ nào?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cậu đếm ba ngôi sao kia rồi.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Tớ không nhìn thấy.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Lần trước cậu cũng bảo không nhìn thấy.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Lần trước tớ chưa đếm xong, nên không tính.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Cứ đếm kiểu này thì đến chết cậu cũng chẳng đếm hết được đâu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, cô bé chẳng hề bận tâm đến lời nhận xét ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "- Không sao. Ngày mai chúng ta lại đếm tiếp từ chỗ còn dang dở là được.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Ngày mai.",
+        },
+        {
+          "type": "narration",
+          "text": "Hai tiếng đơn giản đến mức tưởng chừng chẳng có gì đặc biệt.",
+        },
+        { "type": "banner",
+          "src": "assets/phongnghi.png",
+          "position": "center",
+          "width": "100%",
+          "height": "500px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Ánh lửa khẽ lay động.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong khoảnh khắc, bóng dáng của cậu bé và cô bé chồng lên hình bóng của hai chúng tôi, rồi lại chậm rãi tan biến.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi quay sang nhìn Sylus.",
+        },
+        {
+          "type": "narration",
+          "text": "Gương mặt anh ở ngay trước mắt tôi, gần đến mức tôi có thể nhìn rõ sắc đỏ trong đôi mắt ấy.",
+        },
+        {
+          "type": "narration",
+          "text": "Thật khó để liên tưởng người đàn ông trước mặt với cậu bé trong những mảnh ký ức vừa rồi. Thế nhưng, cách anh sửa lại những con số tôi đếm sai vẫn chẳng hề thay đổi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em vẫn luôn nghĩ rằng ngoài những lúc chiến đấu cùng nhau, chúng ta không thân thiết đến thế.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Còn tùy vào định nghĩa “thân thiết” của em.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus đưa bàn tay đeo găng lên chống cằm, hơi nghiêng đầu như đang cân nhắc điều gì đó.",
+        },
+        {
+          "type": "italic",
+          "text": "- Những lời nói dối dễ dàng bị nhìn thấu có được tính không?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Anh cho em một ví dụ được không?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Chẳng hạn như miệng thì bảo không đau, hay lần nào đếm sao cũng đếm sai.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Những lời ấy dường như đã khiến một điều gì đó trong ký ức trở nên rõ ràng hơn.",
+        },
+        {
+          "type": "italy",
+          "text": "- Anh còn nói được em à. Rõ ràng biết em cố tình đếm sai, vậy mà lần nào anh cũng đếm cùng em.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus hạ tay xuống.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh nhìn thẳng vào tôi, vẻ trêu chọc trên gương mặt cũng dần lắng lại.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em chỉ muốn có một lý do để còn có ngày mai thôi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhất thời không thể thốt nên lời.",
+        },
+        {
+          "type": "narration",
+          "text": "Anh nói bằng giọng hết sức bình thản, như thể đang nhắc đến một chuyện đã lặp đi lặp lại không biết bao nhiêu lần.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lại ngước nhìn khoảng trời phía trên.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa những song chắn lạnh lẽo của khu ký túc xá năm ấy, có lẽ bầu trời đầy sao là một trong số ít những thứ mà chúng tôi có thể tùy ý ngắm nhìn.",
+        },
+        {
+          "type": "narration",
+          "text": "Chẳng bao giờ biết trận đấu tiếp theo sẽ bắt đầu khi nào, cũng chẳng biết liệu sau khi bước qua cánh cổng xuất chiến, chúng tôi có thể cùng nhau trở về với khoảng trời nhỏ hẹp này nữa hay không...",
+        },
+        {
+          "type": "narration",
+          "text": "Những ngôi sao chưa đếm hết.",
+        },
+        {
+          "type": "narration",
+          "text": "Những con số cố tình đếm sai.",
+        },
+        {
+          "type": "narration",
+          "text": "Một việc nhỏ bé vẫn còn dang dở.",
+        },
+        {
+          "type": "narration",
+          "text": "Vậy nên, chúng tôi đã để dành một điều nhỏ bé cho ngày mai.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lặng lẽ nhìn những đốm sáng phía xa thêm một lúc rồi lên tiếng.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ngoài đếm sao ra, chúng ta còn từng làm gì cùng nhau không?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Chọn những nơi để đến.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Những nơi nào?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Những nơi mà một ngày nào đó chúng ta sẽ ghé thăm.",
+          indent: 30,
+        },
+        {
+    "type": "analogFilm",
+    "src": "assets/phongnghi.png",
+    "overlay": "assets/old-film.mp4",
+    "alt": "Hồi ức phòng nghỉ",
+    "width": "100%",
+    "height": "auto",
+    "radius": "8px",
+    "opacity": 0.2,
+    "sepia": 0.15,
+    "saturation": 0.85,
+    "contrast": 1.1,
+    "brightness": 1,
+    "vignette": 0.65,
+    "blend": "multiply",
+    "fit": "cover",
+},
+        {
+          "type": "narration",
+          "text": "Một màn sáng trắng mờ đục lại phủ lên khung cảnh trước mắt.",
+        },
+        {
+          "type": "narration",
+          "text": "Những đường nét của căn phòng dần nhòe đi, rồi chậm rãi hiện rõ dưới sắc màu phai cũ của ký ức.",
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của cô bé năm ấy một lần nữa vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ngôi sao kia đi.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Cô bé chỉ vào ngôi sao sáng nhất ở trung tâm bản đồ sao.",
+        },
+        {
+          "type": "narration",
+          "text": "- Trông có vẻ náo nhiệt lắm. Tớ cá là ở đó có rất nhiều thứ chúng ta chưa từng nhìn thấy.",
+        },
+        {
+          "type": "narration",
+          "text": "- Nổi bật quá.",
+        },
+        {
+          "type": "narration",
+          "text": "Cậu bé đáp lại ngắn gọn.",
+        },
+        {
+          "type": "narration",
+          "text": "- Vậy cậu chọn đi.",
+        },
+        {
+          "type": "narration",
+          "text": "- Chỗ kia.",
+        },
+        {
+          "type": "narration",
+          "text": "Cậu bé chỉ vào một ngôi sao mờ nhạt nằm tận rìa bản đồ. Giữa vô số những điểm sáng rực rỡ, đó là một ngôi sao nhỏ bé đến mức rất dễ bị bỏ qua.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nó mờ đến mức gần như chẳng nhìn thấy được.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Chính vì thế nên mới khó bị tìm thấy.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Biết đâu nơi đó còn nguy hiểm hơn cả đấu trường thì sao.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Vẫn tốt hơn là để người khác lựa chọn thay chúng ta.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng nói của cậu bé dần tan vào khoảng không.",
+        },
+        {
+          "type": "narration",
+          "text": "Những hình ảnh thuộc về quá khứ cũng chậm rãi biến mất, trả lại trước mắt tôi căn phòng đã nhuốm màu thời gian.",
+        },
+        { "type": "banner",
+          "src": "assets/phongnghi.png",
+          "position": "center",
+          "width": "100%",
+          "height": "500px",
+          "fit": "cover",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi nhìn qua những đường nứt trên ô cửa sổ.",
+        },
+        {
+          "type": "narration",
+          "text": "Bầu trời vẫn rộng lớn như thế, vẫn có vô số những đốm sáng nằm rải rác giữa các đám tinh vân.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, những ngôi sao mà chúng tôi từng chọn năm ấy giờ đã chẳng còn nhận ra được nữa.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sau này, chúng ta có đến được những nơi đã chọn hồi đó không?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus khoanh tay trước ngực, hơi quay đầu sang một bên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Không.",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Ngay cả một nơi cũng chưa từng đến sao?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh tựa người vào khoang ngủ bằng kim loại, ánh mắt lại hướng về phía ngọn lửa đang cháy.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chúng ta đã đến những nơi mà khi ấy còn chưa kịp đếm tới.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi bất giác mở to mắt.",
+        },
+        {
+          "type": "italic",
+          "text": "- Thật sao? Là những đâu vậy?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Haervem, Ussyra và Taevyn-9.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Những cái tên xa lạ lần lượt được anh nhắc đến.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi cố tìm kiếm chúng trong những mảnh ký ức vừa trở về, nhưng vẫn chẳng thể hình dung được những nơi ấy trông như thế nào.",
+        },
+        {
+          "type": "italic",
+          "text": "- Chúng ta đã đến nhiều hành tinh như vậy sao? Sau đó thì chuyện gì xảy ra?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi, khóe môi khẽ cong lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em không thấy câu chuyện trước giờ đi ngủ của mình hơi dài rồi à?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Anh ngáp một cái.",
+        },
+        {
+          "type": "narration",
+          "text": "Đôi mắt đỏ dần khép hờ, vẻ mệt mỏi mà anh vẫn luôn che giấu cuối cùng cũng hiện lên đôi chút trên gương mặt.",
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nằm xuống khoang ngủ của mình.",
+        },
+        {
+          "type": "italic",
+          "text": "Lại nữa rồi. Lúc nào cũng chỉ kể một nửa...",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thầm càu nhàu.",
+        },
+        {
+          "type": "narration",
+          "text": "Rõ ràng vẫn còn rất nhiều điều tôi muốn hỏi anh. Những hành tinh mà chúng tôi từng đặt chân đến, những chuyện đã xảy ra sau khi rời khỏi đấu trường, những ngày tháng mà tôi vẫn chưa thể nhớ lại...",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng nhìn đôi mắt đã khép của Sylus, tôi cũng hiểu rằng điều anh cần nhất lúc này là nghỉ ngơi.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi dập tắt phần lửa còn sót lại, cẩn thận cất những mẩu khoáng vật chưa cháy hết rồi nằm xuống khoang ngủ bên cạnh anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Bề mặt kim loại lạnh lẽo áp vào lưng tôi.",
+        },
+        {
+          "type": "narration",
+          "text": "Từ góc nhìn này, bầu trời đầy sao phía trên giống đến lạ với những khung cảnh đang dần hiện lên trong tâm trí.",
+        },
+        {
+          "type": "narration",
+          "text": "Có lẽ rất lâu về trước, tôi cũng từng nằm ở một nơi như thế này.",
+        },
+        {
+          "type": "narration",
+          "text": "Cũng ngắm nhìn những vì sao.",
+        },
+        {
+          "type": "narration",
+          "text": "Cũng có anh ở ngay bên cạnh.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi lặng lẽ nhìn khoảng trời ấy, nhưng chẳng hiểu sao vẫn không thể nhắm mắt.",
+        },
+        {
+          "type": "italic",
+          "text": "- Sylus, anh ngủ chưa?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Biết rồi còn hỏi?",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh vang lên bên cạnh, mang theo chút uể oải.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi ngập ngừng trong giây lát.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em không còn giống như hồi đó nữa. Bây giờ em sẽ không nói dối anh.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi vẫn nhìn những ngôi sao phía trên, chậm rãi nói tiếp.",
+        },
+        {
+          "type": "italic",
+          "text": "- Vậy nên... bây giờ em cũng có thể tin những lời anh nói, đúng không?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Anh đã nói gì khiến em lo lắng vậy?",
+          indent: 30,
+        },
+        {
+          "type": "italic",
+          "text": "- Anh nói rằng anh sẽ không chết.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus im lặng.",
+        },
+        {
+          "type": "narration",
+          "text": "Bàn tay đeo găng của anh đưa lên, che đi một phần gương mặt.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa căn phòng tĩnh mịch, khoảng cách giữa hai khoang ngủ gần đến mức tôi có thể nghe thấy từng nhịp thở của anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Một lúc sau, giọng nói trầm thấp ấy mới lại vang lên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Ít nhất thì cho đến giờ, lời đó vẫn đúng.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Vẫn là giọng điệu bình thản quen thuộc.",
+        },
+        {
+          "type": "narration",
+          "text": "Như thể cái chết chưa bao giờ là điều đáng để anh bận tâm.",
+        },
+        {
+          "type": "narration",
+          "text": "Thế nhưng, tôi lại không thể ngừng nghĩ đến những gì họ từng nói ở Lymbo.",
+        },
+        {
+          "type": "italic",
+          "text": "Trích xuất tọa độ hiện thực.",
+        },
+        {
+          "type": "narration",
+          "text": "Cánh cửa đen ấy không đơn thuần chỉ nhằm tước đoạt mạng sống của một người. Nó có thể loại bỏ sự tồn tại của người đó khỏi hiện thực.",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu Sylus thực sự bị loại bỏ khỏi hiện thực...",
+        },
+        {
+          "type": "narration",
+          "text": "Nếu một ngày nào đó, anh cứ thế biến mất khỏi Trái Đất...",
+        },
+        {
+          "type": "narration",
+          "text": "Liệu đến khoảnh khắc cuối cùng, anh có vẫn nhìn tôi bằng ánh mắt ung dung ấy, khẽ nhếch môi rồi nói rằng-",
+        },
+        {
+          "type": "italic",
+          "text": "“Xét cho cùng, như vậy đâu được tính là chết. Thế nên anh không nói dối em, đúng không?”",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi thậm chí có thể hình dung được giọng điệu của anh khi nói ra những lời ấy.",
+        },
+        {
+          "type": "italic",
+          "text": "...Đồ nói dối.",
+        },
+        {
+          "type": "narration",
+          "text": "Trong khoảng lặng ngắn ngủi, những lo lắng và sợ hãi mà tôi vẫn luôn kìm nén lại một lần nữa trào dâng.",
+        },
+        {
+          "type": "narration",
+          "text": "Cảm giác bất lực khi nhìn thấy anh bị giam giữ tại Lymbo.",
+        },
+        {
+          "type": "narration",
+          "text": "Nguồn năng lượng mất kiểm soát trong mắt phải của anh.",
+        },
+        {
+          "type": "narration",
+          "text": "Khoảnh khắc cả hai bị cuốn vào khe nứt không-thời gian.",
+        },
+        {
+          "type": "narration",
+          "text": "Và cả những gì có thể xảy ra sau khi chúng tôi rời khỏi nơi này.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi vẫn chưa biết phải làm thế nào để trở về, cũng chẳng biết những nguy hiểm nào đang chờ đợi chúng tôi phía trước.",
+        },
+        {
+          "type": "narration",
+          "text": "Nhưng cuối cùng, tôi không hỏi thêm bất cứ điều gì.",
+        },
+        {
+          "type": "narration",
+          "text": "Tôi chỉ lặng lẽ hướng mắt trở về những vì sao trên đầu.",
+        },
+        {
+          "type": "narration",
+          "text": "Những đốm sáng nhỏ bé vẫn ở đó, nằm rải rác giữa những đám tinh vân xa xôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hay là chúng ta lại đếm sao đi? Dừng lại ở ngôi sao nào, sau này chúng ta sẽ đến nơi đó.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Sylus nhìn tôi.",
+        },
+        {
+          "type": "italic",
+          "text": "- Lần này nhớ đừng đếm sai đấy.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi khẽ mỉm cười.",
+        },
+        {
+          "type": "italic",
+          "text": "- Nếu đếm sai, ngày mai em lại đếm từ đầu.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Khóe môi Sylus thoáng hiện một nụ cười.",
+        },
+        {
+          "type": "italic",
+          "text": "- Em vẫn chẳng thay đổi chút nào.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Tôi đưa mắt về phía ngôi sao đầu tiên.",
+        },
+        {
+          "type": "italic",
+          "text": "- Một.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Giọng anh tiếp nối ngay sau đó.",
+        },
+        {
+          "type": "italic",
+          "text": "- Hai.",
+          indent: 30,
+        },
+        {
+          "type": "narration",
+          "text": "Làn khói cuối cùng từ đống lửa dần tan biến vào không khí.",
+        },
+        {
+          "type": "narration",
+          "text": "Bên ngoài ô cửa sổ, những đám tinh vân dường như đang chậm rãi trôi qua các đường nứt trên mặt kính.",
+        },
+        {
+          "type": "narration",
+          "text": "Giữa tàn tích của Đấu trường Liên tinh, trong căn phòng từng chứng kiến những tháng ngày xa xưa của cả hai, giờ đây chỉ còn tiếng chúng tôi luân phiên đếm những vì sao.",
+        },
+        {
+          "type": "italic",
+          "text": "Thế giới dường như thật xa xôi, tựa như ngày mai vậy.",
         },
       ],
     },
